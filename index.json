@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T12:46:18.614Z",
+  "generatedAt": "2026-11-28T13:06:09.599Z",
   "apps": [
     {
       "slug": "2fa",
@@ -8671,19 +8671,19 @@
         "Termius"
       ],
       "addedAt": "2026-09-27T05:20:16+03:00",
-      "version": "0.0.14",
+      "version": "0.0.16",
       "artifacts": {
-        "zip": "https://github.com/appflare/catalog/releases/download/ternssh@0.0.14/ternssh-0.0.14.zip",
-        "manifest": "https://github.com/appflare/catalog/releases/download/ternssh@0.0.14/manifest.json",
-        "sig": "https://github.com/appflare/catalog/releases/download/ternssh@0.0.14/manifest.sig",
-        "digest": "469a51cebc310acb2e09045da01269453de8add43287f83933bafeb9583f0e6a"
+        "zip": "https://github.com/appflare/catalog/releases/download/ternssh@0.0.16/ternssh-0.0.16.zip",
+        "manifest": "https://github.com/appflare/catalog/releases/download/ternssh@0.0.16/manifest.json",
+        "sig": "https://github.com/appflare/catalog/releases/download/ternssh@0.0.16/manifest.sig",
+        "digest": "4215688a2b93e7bd52b200d4abc69d3f0df4ab57adeb85cea4e45739b39bd02f"
       },
       "tier": "artifact",
       "plan": "free",
       "requires": [
         "access"
       ],
-      "lastVerified": "2026-11-28T12:40:39.000Z",
+      "lastVerified": null,
       "authors": [
         {
           "name": "Kashiwa",
