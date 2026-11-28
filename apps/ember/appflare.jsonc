@@ -26,7 +26,7 @@
     { "name": "37signals", "url": "https://37signals.com", "github": "basecamp" }
   ],
   "maintainers": ["MendyLanda"],
-  "source": { "ref": "v0.5.0", "sha": "2e6c78863100af1739ccf6c4bac12fa15958ceed" },
+  "source": { "ref": "v0.6.1", "sha": "f2277062dc4e9d9083814eba9bd9266d4f00c2e7" },
   "install": {
     "packageManager": "pnpm",
     // Upstream's Deploy to Cloudflare entry point, at the root beside the
