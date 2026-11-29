@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T13:00:19.572Z",
+  "generatedAt": "2026-11-29T13:32:30.257Z",
   "apps": [
     {
       "slug": "2fa",
@@ -358,17 +358,17 @@
         "UptimeRobot"
       ],
       "addedAt": "2026-09-27T04:47:37+03:00",
-      "version": "0.0.0-20261121.e9e1d0a",
+      "version": "0.0.0-20261128.2f91b2b",
       "artifacts": {
-        "zip": "https://github.com/appflare/catalog/releases/download/atalaya@0.0.0-20261121.e9e1d0a/atalaya-0.0.0-20261121.e9e1d0a.zip",
-        "manifest": "https://github.com/appflare/catalog/releases/download/atalaya@0.0.0-20261121.e9e1d0a/manifest.json",
-        "sig": "https://github.com/appflare/catalog/releases/download/atalaya@0.0.0-20261121.e9e1d0a/manifest.sig",
-        "digest": "d312ebca0c3427f71460c050d2323e1751f1eae9345021385a12eed538926544"
+        "zip": "https://github.com/appflare/catalog/releases/download/atalaya@0.0.0-20261128.2f91b2b/atalaya-0.0.0-20261128.2f91b2b.zip",
+        "manifest": "https://github.com/appflare/catalog/releases/download/atalaya@0.0.0-20261128.2f91b2b/manifest.json",
+        "sig": "https://github.com/appflare/catalog/releases/download/atalaya@0.0.0-20261128.2f91b2b/manifest.sig",
+        "digest": "da149cf558d73fc38216b474663e31b2444570f4da367db657edb9443c6d13c8"
       },
       "tier": "artifact",
       "plan": "free",
       "requires": [],
-      "lastVerified": "2026-11-29T12:37:03.000Z",
+      "lastVerified": null,
       "authors": [
         {
           "name": "Daniel Carrillo",
@@ -2313,19 +2313,19 @@
         "Evernote"
       ],
       "addedAt": "2026-09-27T05:18:00+03:00",
-      "version": "2.32.0",
+      "version": "2.34.1",
       "artifacts": {
-        "zip": "https://github.com/appflare/catalog/releases/download/edgeever@2.32.0/edgeever-2.32.0.zip",
-        "manifest": "https://github.com/appflare/catalog/releases/download/edgeever@2.32.0/manifest.json",
-        "sig": "https://github.com/appflare/catalog/releases/download/edgeever@2.32.0/manifest.sig",
-        "digest": "1cb101c58c5140174b1d3f6a7e07e2bb63ee2cde4a5ddd213a70d89d00f3423c"
+        "zip": "https://github.com/appflare/catalog/releases/download/edgeever@2.34.1/edgeever-2.34.1.zip",
+        "manifest": "https://github.com/appflare/catalog/releases/download/edgeever@2.34.1/manifest.json",
+        "sig": "https://github.com/appflare/catalog/releases/download/edgeever@2.34.1/manifest.sig",
+        "digest": "a70b0f1de5ac8115240f0da8ae39e4ec5d42864001d8d94edcd93d99a075b8a7"
       },
       "tier": "artifact",
       "plan": "free",
       "requires": [
         "r2"
       ],
-      "lastVerified": "2026-11-29T12:41:48.000Z",
+      "lastVerified": null,
       "authors": [
         {
           "name": "tianma-if",
@@ -2707,19 +2707,19 @@
         "Campfire"
       ],
       "addedAt": "2026-11-10T07:33:09Z",
-      "version": "0.5.0",
+      "version": "0.6.1",
       "artifacts": {
-        "zip": "https://github.com/appflare/catalog/releases/download/ember@0.5.0/ember-0.5.0.zip",
-        "manifest": "https://github.com/appflare/catalog/releases/download/ember@0.5.0/manifest.json",
-        "sig": "https://github.com/appflare/catalog/releases/download/ember@0.5.0/manifest.sig",
-        "digest": "4272a8f2dd5f1e40c80b97271e3244d587a0834208b3192fef5ebfa6afa1260f"
+        "zip": "https://github.com/appflare/catalog/releases/download/ember@0.6.1/ember-0.6.1.zip",
+        "manifest": "https://github.com/appflare/catalog/releases/download/ember@0.6.1/manifest.json",
+        "sig": "https://github.com/appflare/catalog/releases/download/ember@0.6.1/manifest.sig",
+        "digest": "9eca431fa1ca425a9ca101a1d3c4e9b34bcecd3ee420e66dc61412235fef4b6d"
       },
       "tier": "artifact",
       "plan": "free",
       "requires": [
         "r2"
       ],
-      "lastVerified": "2026-11-29T12:42:37.000Z",
+      "lastVerified": null,
       "authors": [
         {
           "name": "NYLLON",
@@ -8422,19 +8422,19 @@
         "Obsidian Sync"
       ],
       "addedAt": "2026-09-27T04:47:37+03:00",
-      "version": "0.5.7",
+      "version": "0.5.8",
       "artifacts": {
-        "zip": "https://github.com/appflare/catalog/releases/download/synch@0.5.7/synch-0.5.7.zip",
-        "manifest": "https://github.com/appflare/catalog/releases/download/synch@0.5.7/manifest.json",
-        "sig": "https://github.com/appflare/catalog/releases/download/synch@0.5.7/manifest.sig",
-        "digest": "eeb716d90d68adc68550703ec396416534ed96b716dfa620f943ef40b23bef8b"
+        "zip": "https://github.com/appflare/catalog/releases/download/synch@0.5.8/synch-0.5.8.zip",
+        "manifest": "https://github.com/appflare/catalog/releases/download/synch@0.5.8/manifest.json",
+        "sig": "https://github.com/appflare/catalog/releases/download/synch@0.5.8/manifest.sig",
+        "digest": "b16e3b700ffcae25b26bc369bebabbdb84c59eb822067ceb10d0d60ac723c514"
       },
       "tier": "artifact",
       "plan": "free",
       "requires": [
         "r2"
       ],
-      "lastVerified": "2026-11-29T12:53:53.000Z",
+      "lastVerified": null,
       "authors": [
         {
           "name": "Synch",
