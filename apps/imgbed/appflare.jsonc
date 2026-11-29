@@ -24,7 +24,7 @@
   "revision": 5,
   "authors": [{ "name": "MarSeventh", "url": "https://home.sanyue.site", "github": "MarSeventh" }],
   "maintainers": ["MendyLanda"],
-  "source": { "ref": "v2.7.8", "sha": "b0fc780ee2afd1a6f9d606adcba8c581699c884b" },
+  "source": { "ref": "v2.7.9", "sha": "cfcd5d934f630f3fb3bee4743540d9db6c802697" },
   "install": {
     "packageManager": "npm",
     // Upstream's Workers deployment. The Worker wraps the Pages Functions in
