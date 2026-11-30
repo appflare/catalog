@@ -33,7 +33,7 @@
   // v1.1.4 is the web and Worker release; the repository's float-v* tags
   // belong to the desktop companion app and are not versions of this entry.
   // The bump bot reads only v-prefixed semver tags, which are the web ones.
-  "source": { "ref": "v1.3.0", "sha": "6f765dd401f406a8188728402064ca524caae754" },
+  "source": { "ref": "v1.4.0", "sha": "49442e1137029ab1e302ec0c171114182113a9e6" },
   "install": {
     "packageManager": "npm",
     "wranglerConfig": "wrangler.jsonc",
