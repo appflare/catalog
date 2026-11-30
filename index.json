@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T14:54:36.568Z",
+  "generatedAt": "2026-11-30T15:36:23.223Z",
   "apps": [
     {
       "slug": "2fa",
@@ -571,64 +571,6 @@
         "sha256": "f6ea336a773d0c5c56df102f3774f2228223473f42121d64d90ef497b354e33f",
         "keyId": "catalog-2026-09",
         "signature": "iDImK1yZWQtAPaqXztqEzIPhsT4n23qYQlANhdne/VepD5kX/nzy+D+P7AOV+U4WOuvc+vLh10KLjfOHpNytBg=="
-      },
-      "accessOffer": "offered"
-    },
-    {
-      "slug": "bashupload",
-      "repo": "DullJZ/bashupload-r2",
-      "name": "BashUpload",
-      "summary": "Upload a file from the terminal with curl or from a browser and get a link that works for one download or until it expires, with an optional password, on R2.",
-      "tagline": "Share files from your browser or terminal with expiring links",
-      "features": [
-        "Upload files by dragging them into a browser or using curl",
-        "Share text directly from the terminal without creating a file",
-        "Delete a shared file after its first download",
-        "Allow repeated downloads until a chosen expiry time",
-        "Require a password for every upload and download"
-      ],
-      "alternativeTo": [
-        "WeTransfer"
-      ],
-      "addedAt": "2026-09-27T11:44:15+03:00",
-      "version": "0.0.0-20260801.1049015",
-      "artifacts": {
-        "zip": "https://github.com/appflare/catalog/releases/download/bashupload@0.0.0-20260801.1049015/bashupload-0.0.0-20260801.1049015.zip",
-        "manifest": "https://github.com/appflare/catalog/releases/download/bashupload@0.0.0-20260801.1049015/manifest.json",
-        "sig": "https://github.com/appflare/catalog/releases/download/bashupload@0.0.0-20260801.1049015/manifest.sig",
-        "digest": "5f61dd0f312c3378acf3b1382020d5463b2cff5cd10d01b32179ad21351831ae"
-      },
-      "tier": "artifact",
-      "plan": "free",
-      "requires": [
-        "r2"
-      ],
-      "lastVerified": "2026-11-30T14:30:13.000Z",
-      "authors": [
-        {
-          "name": "DullJZ",
-          "url": "https://www.jz-home.top",
-          "github": "DullJZ"
-        }
-      ],
-      "maintainers": [
-        "MendyLanda"
-      ],
-      "services": [
-        "r2",
-        "cron"
-      ],
-      "categories": [
-        "files",
-        "sharing"
-      ],
-      "license": "NONE",
-      "revision": 5,
-      "catalogManifest": {
-        "url": "https://appflare.github.io/catalog/apps/bashupload/manifest.json",
-        "sha256": "2bfd54ca3767530d64ccd1abe65ac1d0659c9ee22f1e43d627ca808fe45a3a34",
-        "keyId": "catalog-2026-09",
-        "signature": "YVWFJzq741TBL5aT1pyXjUiG8PWa1fyS+T7EuovUiQdDe5DFiwa7O3PeDMZx/1HVJio4vEuu5oHdy8KrpUVPCg=="
       },
       "accessOffer": "offered"
     },
@@ -1692,17 +1634,17 @@
         "Termius"
       ],
       "addedAt": "2026-09-26T23:19:31+03:00",
-      "version": "0.0.0-20261125.8145aad",
+      "version": "0.0.0-20261129.f0e4afe",
       "artifacts": {
-        "zip": "https://github.com/appflare/catalog/releases/download/cloudssh@0.0.0-20261125.8145aad/cloudssh-0.0.0-20261125.8145aad.zip",
-        "manifest": "https://github.com/appflare/catalog/releases/download/cloudssh@0.0.0-20261125.8145aad/manifest.json",
-        "sig": "https://github.com/appflare/catalog/releases/download/cloudssh@0.0.0-20261125.8145aad/manifest.sig",
-        "digest": "50e26f02297c1357bc4d422859558111b3c4bbf5a6837550ffe0e77832ffe81d"
+        "zip": "https://github.com/appflare/catalog/releases/download/cloudssh@0.0.0-20261129.f0e4afe/cloudssh-0.0.0-20261129.f0e4afe.zip",
+        "manifest": "https://github.com/appflare/catalog/releases/download/cloudssh@0.0.0-20261129.f0e4afe/manifest.json",
+        "sig": "https://github.com/appflare/catalog/releases/download/cloudssh@0.0.0-20261129.f0e4afe/manifest.sig",
+        "digest": "606a9c6fd058f7459d1896101c712e43969cb7b2721ad8d0ef05a91ce361c7fa"
       },
       "tier": "artifact",
       "plan": "free",
       "requires": [],
-      "lastVerified": "2026-11-30T14:32:21.000Z",
+      "lastVerified": null,
       "authors": [
         {
           "name": "TanXin",
@@ -4026,19 +3968,19 @@
         "Postimages"
       ],
       "addedAt": "2026-09-27T06:13:42+03:00",
-      "version": "2.7.8",
+      "version": "2.7.9",
       "artifacts": {
-        "zip": "https://github.com/appflare/catalog/releases/download/imgbed@2.7.8/imgbed-2.7.8.zip",
-        "manifest": "https://github.com/appflare/catalog/releases/download/imgbed@2.7.8/manifest.json",
-        "sig": "https://github.com/appflare/catalog/releases/download/imgbed@2.7.8/manifest.sig",
-        "digest": "8b474f6078255dc6e6780c6978c7226b4396b5d2e4ac665acd2f900014c9505e"
+        "zip": "https://github.com/appflare/catalog/releases/download/imgbed@2.7.9/imgbed-2.7.9.zip",
+        "manifest": "https://github.com/appflare/catalog/releases/download/imgbed@2.7.9/manifest.json",
+        "sig": "https://github.com/appflare/catalog/releases/download/imgbed@2.7.9/manifest.sig",
+        "digest": "1eb14aab41548d9e25a6e91becf1eb828c5e5cc93838a5ec637adaa6528ed99d"
       },
       "tier": "artifact",
       "plan": "free",
       "requires": [
         "r2"
       ],
-      "lastVerified": "2026-11-30T14:38:08.000Z",
+      "lastVerified": null,
       "authors": [
         {
           "name": "MarSeventh",
@@ -4662,17 +4604,17 @@
         "Feedly"
       ],
       "addedAt": "2026-09-27T12:03:21+03:00",
-      "version": "0.0.0-20261124.da3a928",
+      "version": "0.0.0-20261128.7f57354",
       "artifacts": {
-        "zip": "https://github.com/appflare/catalog/releases/download/larafeed@0.0.0-20261124.da3a928/larafeed-0.0.0-20261124.da3a928.zip",
-        "manifest": "https://github.com/appflare/catalog/releases/download/larafeed@0.0.0-20261124.da3a928/manifest.json",
-        "sig": "https://github.com/appflare/catalog/releases/download/larafeed@0.0.0-20261124.da3a928/manifest.sig",
-        "digest": "7b47caead61c88cecce322f6b2b670347391a1c58c3b7ab57305688015bfe90c"
+        "zip": "https://github.com/appflare/catalog/releases/download/larafeed@0.0.0-20261128.7f57354/larafeed-0.0.0-20261128.7f57354.zip",
+        "manifest": "https://github.com/appflare/catalog/releases/download/larafeed@0.0.0-20261128.7f57354/manifest.json",
+        "sig": "https://github.com/appflare/catalog/releases/download/larafeed@0.0.0-20261128.7f57354/manifest.sig",
+        "digest": "91d7f01e7d2591be9e7ff440485b3e9471490ada6d0b439121fb2ff814224f5f"
       },
       "tier": "artifact",
       "plan": "free",
       "requires": [],
-      "lastVerified": "2026-11-30T14:39:36.000Z",
+      "lastVerified": null,
       "authors": [
         {
           "name": "Stanislas",
