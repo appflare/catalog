@@ -31,7 +31,7 @@
   // Upstream's tags (bashupload-0.1.0, chart-v0.1.0) name its Docker image
   // and Helm chart, not the Worker, and are not versions the bump bot reads,
   // so the entry follows the default branch by commit.
-  "source": { "ref": "main", "sha": "104901548e0b436fed269e445c4d23a0cfb043a6" },
+  "source": { "ref": "main", "sha": "e7ad53e4830d52b540e2d2587473165f9e8b1e2e" },
   "install": {
     "packageManager": "npm",
     // No build: wrangler bundles src/index.js and serves public/ as static
