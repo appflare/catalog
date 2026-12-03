@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T03:34:58.178Z",
+  "generatedAt": "2026-12-03T03:57:30.756Z",
   "apps": [
     {
       "slug": "2fa",
@@ -77,19 +77,19 @@
         "Notion"
       ],
       "addedAt": "2026-09-27T06:02:01+03:00",
-      "version": "0.0.0-20261126.b50d864",
+      "version": "0.0.0-20261201.c24539f",
       "artifacts": {
-        "zip": "https://github.com/appflare/catalog/releases/download/888wiki@0.0.0-20261126.b50d864/888wiki-0.0.0-20261126.b50d864.zip",
-        "manifest": "https://github.com/appflare/catalog/releases/download/888wiki@0.0.0-20261126.b50d864/manifest.json",
-        "sig": "https://github.com/appflare/catalog/releases/download/888wiki@0.0.0-20261126.b50d864/manifest.sig",
-        "digest": "395d7b2977e35ee96333fc92275dbb08536295c23c6b907877f36fa7b327f8e6"
+        "zip": "https://github.com/appflare/catalog/releases/download/888wiki@0.0.0-20261201.c24539f/888wiki-0.0.0-20261201.c24539f.zip",
+        "manifest": "https://github.com/appflare/catalog/releases/download/888wiki@0.0.0-20261201.c24539f/manifest.json",
+        "sig": "https://github.com/appflare/catalog/releases/download/888wiki@0.0.0-20261201.c24539f/manifest.sig",
+        "digest": "020b545c1a8f379e7260f35a62120201940e88cbf4040f94ca224610640470d1"
       },
       "tier": "artifact",
       "plan": "free",
       "requires": [
         "r2"
       ],
-      "lastVerified": "2026-12-03T03:09:42.000Z",
+      "lastVerified": null,
       "authors": [
         {
           "name": "DAVID888",
@@ -1092,17 +1092,17 @@
         "Netdata"
       ],
       "addedAt": "2026-09-27T10:46:59+03:00",
-      "version": "0.0.0-20261123.1e4931f",
+      "version": "0.0.0-20261201.a1c78a5",
       "artifacts": {
-        "zip": "https://github.com/appflare/catalog/releases/download/cf-server-monitor@0.0.0-20261123.1e4931f/cf-server-monitor-0.0.0-20261123.1e4931f.zip",
-        "manifest": "https://github.com/appflare/catalog/releases/download/cf-server-monitor@0.0.0-20261123.1e4931f/manifest.json",
-        "sig": "https://github.com/appflare/catalog/releases/download/cf-server-monitor@0.0.0-20261123.1e4931f/manifest.sig",
-        "digest": "e8a652188074ca18b43fcbfb5cb56406889b288a30f56d35ccc11ff35639feeb"
+        "zip": "https://github.com/appflare/catalog/releases/download/cf-server-monitor@0.0.0-20261201.a1c78a5/cf-server-monitor-0.0.0-20261201.a1c78a5.zip",
+        "manifest": "https://github.com/appflare/catalog/releases/download/cf-server-monitor@0.0.0-20261201.a1c78a5/manifest.json",
+        "sig": "https://github.com/appflare/catalog/releases/download/cf-server-monitor@0.0.0-20261201.a1c78a5/manifest.sig",
+        "digest": "70677ec06ca40a11098771855aa1d551fe745c7bb88b9db030645b4a75b6b207"
       },
       "tier": "artifact",
       "plan": "free",
       "requires": [],
-      "lastVerified": "2026-12-03T03:11:22.000Z",
+      "lastVerified": null,
       "authors": [
         {
           "name": "huilang-me",
@@ -1686,17 +1686,17 @@
         "Termius"
       ],
       "addedAt": "2026-09-26T23:19:31+03:00",
-      "version": "0.0.0-20261129.f0e4afe",
+      "version": "0.0.0-20261201.6b52926",
       "artifacts": {
-        "zip": "https://github.com/appflare/catalog/releases/download/cloudssh@0.0.0-20261129.f0e4afe/cloudssh-0.0.0-20261129.f0e4afe.zip",
-        "manifest": "https://github.com/appflare/catalog/releases/download/cloudssh@0.0.0-20261129.f0e4afe/manifest.json",
-        "sig": "https://github.com/appflare/catalog/releases/download/cloudssh@0.0.0-20261129.f0e4afe/manifest.sig",
-        "digest": "606a9c6fd058f7459d1896101c712e43969cb7b2721ad8d0ef05a91ce361c7fa"
+        "zip": "https://github.com/appflare/catalog/releases/download/cloudssh@0.0.0-20261201.6b52926/cloudssh-0.0.0-20261201.6b52926.zip",
+        "manifest": "https://github.com/appflare/catalog/releases/download/cloudssh@0.0.0-20261201.6b52926/manifest.json",
+        "sig": "https://github.com/appflare/catalog/releases/download/cloudssh@0.0.0-20261201.6b52926/manifest.sig",
+        "digest": "0644a3b1c14924f4f25624669a91a391576cee3baef660a304a7f1b1ecc48a21"
       },
       "tier": "artifact",
       "plan": "free",
       "requires": [],
-      "lastVerified": "2026-12-03T03:12:42.000Z",
+      "lastVerified": null,
       "authors": [
         {
           "name": "TanXin",
@@ -2701,19 +2701,19 @@
         "Campfire"
       ],
       "addedAt": "2026-11-10T07:33:09Z",
-      "version": "0.6.1",
+      "version": "0.7.0",
       "artifacts": {
-        "zip": "https://github.com/appflare/catalog/releases/download/ember@0.6.1/ember-0.6.1.zip",
-        "manifest": "https://github.com/appflare/catalog/releases/download/ember@0.6.1/manifest.json",
-        "sig": "https://github.com/appflare/catalog/releases/download/ember@0.6.1/manifest.sig",
-        "digest": "9eca431fa1ca425a9ca101a1d3c4e9b34bcecd3ee420e66dc61412235fef4b6d"
+        "zip": "https://github.com/appflare/catalog/releases/download/ember@0.7.0/ember-0.7.0.zip",
+        "manifest": "https://github.com/appflare/catalog/releases/download/ember@0.7.0/manifest.json",
+        "sig": "https://github.com/appflare/catalog/releases/download/ember@0.7.0/manifest.sig",
+        "digest": "c382fbf439cdc3dc2fa045871c054d6b424a23698d654b45e127c89ae5523765"
       },
       "tier": "artifact",
       "plan": "free",
       "requires": [
         "r2"
       ],
-      "lastVerified": "2026-12-03T03:15:24.000Z",
+      "lastVerified": null,
       "authors": [
         {
           "name": "NYLLON",
@@ -5984,17 +5984,17 @@
         "BrowserLeaks"
       ],
       "addedAt": "2026-09-27T10:46:59+03:00",
-      "version": "0.0.0-20261121.a232cb5",
+      "version": "0.0.0-20261201.de3e11f",
       "artifacts": {
-        "zip": "https://github.com/appflare/catalog/releases/download/one-ip@0.0.0-20261121.a232cb5/one-ip-0.0.0-20261121.a232cb5.zip",
-        "manifest": "https://github.com/appflare/catalog/releases/download/one-ip@0.0.0-20261121.a232cb5/manifest.json",
-        "sig": "https://github.com/appflare/catalog/releases/download/one-ip@0.0.0-20261121.a232cb5/manifest.sig",
-        "digest": "e1cfe7fd3eef2d7322490552b0544ea61280000ce3dbe6d94ecd3ff523048c7f"
+        "zip": "https://github.com/appflare/catalog/releases/download/one-ip@0.0.0-20261201.de3e11f/one-ip-0.0.0-20261201.de3e11f.zip",
+        "manifest": "https://github.com/appflare/catalog/releases/download/one-ip@0.0.0-20261201.de3e11f/manifest.json",
+        "sig": "https://github.com/appflare/catalog/releases/download/one-ip@0.0.0-20261201.de3e11f/manifest.sig",
+        "digest": "30aaa9ada8677c36c8b77ccdb987962caa9ab69fc6b1d749ab74231e59f2deb1"
       },
       "tier": "artifact",
       "plan": "free",
       "requires": [],
-      "lastVerified": "2026-12-03T03:21:51.000Z",
+      "lastVerified": null,
       "authors": [
         {
           "name": "Hu Zhihui",
@@ -6116,12 +6116,12 @@
         "Ahrefs"
       ],
       "addedAt": "2026-09-24T08:09:39+03:00",
-      "version": "0.1.32",
+      "version": "0.1.33",
       "artifacts": {
-        "zip": "https://github.com/appflare/catalog/releases/download/open-seo@0.1.32/open-seo-0.1.32.zip",
-        "manifest": "https://github.com/appflare/catalog/releases/download/open-seo@0.1.32/manifest.json",
-        "sig": "https://github.com/appflare/catalog/releases/download/open-seo@0.1.32/manifest.sig",
-        "digest": "1dcf429a74d83db0178db0d7537369ba1375270d8e722d8f9da93b58f9fed893"
+        "zip": "https://github.com/appflare/catalog/releases/download/open-seo@0.1.33/open-seo-0.1.33.zip",
+        "manifest": "https://github.com/appflare/catalog/releases/download/open-seo@0.1.33/manifest.json",
+        "sig": "https://github.com/appflare/catalog/releases/download/open-seo@0.1.33/manifest.sig",
+        "digest": "da35f12d6170636764e65f33dfdd4de5b8a07bd914e9f2da3c93734e99fb4f62"
       },
       "tier": "artifact",
       "plan": "free",
@@ -6129,7 +6129,7 @@
         "r2",
         "access"
       ],
-      "lastVerified": "2026-12-03T03:23:15.000Z",
+      "lastVerified": null,
       "authors": [
         {
           "name": "Ben Senescu",
