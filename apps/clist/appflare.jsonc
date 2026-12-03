@@ -32,7 +32,7 @@
   "maintainers": ["MendyLanda"],
   // Pinned to master: the latest tag, v1.2.0, predates the repository's
   // LICENSE file and the wrangler.jsonc.example this entry builds from.
-  "source": { "ref": "master", "sha": "1d21eb0e9ac5298b1b2b58876e8b051683bfc7e2" },
+  "source": { "ref": "master", "sha": "f6468527ab828e185bdb46b9611035f6ce4e4ab1" },
   "install": {
     "packageManager": "npm",
     // Upstream keeps its config only as an example to copy.
