@@ -25,7 +25,7 @@
   "categories": ["email", "productivity"],
   "authors": [{ "name": "HQBase", "url": "https://hqbase.io", "github": "HQBase" }],
   "maintainers": ["MendyLanda"],
-  "source": { "ref": "v1.4.7", "sha": "7fb57b7fcabc378935840d101c4b244e2bd71101" },
+  "source": { "ref": "v1.4.8", "sha": "037ee97c8ab851f74a4b07c7bdb5665530c7f348" },
   "install": {
     "packageManager": "pnpm",
     "wranglerConfig": "wrangler.jsonc",
