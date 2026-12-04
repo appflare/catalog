@@ -19,7 +19,7 @@
   "revision": 3,
   "authors": [{ "name": "cwxia0s", "github": "cwxiaos" }],
   "maintainers": ["MendyLanda"],
-  "source": { "ref": "v2.2.6", "sha": "03ba2fe92c28dbe47bcdb5472fb8d8fe6fc888cd" },
+  "source": { "ref": "v2.3.6", "sha": "4ad6123567bc52880ad1e3f0c4dee41b6f5b9bca" },
   "install": {
     "packageManager": "npm",
     // Upstream commits no lockfile and has no runtime dependencies: the Worker
