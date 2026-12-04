@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T05:16:07.161Z",
+  "generatedAt": "2026-12-04T05:21:56.907Z",
   "apps": [
     {
       "slug": "2fa",
@@ -415,12 +415,12 @@
         "Store promotional mail without sending it to the AI provider"
       ],
       "addedAt": "2026-09-27T06:14:13+03:00",
-      "version": "0.0.0-20261107.9df547b",
+      "version": "0.0.0-20261202.dc6cf43",
       "artifacts": {
-        "zip": "https://github.com/appflare/catalog/releases/download/auth-inbox@0.0.0-20261107.9df547b/auth-inbox-0.0.0-20261107.9df547b.zip",
-        "manifest": "https://github.com/appflare/catalog/releases/download/auth-inbox@0.0.0-20261107.9df547b/manifest.json",
-        "sig": "https://github.com/appflare/catalog/releases/download/auth-inbox@0.0.0-20261107.9df547b/manifest.sig",
-        "digest": "e35e5cc57383af037cf74c86dd9784d7075106428ebb6b07019bd5841aa293b8"
+        "zip": "https://github.com/appflare/catalog/releases/download/auth-inbox@0.0.0-20261202.dc6cf43/auth-inbox-0.0.0-20261202.dc6cf43.zip",
+        "manifest": "https://github.com/appflare/catalog/releases/download/auth-inbox@0.0.0-20261202.dc6cf43/manifest.json",
+        "sig": "https://github.com/appflare/catalog/releases/download/auth-inbox@0.0.0-20261202.dc6cf43/manifest.sig",
+        "digest": "2c26d73e57882abe749e278bfbfd265e7cef3b552db9bf44d6f3b193737e34d5"
       },
       "tier": "artifact",
       "plan": "free",
@@ -428,7 +428,7 @@
         "zone",
         "email-routing"
       ],
-      "lastVerified": "2026-12-04T04:50:55.000Z",
+      "lastVerified": null,
       "authors": [
         {
           "name": "Tony Chen",
@@ -3951,12 +3951,12 @@
         "Front"
       ],
       "addedAt": "2026-09-27T06:02:01+03:00",
-      "version": "1.4.7",
+      "version": "1.4.8",
       "artifacts": {
-        "zip": "https://github.com/appflare/catalog/releases/download/hqbase@1.4.7/hqbase-1.4.7.zip",
-        "manifest": "https://github.com/appflare/catalog/releases/download/hqbase@1.4.7/manifest.json",
-        "sig": "https://github.com/appflare/catalog/releases/download/hqbase@1.4.7/manifest.sig",
-        "digest": "a396c4b0df704234eda4b1b5693f36aecde0fbf2e040737c629f602d93c6dbea"
+        "zip": "https://github.com/appflare/catalog/releases/download/hqbase@1.4.8/hqbase-1.4.8.zip",
+        "manifest": "https://github.com/appflare/catalog/releases/download/hqbase@1.4.8/manifest.json",
+        "sig": "https://github.com/appflare/catalog/releases/download/hqbase@1.4.8/manifest.sig",
+        "digest": "ea7f8ebec54b8e9b124b5bb34130766caaa69379aa5763faaf77db5a82282286"
       },
       "tier": "artifact",
       "plan": "paid",
@@ -7432,17 +7432,17 @@
         "Restrict feed requests with an optional access key"
       ],
       "addedAt": "2026-09-27T12:13:25+03:00",
-      "version": "1.5.1",
+      "version": "1.5.2",
       "artifacts": {
-        "zip": "https://github.com/appflare/catalog/releases/download/rsshub-never-die@1.5.1/rsshub-never-die-1.5.1.zip",
-        "manifest": "https://github.com/appflare/catalog/releases/download/rsshub-never-die@1.5.1/manifest.json",
-        "sig": "https://github.com/appflare/catalog/releases/download/rsshub-never-die@1.5.1/manifest.sig",
-        "digest": "8a8bf4d607004c08a5903d4ff1843ec404270a816efad881216f0af14b17a574"
+        "zip": "https://github.com/appflare/catalog/releases/download/rsshub-never-die@1.5.2/rsshub-never-die-1.5.2.zip",
+        "manifest": "https://github.com/appflare/catalog/releases/download/rsshub-never-die@1.5.2/manifest.json",
+        "sig": "https://github.com/appflare/catalog/releases/download/rsshub-never-die@1.5.2/manifest.sig",
+        "digest": "41ddf99a07a92db03eae6e2827851befd01ab4206f9303f2f4df7f7399c08430"
       },
       "tier": "artifact",
       "plan": "free",
       "requires": [],
-      "lastVerified": "2026-12-04T05:05:43.000Z",
+      "lastVerified": null,
       "authors": [
         {
           "name": "CaoMeiYouRen",
@@ -8416,19 +8416,19 @@
         "Obsidian Sync"
       ],
       "addedAt": "2026-09-27T04:47:37+03:00",
-      "version": "0.5.8",
+      "version": "0.5.10",
       "artifacts": {
-        "zip": "https://github.com/appflare/catalog/releases/download/synch@0.5.8/synch-0.5.8.zip",
-        "manifest": "https://github.com/appflare/catalog/releases/download/synch@0.5.8/manifest.json",
-        "sig": "https://github.com/appflare/catalog/releases/download/synch@0.5.8/manifest.sig",
-        "digest": "b16e3b700ffcae25b26bc369bebabbdb84c59eb822067ceb10d0d60ac723c514"
+        "zip": "https://github.com/appflare/catalog/releases/download/synch@0.5.10/synch-0.5.10.zip",
+        "manifest": "https://github.com/appflare/catalog/releases/download/synch@0.5.10/manifest.json",
+        "sig": "https://github.com/appflare/catalog/releases/download/synch@0.5.10/manifest.sig",
+        "digest": "5c6a7917e96419c68f0ed1158c476e53ca21ebf2a9e86db9425923e6c0da6b36"
       },
       "tier": "artifact",
       "plan": "free",
       "requires": [
         "r2"
       ],
-      "lastVerified": "2026-12-04T05:08:29.000Z",
+      "lastVerified": null,
       "authors": [
         {
           "name": "Synch",
