@@ -18,7 +18,7 @@
   "categories": ["email", "business"],
   "authors": [{ "name": "Softwaiz", "url": "https://gentlemail.dev", "github": "Softwaiz" }],
   "maintainers": ["MendyLanda"],
-  "source": { "ref": "v0.9.0", "sha": "d48f6893c78e60329f0a42d46deb801aa941cb96" },
+  "source": { "ref": "v0.10.0", "sha": "9710413153b90b2c6658f68cdeb69973c48f4eda" },
   "install": {
     "packageManager": "pnpm",
     // The source config. The Worker is built with RedwoodSDK and Cloudflare's
