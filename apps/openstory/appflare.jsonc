@@ -28,7 +28,7 @@
   ],
   "maintainers": ["MendyLanda"],
   // Upstream has no release tags, so the entry follows the default branch by commit.
-  "source": { "ref": "main", "sha": "1cbca38ee6e6dc4b2c4c7bd78604e061747080ce" },
+  "source": { "ref": "main", "sha": "27df9b25ff10ead41eb4c17d7fb844a011f80af0" },
   "install": {
     "packageManager": "bun",
     // The config's default environment is what upstream's Deploy to
