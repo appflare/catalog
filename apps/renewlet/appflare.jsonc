@@ -20,7 +20,7 @@
   "revision": 3,
   "authors": [{ "name": "zhiyingzhou", "url": "https://renewlet.cc", "github": "zhiyingzzhou" }],
   "maintainers": ["MendyLanda"],
-  "source": { "ref": "v0.3.39", "sha": "b7422c99d2124202d5455f5172d34742dd7cf783" },
+  "source": { "ref": "v0.3.40", "sha": "5a7ad56a26134fc8f71610790c231d34816f2e8b" },
   "install": {
     // A pnpm 11 workspace: the Worker in apps/worker, the React app in
     // apps/web, both installed from the root lockfile.
