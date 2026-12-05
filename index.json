@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T05:21:56.907Z",
+  "generatedAt": "2026-12-05T13:04:26.375Z",
   "apps": [
     {
       "slug": "2fa",
@@ -29,7 +29,7 @@
       "tier": "artifact",
       "plan": "free",
       "requires": [],
-      "lastVerified": "2026-12-04T04:50:15.000Z",
+      "lastVerified": "2026-12-05T12:38:24.000Z",
       "authors": [
         {
           "name": "wuzf",
@@ -89,7 +89,7 @@
       "requires": [
         "r2"
       ],
-      "lastVerified": "2026-12-04T04:50:27.000Z",
+      "lastVerified": "2026-12-05T12:39:08.000Z",
       "authors": [
         {
           "name": "DAVID888",
@@ -175,7 +175,7 @@
         "workers-ai",
         "access"
       ],
-      "lastVerified": "2026-12-04T04:50:21.000Z",
+      "lastVerified": "2026-12-05T12:38:51.000Z",
       "authors": [
         {
           "name": "Cloudflare",
@@ -248,7 +248,7 @@
         "zone",
         "email-routing"
       ],
-      "lastVerified": "2026-12-04T04:50:18.000Z",
+      "lastVerified": "2026-12-05T12:38:45.000Z",
       "authors": [
         {
           "name": "BESTRUI",
@@ -301,7 +301,7 @@
       "tier": "artifact",
       "plan": "free",
       "requires": [],
-      "lastVerified": "2026-12-04T04:50:03.000Z",
+      "lastVerified": "2026-12-05T12:38:28.000Z",
       "authors": [
         {
           "name": "Rohan Prasad",
@@ -368,7 +368,7 @@
       "tier": "artifact",
       "plan": "free",
       "requires": [],
-      "lastVerified": "2026-12-04T04:50:27.000Z",
+      "lastVerified": "2026-12-05T12:38:34.000Z",
       "authors": [
         {
           "name": "Daniel Carrillo",
@@ -428,7 +428,7 @@
         "zone",
         "email-routing"
       ],
-      "lastVerified": null,
+      "lastVerified": "2026-12-05T12:39:18.000Z",
       "authors": [
         {
           "name": "Tony Chen",
@@ -489,7 +489,7 @@
       "tier": "artifact",
       "plan": "free",
       "requires": [],
-      "lastVerified": "2026-12-04T04:50:51.000Z",
+      "lastVerified": "2026-12-05T12:39:10.000Z",
       "authors": [
         {
           "name": "Malith Rukshan",
@@ -548,7 +548,7 @@
       "tier": "artifact",
       "plan": "free",
       "requires": [],
-      "lastVerified": "2026-12-04T04:50:55.000Z",
+      "lastVerified": "2026-12-05T12:39:11.000Z",
       "authors": [
         {
           "name": "cwxia0s",
@@ -603,7 +603,7 @@
       "requires": [
         "r2"
       ],
-      "lastVerified": "2026-12-04T04:51:02.000Z",
+      "lastVerified": "2026-12-05T12:39:23.000Z",
       "authors": [
         {
           "name": "DullJZ",
@@ -655,7 +655,7 @@
       "tier": "artifact",
       "plan": "free",
       "requires": [],
-      "lastVerified": "2026-12-04T04:51:20.000Z",
+      "lastVerified": "2026-12-05T12:39:37.000Z",
       "authors": [
         {
           "name": "Gaurav",
@@ -717,7 +717,7 @@
       "tier": "artifact",
       "plan": "free",
       "requires": [],
-      "lastVerified": "2026-12-04T04:50:58.000Z",
+      "lastVerified": "2026-12-05T12:39:58.000Z",
       "authors": [
         {
           "name": "Alain",
@@ -788,7 +788,7 @@
       "requires": [
         "r2"
       ],
-      "lastVerified": "2026-12-04T04:51:28.000Z",
+      "lastVerified": "2026-12-05T12:39:49.000Z",
       "authors": [
         {
           "name": "Murat Erkin Cicek",
@@ -855,7 +855,7 @@
       "tier": "artifact",
       "plan": "free",
       "requires": [],
-      "lastVerified": "2026-12-04T04:51:34.000Z",
+      "lastVerified": "2026-12-05T12:39:52.000Z",
       "authors": [
         {
           "name": "reliefe",
@@ -917,7 +917,7 @@
       "tier": "artifact",
       "plan": "free",
       "requires": [],
-      "lastVerified": "2026-12-04T04:51:46.000Z",
+      "lastVerified": "2026-12-05T12:39:52.000Z",
       "authors": [
         {
           "name": "xyTom",
@@ -974,7 +974,7 @@
       "requires": [
         "r2"
       ],
-      "lastVerified": "2026-12-04T04:51:52.000Z",
+      "lastVerified": "2026-12-05T12:40:43.000Z",
       "authors": [
         {
           "name": "Firefly",
@@ -1040,7 +1040,7 @@
       "tier": "artifact",
       "plan": "free",
       "requires": [],
-      "lastVerified": "2026-12-04T04:51:58.000Z",
+      "lastVerified": "2026-12-05T12:40:16.000Z",
       "authors": [
         {
           "name": "Diana Sari",
@@ -1102,7 +1102,7 @@
       "tier": "artifact",
       "plan": "free",
       "requires": [],
-      "lastVerified": "2026-12-04T04:52:02.000Z",
+      "lastVerified": "2026-12-05T12:40:37.000Z",
       "authors": [
         {
           "name": "huilang-me",
@@ -1182,7 +1182,7 @@
       "tier": "artifact",
       "plan": "free",
       "requires": [],
-      "lastVerified": "2026-12-04T04:52:11.000Z",
+      "lastVerified": "2026-12-05T12:40:45.000Z",
       "authors": [
         {
           "name": "SCSHIRKER",
@@ -1234,7 +1234,7 @@
       "tier": "artifact",
       "plan": "free",
       "requires": [],
-      "lastVerified": "2026-12-04T04:52:08.000Z",
+      "lastVerified": "2026-12-05T12:40:28.000Z",
       "authors": [
         {
           "name": "TBXark",
@@ -1299,7 +1299,7 @@
       "requires": [
         "r2"
       ],
-      "lastVerified": "2026-12-04T04:52:29.000Z",
+      "lastVerified": "2026-12-05T12:40:53.000Z",
       "authors": [
         {
           "name": "bitoceango",
@@ -1362,7 +1362,7 @@
       "tier": "artifact",
       "plan": "free",
       "requires": [],
-      "lastVerified": "2026-12-04T04:52:36.000Z",
+      "lastVerified": "2026-12-05T12:41:12.000Z",
       "authors": [
         {
           "name": "ooyyh",
@@ -1492,7 +1492,7 @@
       "tier": "artifact",
       "plan": "free",
       "requires": [],
-      "lastVerified": "2026-12-04T04:52:57.000Z",
+      "lastVerified": "2026-12-05T12:41:22.000Z",
       "authors": [
         {
           "name": "Cloudflare",
@@ -1564,7 +1564,7 @@
         "analytics-engine",
         "manager:spread-jobs"
       ],
-      "lastVerified": "2026-12-04T04:53:10.000Z",
+      "lastVerified": "2026-12-05T12:41:51.000Z",
       "authors": [
         {
           "name": "The Frostbase Authors",
@@ -1629,7 +1629,7 @@
       "tier": "artifact",
       "plan": "free",
       "requires": [],
-      "lastVerified": "2026-12-04T04:52:54.000Z",
+      "lastVerified": "2026-12-05T12:41:37.000Z",
       "authors": [
         {
           "name": "Wesley Yang",
@@ -1696,7 +1696,7 @@
       "tier": "artifact",
       "plan": "free",
       "requires": [],
-      "lastVerified": "2026-12-04T04:53:09.000Z",
+      "lastVerified": "2026-12-05T12:41:33.000Z",
       "authors": [
         {
           "name": "TanXin",
@@ -1822,7 +1822,7 @@
       "tier": "artifact",
       "plan": "free",
       "requires": [],
-      "lastVerified": "2026-12-04T04:53:20.000Z",
+      "lastVerified": "2026-12-05T12:42:03.000Z",
       "authors": [
         {
           "name": "heartalborada",
@@ -1872,7 +1872,7 @@
       "requires": [
         "r2"
       ],
-      "lastVerified": "2026-12-04T04:53:39.000Z",
+      "lastVerified": "2026-12-05T12:42:08.000Z",
       "authors": [
         {
           "name": "Ben Vinegar",
@@ -1947,7 +1947,7 @@
       "tier": "artifact",
       "plan": "free",
       "requires": [],
-      "lastVerified": "2026-12-04T04:53:41.000Z",
+      "lastVerified": "2026-12-05T12:42:17.000Z",
       "authors": [
         {
           "name": "Mendy Landa",
@@ -2005,7 +2005,7 @@
       "tier": "artifact",
       "plan": "free",
       "requires": [],
-      "lastVerified": "2026-12-04T04:53:43.000Z",
+      "lastVerified": "2026-12-05T12:42:40.000Z",
       "authors": [
         {
           "name": "Felix Lu",
@@ -2067,7 +2067,7 @@
       "requires": [
         "workers-ai"
       ],
-      "lastVerified": "2026-12-04T04:53:54.000Z",
+      "lastVerified": "2026-12-05T12:42:30.000Z",
       "authors": [
         {
           "name": "Asutorufa",
@@ -2128,7 +2128,7 @@
         "email-routing",
         "access"
       ],
-      "lastVerified": "2026-12-04T04:53:53.000Z",
+      "lastVerified": "2026-12-05T12:42:39.000Z",
       "authors": [
         {
           "name": "Léo Colombaro",
@@ -2247,7 +2247,7 @@
       "requires": [
         "r2"
       ],
-      "lastVerified": "2026-12-04T04:54:34.000Z",
+      "lastVerified": "2026-12-05T12:43:02.000Z",
       "authors": [
         {
           "name": "aozorae",
@@ -2319,7 +2319,7 @@
       "requires": [
         "r2"
       ],
-      "lastVerified": "2026-12-04T04:55:26.000Z",
+      "lastVerified": "2026-12-05T12:43:41.000Z",
       "authors": [
         {
           "name": "tianma-if",
@@ -2375,7 +2375,7 @@
       "tier": "artifact",
       "plan": "free",
       "requires": [],
-      "lastVerified": "2026-12-04T04:54:28.000Z",
+      "lastVerified": "2026-12-05T12:43:26.000Z",
       "authors": [
         {
           "name": "ggyy",
@@ -2445,7 +2445,7 @@
       "tier": "artifact",
       "plan": "free",
       "requires": [],
-      "lastVerified": "2026-12-04T04:54:28.000Z",
+      "lastVerified": "2026-12-05T12:43:03.000Z",
       "authors": [
         {
           "name": "Nitin Hayaran",
@@ -2503,7 +2503,7 @@
       "tier": "artifact",
       "plan": "free",
       "requires": [],
-      "lastVerified": "2026-12-04T04:54:39.000Z",
+      "lastVerified": "2026-12-05T12:43:29.000Z",
       "authors": [
         {
           "name": "Shawn Bure",
@@ -2574,7 +2574,7 @@
         "email-routing",
         "r2"
       ],
-      "lastVerified": "2026-12-04T04:54:56.000Z",
+      "lastVerified": "2026-12-05T12:43:23.000Z",
       "authors": [
         {
           "name": "Gabriel Massadas",
@@ -2713,7 +2713,7 @@
       "requires": [
         "r2"
       ],
-      "lastVerified": "2026-12-04T04:56:00.000Z",
+      "lastVerified": "2026-12-05T12:44:29.000Z",
       "authors": [
         {
           "name": "NYLLON",
@@ -2825,7 +2825,7 @@
       "requires": [
         "r2"
       ],
-      "lastVerified": "2026-12-04T04:56:00.000Z",
+      "lastVerified": "2026-12-05T12:44:48.000Z",
       "authors": [
         {
           "name": "EmDash",
@@ -2891,7 +2891,7 @@
       "tier": "artifact",
       "plan": "free",
       "requires": [],
-      "lastVerified": "2026-12-04T04:55:19.000Z",
+      "lastVerified": "2026-12-05T12:45:13.000Z",
       "authors": [
         {
           "name": "XiaoDingSiRen",
@@ -3056,7 +3056,7 @@
       "tier": "artifact",
       "plan": "free",
       "requires": [],
-      "lastVerified": "2026-12-04T04:57:00.000Z",
+      "lastVerified": "2026-12-05T12:45:02.000Z",
       "authors": [
         {
           "name": "Mike Evans",
@@ -3188,7 +3188,7 @@
       "tier": "artifact",
       "plan": "free",
       "requires": [],
-      "lastVerified": "2026-12-04T04:56:06.000Z",
+      "lastVerified": "2026-12-05T12:44:39.000Z",
       "authors": [
         {
           "name": "LOGI",
@@ -3248,7 +3248,7 @@
       "tier": "artifact",
       "plan": "free",
       "requires": [],
-      "lastVerified": "2026-12-04T04:56:23.000Z",
+      "lastVerified": "2026-12-05T12:45:13.000Z",
       "authors": [
         {
           "name": "chthollyphile",
@@ -3300,7 +3300,7 @@
       "tier": "artifact",
       "plan": "free",
       "requires": [],
-      "lastVerified": "2026-12-04T04:56:39.000Z",
+      "lastVerified": "2026-12-05T12:45:06.000Z",
       "authors": [
         {
           "name": "Bohdan Petryshyn",
@@ -3367,7 +3367,7 @@
         "zone",
         "email-routing"
       ],
-      "lastVerified": "2026-12-04T04:56:53.000Z",
+      "lastVerified": "2026-12-05T12:45:41.000Z",
       "authors": [
         {
           "name": "iding",
@@ -3464,7 +3464,7 @@
       "tier": "artifact",
       "plan": "free",
       "requires": [],
-      "lastVerified": "2026-12-04T04:56:49.000Z",
+      "lastVerified": "2026-12-05T12:45:24.000Z",
       "authors": [
         {
           "name": "dargy",
@@ -3894,7 +3894,7 @@
       "tier": "artifact",
       "plan": "free",
       "requires": [],
-      "lastVerified": "2026-12-04T04:57:52.000Z",
+      "lastVerified": "2026-12-05T12:48:57.000Z",
       "authors": [
         {
           "name": "TGDash",
@@ -4032,7 +4032,7 @@
       "requires": [
         "r2"
       ],
-      "lastVerified": "2026-12-04T04:58:17.000Z",
+      "lastVerified": "2026-12-05T12:46:52.000Z",
       "authors": [
         {
           "name": "MarSeventh",
@@ -4203,7 +4203,7 @@
         "r2",
         "workers-ai"
       ],
-      "lastVerified": "2026-12-04T04:58:23.000Z",
+      "lastVerified": "2026-12-05T12:46:59.000Z",
       "authors": [
         {
           "name": "Shuai",
@@ -4273,7 +4273,7 @@
       "requires": [
         "analytics-engine"
       ],
-      "lastVerified": "2026-12-04T04:59:11.000Z",
+      "lastVerified": "2026-12-05T12:47:48.000Z",
       "authors": [
         {
           "name": "RavelloH",
@@ -4373,7 +4373,7 @@
       "requires": [
         "analytics-engine"
       ],
-      "lastVerified": "2026-12-04T04:58:43.000Z",
+      "lastVerified": "2026-12-05T12:47:40.000Z",
       "authors": [
         {
           "name": "Jairon Landa",
@@ -4501,7 +4501,7 @@
       "tier": "artifact",
       "plan": "free",
       "requires": [],
-      "lastVerified": "2026-12-03T03:18:25.000Z",
+      "lastVerified": "2026-12-05T12:48:26.000Z",
       "authors": [
         {
           "name": "Jina AI",
@@ -4545,7 +4545,7 @@
       "tier": "artifact",
       "plan": "free",
       "requires": [],
-      "lastVerified": "2026-12-04T04:58:55.000Z",
+      "lastVerified": "2026-12-05T12:48:25.000Z",
       "authors": [
         {
           "name": "Gabe",
@@ -4601,7 +4601,7 @@
       "tier": "artifact",
       "plan": "free",
       "requires": [],
-      "lastVerified": "2026-12-04T04:59:09.000Z",
+      "lastVerified": "2026-12-05T12:48:19.000Z",
       "authors": [
         {
           "name": "Saiday",
@@ -4730,7 +4730,7 @@
       "tier": "artifact",
       "plan": "free",
       "requires": [],
-      "lastVerified": "2026-12-04T04:59:40.000Z",
+      "lastVerified": "2026-12-05T12:49:08.000Z",
       "authors": [
         {
           "name": "JeffreyCA",
@@ -4782,7 +4782,7 @@
       "tier": "artifact",
       "plan": "free",
       "requires": [],
-      "lastVerified": "2026-12-04T04:59:47.000Z",
+      "lastVerified": "2026-12-05T12:49:11.000Z",
       "authors": [
         {
           "name": "rxliuli",
@@ -4837,7 +4837,7 @@
         "email-routing",
         "r2"
       ],
-      "lastVerified": "2026-12-04T04:59:58.000Z",
+      "lastVerified": "2026-12-05T12:49:23.000Z",
       "authors": [
         {
           "name": "TBXark",
@@ -4912,7 +4912,7 @@
         "email-routing",
         "r2"
       ],
-      "lastVerified": "2026-12-04T04:59:49.000Z",
+      "lastVerified": "2026-12-05T12:49:25.000Z",
       "authors": [
         {
           "name": "Vincent Yang",
@@ -5113,7 +5113,7 @@
         "analytics-engine",
         "r2"
       ],
-      "lastVerified": "2026-12-04T05:00:24.000Z",
+      "lastVerified": "2026-12-05T12:49:52.000Z",
       "authors": [
         {
           "name": "Or May-Paz",
@@ -5192,7 +5192,7 @@
       "tier": "artifact",
       "plan": "free",
       "requires": [],
-      "lastVerified": "2026-12-04T05:00:21.000Z",
+      "lastVerified": "2026-12-05T12:50:04.000Z",
       "authors": [
         {
           "name": "azu",
@@ -5252,7 +5252,7 @@
       "requires": [
         "r2"
       ],
-      "lastVerified": "2026-12-04T05:01:16.000Z",
+      "lastVerified": "2026-12-05T12:50:51.000Z",
       "authors": [
         {
           "name": "Listen Notes",
@@ -5417,7 +5417,7 @@
       "requires": [
         "access"
       ],
-      "lastVerified": "2026-12-04T05:00:49.000Z",
+      "lastVerified": "2026-12-05T12:50:33.000Z",
       "authors": [
         {
           "name": "Daniel Yang",
@@ -5497,7 +5497,7 @@
       "tier": "artifact",
       "plan": "free",
       "requires": [],
-      "lastVerified": "2026-12-04T05:00:50.000Z",
+      "lastVerified": "2026-12-05T12:50:31.000Z",
       "authors": [
         {
           "name": "Cloudflare",
@@ -5623,7 +5623,7 @@
       "tier": "artifact",
       "plan": "free",
       "requires": [],
-      "lastVerified": "2026-12-04T05:00:55.000Z",
+      "lastVerified": "2026-12-05T12:50:39.000Z",
       "authors": [
         {
           "name": "TheSmallHanCat",
@@ -5685,7 +5685,7 @@
         "zone",
         "email-routing"
       ],
-      "lastVerified": "2026-12-04T05:01:20.000Z",
+      "lastVerified": "2026-12-05T12:50:52.000Z",
       "authors": [
         {
           "name": "mskatoni",
@@ -5734,7 +5734,7 @@
       "tier": "artifact",
       "plan": "free",
       "requires": [],
-      "lastVerified": "2026-12-04T05:01:24.000Z",
+      "lastVerified": "2026-12-05T12:51:09.000Z",
       "authors": [
         {
           "name": "Shuai",
@@ -5855,7 +5855,7 @@
       "requires": [
         "r2"
       ],
-      "lastVerified": "2026-12-04T05:01:59.000Z",
+      "lastVerified": "2026-12-05T12:51:35.000Z",
       "authors": [
         {
           "name": "Arjun Krishna",
@@ -5926,7 +5926,7 @@
         "email-routing",
         "r2"
       ],
-      "lastVerified": "2026-12-04T05:02:37.000Z",
+      "lastVerified": "2026-12-05T12:52:13.000Z",
       "authors": [
         {
           "name": "OmniMail contributors",
@@ -5994,7 +5994,7 @@
       "tier": "artifact",
       "plan": "free",
       "requires": [],
-      "lastVerified": "2026-12-04T05:02:15.000Z",
+      "lastVerified": "2026-12-05T12:51:32.000Z",
       "authors": [
         {
           "name": "Hu Zhihui",
@@ -6061,7 +6061,7 @@
       "requires": [
         "r2"
       ],
-      "lastVerified": "2026-12-04T05:02:01.000Z",
+      "lastVerified": "2026-12-05T12:51:44.000Z",
       "authors": [
         {
           "name": "Frad Lee",
@@ -6129,7 +6129,7 @@
         "r2",
         "access"
       ],
-      "lastVerified": "2026-12-04T05:03:14.000Z",
+      "lastVerified": "2026-12-05T12:52:33.000Z",
       "authors": [
         {
           "name": "Ben Senescu",
@@ -6204,7 +6204,7 @@
       "tier": "artifact",
       "plan": "free",
       "requires": [],
-      "lastVerified": "2026-12-04T05:02:28.000Z",
+      "lastVerified": "2026-12-05T12:52:14.000Z",
       "authors": [
         {
           "name": "PublicAffairs",
@@ -6260,7 +6260,7 @@
       "requires": [
         "analytics-engine"
       ],
-      "lastVerified": "2026-12-04T05:02:53.000Z",
+      "lastVerified": "2026-12-05T12:52:35.000Z",
       "authors": [
         {
           "name": "OpenShort.link contributors",
@@ -6394,7 +6394,7 @@
       "requires": [
         "r2"
       ],
-      "lastVerified": "2026-12-04T05:03:12.000Z",
+      "lastVerified": "2026-12-05T12:53:10.000Z",
       "authors": [
         {
           "name": "Sharzy",
@@ -6445,7 +6445,7 @@
       "tier": "artifact",
       "plan": "free",
       "requires": [],
-      "lastVerified": "2026-12-04T05:03:27.000Z",
+      "lastVerified": "2026-12-05T12:52:57.000Z",
       "authors": [
         {
           "name": "James Ross",
@@ -6507,7 +6507,7 @@
       "requires": [
         "browser-rendering"
       ],
-      "lastVerified": "2026-12-04T05:04:10.000Z",
+      "lastVerified": "2026-12-05T12:54:15.000Z",
       "authors": [
         {
           "name": "Cloudflare",
@@ -6577,7 +6577,7 @@
       "tier": "artifact",
       "plan": "free",
       "requires": [],
-      "lastVerified": "2026-12-04T05:03:56.000Z",
+      "lastVerified": "2026-12-05T12:53:17.000Z",
       "authors": [
         {
           "name": "tao-t356",
@@ -6636,7 +6636,7 @@
         "r2",
         "access"
       ],
-      "lastVerified": "2026-12-04T05:04:23.000Z",
+      "lastVerified": "2026-12-05T12:54:05.000Z",
       "authors": [
         {
           "name": "Thomas Dickson",
@@ -6795,7 +6795,7 @@
       "requires": [
         "r2"
       ],
-      "lastVerified": "2026-12-04T05:04:17.000Z",
+      "lastVerified": "2026-12-05T12:54:15.000Z",
       "authors": [
         {
           "name": "Irasubiza Divin Prince",
@@ -6888,7 +6888,7 @@
         "r2",
         "access"
       ],
-      "lastVerified": "2026-12-04T05:04:23.000Z",
+      "lastVerified": "2026-12-05T12:53:47.000Z",
       "authors": [
         {
           "name": "Gabriel Massadas",
@@ -6964,7 +6964,7 @@
       "requires": [
         "r2"
       ],
-      "lastVerified": "2026-12-04T05:04:37.000Z",
+      "lastVerified": "2026-12-05T12:54:07.000Z",
       "authors": [
         {
           "name": "Aber",
@@ -7082,7 +7082,7 @@
       "tier": "artifact",
       "plan": "free",
       "requires": [],
-      "lastVerified": "2026-12-04T05:05:18.000Z",
+      "lastVerified": "2026-12-05T12:54:52.000Z",
       "authors": [
         {
           "name": "YuriCrystal",
@@ -7138,7 +7138,7 @@
       "tier": "artifact",
       "plan": "free",
       "requires": [],
-      "lastVerified": "2026-12-04T05:05:02.000Z",
+      "lastVerified": "2026-12-05T12:54:47.000Z",
       "authors": [
         {
           "name": "Harshal Gajjar",
@@ -7442,7 +7442,7 @@
       "tier": "artifact",
       "plan": "free",
       "requires": [],
-      "lastVerified": null,
+      "lastVerified": "2026-12-05T12:55:25.000Z",
       "authors": [
         {
           "name": "CaoMeiYouRen",
@@ -7488,7 +7488,7 @@
       "tier": "artifact",
       "plan": "free",
       "requires": [],
-      "lastVerified": "2026-12-04T05:06:03.000Z",
+      "lastVerified": "2026-12-05T12:55:20.000Z",
       "authors": [
         {
           "name": "hwa",
@@ -7539,7 +7539,7 @@
       "tier": "artifact",
       "plan": "free",
       "requires": [],
-      "lastVerified": "2026-12-04T05:05:57.000Z",
+      "lastVerified": "2026-12-05T12:55:33.000Z",
       "authors": [
         {
           "name": "Ozan van Oosten-Şener",
@@ -7589,7 +7589,7 @@
       "tier": "artifact",
       "plan": "free",
       "requires": [],
-      "lastVerified": "2026-12-04T05:07:28.000Z",
+      "lastVerified": "2026-12-05T12:56:50.000Z",
       "authors": [
         {
           "name": "Christopher",
@@ -7645,7 +7645,7 @@
       "requires": [
         "r2"
       ],
-      "lastVerified": "2026-12-04T05:06:59.000Z",
+      "lastVerified": "2026-12-05T12:56:15.000Z",
       "authors": [
         {
           "name": "Fayaz Ahmed",
@@ -7705,7 +7705,7 @@
       "requires": [
         "workers-ai"
       ],
-      "lastVerified": "2026-12-04T05:07:07.000Z",
+      "lastVerified": "2026-12-05T12:55:54.000Z",
       "authors": [
         {
           "name": "Rahil Pirani",
@@ -7872,7 +7872,7 @@
       "requires": [
         "workers-ai"
       ],
-      "lastVerified": "2026-12-04T05:06:46.000Z",
+      "lastVerified": "2026-12-05T12:56:19.000Z",
       "authors": [
         {
           "name": "SemanticSearch.ai",
@@ -7930,7 +7930,7 @@
         "r2",
         "access"
       ],
-      "lastVerified": "2026-12-04T05:06:44.000Z",
+      "lastVerified": "2026-12-05T12:56:21.000Z",
       "authors": [
         {
           "name": "Phillip Jones",
@@ -7999,7 +7999,7 @@
       "requires": [
         "r2"
       ],
-      "lastVerified": "2026-12-04T05:07:28.000Z",
+      "lastVerified": "2026-12-05T12:56:34.000Z",
       "authors": [
         {
           "name": "Jinkun Sun",
@@ -8071,7 +8071,7 @@
       "tier": "artifact",
       "plan": "free",
       "requires": [],
-      "lastVerified": "2026-12-04T05:07:49.000Z",
+      "lastVerified": "2026-12-05T12:56:59.000Z",
       "authors": [
         {
           "name": "Oddbit",
@@ -8167,7 +8167,7 @@
         "r2",
         "workers-ai"
       ],
-      "lastVerified": "2026-12-04T05:07:30.000Z",
+      "lastVerified": "2026-12-05T12:58:52.000Z",
       "authors": [
         {
           "name": "miantiao",
@@ -8247,7 +8247,7 @@
       "tier": "artifact",
       "plan": "free",
       "requires": [],
-      "lastVerified": "2026-12-04T05:07:36.000Z",
+      "lastVerified": "2026-12-05T12:57:05.000Z",
       "authors": [
         {
           "name": "AEtherside",
@@ -8309,7 +8309,7 @@
       "tier": "artifact",
       "plan": "free",
       "requires": [],
-      "lastVerified": "2026-12-04T05:08:43.000Z",
+      "lastVerified": "2026-12-05T12:57:58.000Z",
       "authors": [
         {
           "name": "pleaseai",
@@ -8375,7 +8375,7 @@
       "tier": "artifact",
       "plan": "free",
       "requires": [],
-      "lastVerified": "2026-12-04T05:08:56.000Z",
+      "lastVerified": "2026-12-05T12:58:18.000Z",
       "authors": [
         {
           "name": "Sveltia",
@@ -8428,7 +8428,7 @@
       "requires": [
         "r2"
       ],
-      "lastVerified": null,
+      "lastVerified": "2026-12-05T12:57:47.000Z",
       "authors": [
         {
           "name": "Synch",
@@ -8495,7 +8495,7 @@
       "requires": [
         "workers-ai"
       ],
-      "lastVerified": "2026-12-03T03:28:25.000Z",
+      "lastVerified": "2026-12-05T12:57:45.000Z",
       "authors": [
         {
           "name": "Roc Yu",
@@ -8568,7 +8568,7 @@
       "tier": "artifact",
       "plan": "free",
       "requires": [],
-      "lastVerified": "2026-12-04T05:08:25.000Z",
+      "lastVerified": "2026-12-05T12:57:36.000Z",
       "authors": [
         {
           "name": "sduoduo233",
@@ -8617,7 +8617,7 @@
         "zone",
         "email-routing"
       ],
-      "lastVerified": "2026-12-04T05:08:39.000Z",
+      "lastVerified": "2026-12-05T12:58:15.000Z",
       "authors": [
         {
           "name": "Hiroto Masato",
@@ -8677,7 +8677,7 @@
       "requires": [
         "access"
       ],
-      "lastVerified": "2026-12-04T05:09:22.000Z",
+      "lastVerified": "2026-12-05T12:58:21.000Z",
       "authors": [
         {
           "name": "Kashiwa",
@@ -8738,7 +8738,7 @@
       "tier": "artifact",
       "plan": "free",
       "requires": [],
-      "lastVerified": "2026-12-04T05:09:12.000Z",
+      "lastVerified": "2026-12-05T12:58:20.000Z",
       "authors": [
         {
           "name": "Javis",
@@ -8795,7 +8795,7 @@
       "requires": [
         "r2"
       ],
-      "lastVerified": "2026-12-04T05:09:29.000Z",
+      "lastVerified": "2026-12-05T12:58:46.000Z",
       "authors": [
         {
           "name": "Adishwar Rishi",
@@ -8851,7 +8851,7 @@
       "tier": "artifact",
       "plan": "free",
       "requires": [],
-      "lastVerified": "2026-12-04T05:09:18.000Z",
+      "lastVerified": "2026-12-05T12:58:43.000Z",
       "authors": [
         {
           "name": "Will Walker",
@@ -8902,7 +8902,7 @@
       "tier": "artifact",
       "plan": "free",
       "requires": [],
-      "lastVerified": "2026-12-04T05:09:45.000Z",
+      "lastVerified": "2026-12-05T12:59:11.000Z",
       "authors": [
         {
           "name": "Howard",
@@ -8953,7 +8953,7 @@
       "tier": "artifact",
       "plan": "free",
       "requires": [],
-      "lastVerified": "2026-12-04T05:10:04.000Z",
+      "lastVerified": "2026-12-05T12:58:54.000Z",
       "authors": [
         {
           "name": "Confidence Okoghenun",
@@ -9012,7 +9012,7 @@
       "tier": "artifact",
       "plan": "free",
       "requires": [],
-      "lastVerified": "2026-12-04T05:09:50.000Z",
+      "lastVerified": "2026-12-05T12:58:57.000Z",
       "authors": [
         {
           "name": "XiaoGe",
@@ -9074,7 +9074,7 @@
       "tier": "artifact",
       "plan": "free",
       "requires": [],
-      "lastVerified": "2026-12-04T05:09:55.000Z",
+      "lastVerified": "2026-12-05T12:59:11.000Z",
       "authors": [
         {
           "name": "little_cup",
@@ -9123,7 +9123,7 @@
       "requires": [
         "browser-rendering"
       ],
-      "lastVerified": "2026-12-04T05:10:23.000Z",
+      "lastVerified": "2026-12-05T12:59:30.000Z",
       "authors": [
         {
           "name": "Gabriel Massadas",
@@ -9178,7 +9178,7 @@
         "workers-ai",
         "r2"
       ],
-      "lastVerified": "2026-12-04T05:10:09.000Z",
+      "lastVerified": "2026-12-05T12:59:26.000Z",
       "authors": [
         {
           "name": "Asa",
@@ -9236,7 +9236,7 @@
       "requires": [
         "r2"
       ],
-      "lastVerified": "2026-12-04T05:10:48.000Z",
+      "lastVerified": "2026-12-05T12:59:42.000Z",
       "authors": [
         {
           "name": "xiadd",
@@ -9301,7 +9301,7 @@
       "requires": [
         "r2"
       ],
-      "lastVerified": "2026-12-04T05:10:55.000Z",
+      "lastVerified": "2026-12-05T12:59:35.000Z",
       "authors": [
         {
           "name": "Kavin",
