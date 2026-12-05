@@ -23,7 +23,7 @@
   "revision": 4,
   "authors": [{ "name": "Kashiwa", "url": "https://ternssh.com", "github": "haradakashiwa" }],
   "maintainers": ["MendyLanda"],
-  "source": { "ref": "v0.0.16", "sha": "42f36f9564bb1e493c4535d81151b5071dfeddf5" },
+  "source": { "ref": "v0.0.18", "sha": "f6695fff52d179ed7714dcbaf2e1750ad63da74d" },
   "install": {
     "packageManager": "npm",
     "wranglerConfig": "wrangler.jsonc",
