@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T13:02:16.125Z",
+  "generatedAt": "2026-12-06T13:38:29.246Z",
   "apps": [
     {
       "slug": "2fa",
@@ -358,17 +358,17 @@
         "UptimeRobot"
       ],
       "addedAt": "2026-09-27T04:47:37+03:00",
-      "version": "0.0.0-20261128.2f91b2b",
+      "version": "0.0.0-20261205.7273597",
       "artifacts": {
-        "zip": "https://github.com/appflare/catalog/releases/download/atalaya@0.0.0-20261128.2f91b2b/atalaya-0.0.0-20261128.2f91b2b.zip",
-        "manifest": "https://github.com/appflare/catalog/releases/download/atalaya@0.0.0-20261128.2f91b2b/manifest.json",
-        "sig": "https://github.com/appflare/catalog/releases/download/atalaya@0.0.0-20261128.2f91b2b/manifest.sig",
-        "digest": "da149cf558d73fc38216b474663e31b2444570f4da367db657edb9443c6d13c8"
+        "zip": "https://github.com/appflare/catalog/releases/download/atalaya@0.0.0-20261205.7273597/atalaya-0.0.0-20261205.7273597.zip",
+        "manifest": "https://github.com/appflare/catalog/releases/download/atalaya@0.0.0-20261205.7273597/manifest.json",
+        "sig": "https://github.com/appflare/catalog/releases/download/atalaya@0.0.0-20261205.7273597/manifest.sig",
+        "digest": "242992947c568fc8c4163a398e6b68467905f3b4fcd36c26fa7af6e38f119882"
       },
       "tier": "artifact",
       "plan": "free",
       "requires": [],
-      "lastVerified": "2026-12-06T12:39:10.000Z",
+      "lastVerified": null,
       "authors": [
         {
           "name": "Daniel Carrillo",
@@ -1686,17 +1686,17 @@
         "Termius"
       ],
       "addedAt": "2026-09-26T23:19:31+03:00",
-      "version": "0.0.0-20261201.6b52926",
+      "version": "0.0.0-20261205.c9e9f9f",
       "artifacts": {
-        "zip": "https://github.com/appflare/catalog/releases/download/cloudssh@0.0.0-20261201.6b52926/cloudssh-0.0.0-20261201.6b52926.zip",
-        "manifest": "https://github.com/appflare/catalog/releases/download/cloudssh@0.0.0-20261201.6b52926/manifest.json",
-        "sig": "https://github.com/appflare/catalog/releases/download/cloudssh@0.0.0-20261201.6b52926/manifest.sig",
-        "digest": "0644a3b1c14924f4f25624669a91a391576cee3baef660a304a7f1b1ecc48a21"
+        "zip": "https://github.com/appflare/catalog/releases/download/cloudssh@0.0.0-20261205.c9e9f9f/cloudssh-0.0.0-20261205.c9e9f9f.zip",
+        "manifest": "https://github.com/appflare/catalog/releases/download/cloudssh@0.0.0-20261205.c9e9f9f/manifest.json",
+        "sig": "https://github.com/appflare/catalog/releases/download/cloudssh@0.0.0-20261205.c9e9f9f/manifest.sig",
+        "digest": "f87155c56abed09b8a08c69df73681fbc9ddb6627d29be1d6efe0b8b054ec847"
       },
       "tier": "artifact",
       "plan": "free",
       "requires": [],
-      "lastVerified": "2026-12-06T12:41:59.000Z",
+      "lastVerified": null,
       "authors": [
         {
           "name": "TanXin",
@@ -6116,12 +6116,12 @@
         "Ahrefs"
       ],
       "addedAt": "2026-09-24T08:09:39+03:00",
-      "version": "0.1.33",
+      "version": "0.1.34",
       "artifacts": {
-        "zip": "https://github.com/appflare/catalog/releases/download/open-seo@0.1.33/open-seo-0.1.33.zip",
-        "manifest": "https://github.com/appflare/catalog/releases/download/open-seo@0.1.33/manifest.json",
-        "sig": "https://github.com/appflare/catalog/releases/download/open-seo@0.1.33/manifest.sig",
-        "digest": "da35f12d6170636764e65f33dfdd4de5b8a07bd914e9f2da3c93734e99fb4f62"
+        "zip": "https://github.com/appflare/catalog/releases/download/open-seo@0.1.34/open-seo-0.1.34.zip",
+        "manifest": "https://github.com/appflare/catalog/releases/download/open-seo@0.1.34/manifest.json",
+        "sig": "https://github.com/appflare/catalog/releases/download/open-seo@0.1.34/manifest.sig",
+        "digest": "da2261980d41ef94dc0d15ee528ddac9d40b3c96f8572de8504636d60089ee98"
       },
       "tier": "artifact",
       "plan": "free",
@@ -6129,7 +6129,7 @@
         "r2",
         "access"
       ],
-      "lastVerified": "2026-12-06T12:51:43.000Z",
+      "lastVerified": null,
       "authors": [
         {
           "name": "Ben Senescu",
@@ -6952,19 +6952,19 @@
         "Lock files while editing in clients that support locking"
       ],
       "addedAt": "2026-09-27T11:44:15+03:00",
-      "version": "0.0.0-20261011.6ce5bfe",
+      "version": "0.0.0-20261205.5214e03",
       "artifacts": {
-        "zip": "https://github.com/appflare/catalog/releases/download/r2-webdav@0.0.0-20261011.6ce5bfe/r2-webdav-0.0.0-20261011.6ce5bfe.zip",
-        "manifest": "https://github.com/appflare/catalog/releases/download/r2-webdav@0.0.0-20261011.6ce5bfe/manifest.json",
-        "sig": "https://github.com/appflare/catalog/releases/download/r2-webdav@0.0.0-20261011.6ce5bfe/manifest.sig",
-        "digest": "7d06269eceb1ad7c91b4f7bbe8f1d6069af61bb59f0c407d7633de096ba036de"
+        "zip": "https://github.com/appflare/catalog/releases/download/r2-webdav@0.0.0-20261205.5214e03/r2-webdav-0.0.0-20261205.5214e03.zip",
+        "manifest": "https://github.com/appflare/catalog/releases/download/r2-webdav@0.0.0-20261205.5214e03/manifest.json",
+        "sig": "https://github.com/appflare/catalog/releases/download/r2-webdav@0.0.0-20261205.5214e03/manifest.sig",
+        "digest": "36b5c888665c2328e79509722ad73a1fc8b112f8895b38bf79baea9a4ce7ccbc"
       },
       "tier": "artifact",
       "plan": "free",
       "requires": [
         "r2"
       ],
-      "lastVerified": "2026-12-06T12:52:41.000Z",
+      "lastVerified": null,
       "authors": [
         {
           "name": "Aber",
@@ -7285,19 +7285,19 @@
         "Bobby"
       ],
       "addedAt": "2026-09-27T12:02:55+03:00",
-      "version": "0.3.39",
+      "version": "0.3.40",
       "artifacts": {
-        "zip": "https://github.com/appflare/catalog/releases/download/renewlet@0.3.39/renewlet-0.3.39.zip",
-        "manifest": "https://github.com/appflare/catalog/releases/download/renewlet@0.3.39/manifest.json",
-        "sig": "https://github.com/appflare/catalog/releases/download/renewlet@0.3.39/manifest.sig",
-        "digest": "fbfc11de1fee12e2134eca45f946cf49321a339b7c1e726a47a5499f2db1a6c4"
+        "zip": "https://github.com/appflare/catalog/releases/download/renewlet@0.3.40/renewlet-0.3.40.zip",
+        "manifest": "https://github.com/appflare/catalog/releases/download/renewlet@0.3.40/manifest.json",
+        "sig": "https://github.com/appflare/catalog/releases/download/renewlet@0.3.40/manifest.sig",
+        "digest": "44d39f5e4e0e1a449c1e29de185e95b88cd0cc4ad7bc7bc45b0a1d67aa4bd572"
       },
       "tier": "artifact",
       "plan": "free",
       "requires": [
         "r2"
       ],
-      "lastVerified": "2026-12-06T12:53:46.000Z",
+      "lastVerified": null,
       "authors": [
         {
           "name": "zhiyingzhou",
