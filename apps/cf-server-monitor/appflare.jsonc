@@ -27,7 +27,7 @@
   "authors": [{ "name": "huilang-me", "github": "huilang-me" }],
   "maintainers": ["MendyLanda"],
   // Upstream has no release tags, so the entry follows the default branch by commit.
-  "source": { "ref": "main", "sha": "a1c78a5fb77c83e4a151f73167e959de1985d0f5" },
+  "source": { "ref": "main", "sha": "9e21fa8c9a804bb2332dcc8ef833cab4f23a2c6c" },
   "install": {
     "packageManager": "npm",
     // The config upstream's Deploy button reads. Its D1 binding names no
