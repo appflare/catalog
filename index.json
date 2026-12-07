@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T14:43:49.880Z",
+  "generatedAt": "2026-12-07T15:31:22.058Z",
   "apps": [
     {
       "slug": "2fa",
@@ -3884,17 +3884,17 @@
         "NOWPayments"
       ],
       "addedAt": "2026-09-27T10:46:59+03:00",
-      "version": "0.0.0-20261113.a536062",
+      "version": "0.0.0-20261116.290f270",
       "artifacts": {
-        "zip": "https://github.com/appflare/catalog/releases/download/hashpay@0.0.0-20261113.a536062/hashpay-0.0.0-20261113.a536062.zip",
-        "manifest": "https://github.com/appflare/catalog/releases/download/hashpay@0.0.0-20261113.a536062/manifest.json",
-        "sig": "https://github.com/appflare/catalog/releases/download/hashpay@0.0.0-20261113.a536062/manifest.sig",
-        "digest": "de06694b1f11bae052b8fe0e85410091d1bbd38c9d2085d6817a1e4725d303bf"
+        "zip": "https://github.com/appflare/catalog/releases/download/hashpay@0.0.0-20261116.290f270/hashpay-0.0.0-20261116.290f270.zip",
+        "manifest": "https://github.com/appflare/catalog/releases/download/hashpay@0.0.0-20261116.290f270/manifest.json",
+        "sig": "https://github.com/appflare/catalog/releases/download/hashpay@0.0.0-20261116.290f270/manifest.sig",
+        "digest": "3034af57a7db32f54430b69ca72f3ef287783542e19315347a29a5bbccbc20cd"
       },
       "tier": "artifact",
       "plan": "free",
       "requires": [],
-      "lastVerified": "2026-12-07T14:23:43.000Z",
+      "lastVerified": null,
       "authors": [
         {
           "name": "TGDash",
@@ -4656,17 +4656,17 @@
         "Feedly"
       ],
       "addedAt": "2026-09-27T12:03:21+03:00",
-      "version": "0.0.0-20261128.7f57354",
+      "version": "0.0.0-20261205.c16ea2e",
       "artifacts": {
-        "zip": "https://github.com/appflare/catalog/releases/download/larafeed@0.0.0-20261128.7f57354/larafeed-0.0.0-20261128.7f57354.zip",
-        "manifest": "https://github.com/appflare/catalog/releases/download/larafeed@0.0.0-20261128.7f57354/manifest.json",
-        "sig": "https://github.com/appflare/catalog/releases/download/larafeed@0.0.0-20261128.7f57354/manifest.sig",
-        "digest": "91d7f01e7d2591be9e7ff440485b3e9471490ada6d0b439121fb2ff814224f5f"
+        "zip": "https://github.com/appflare/catalog/releases/download/larafeed@0.0.0-20261205.c16ea2e/larafeed-0.0.0-20261205.c16ea2e.zip",
+        "manifest": "https://github.com/appflare/catalog/releases/download/larafeed@0.0.0-20261205.c16ea2e/manifest.json",
+        "sig": "https://github.com/appflare/catalog/releases/download/larafeed@0.0.0-20261205.c16ea2e/manifest.sig",
+        "digest": "03b5e5ebee7cb0bbb1477dcf8d1e479e38cd7a3df646110c9ce81b028d99f6b9"
       },
       "tier": "artifact",
       "plan": "free",
       "requires": [],
-      "lastVerified": "2026-12-07T14:26:17.000Z",
+      "lastVerified": null,
       "authors": [
         {
           "name": "Stanislas",
@@ -4694,7 +4694,7 @@
       "services": [
         "kv",
         "d1",
-        "queues",
+        "workflows",
         "cron",
         "images"
       ],
