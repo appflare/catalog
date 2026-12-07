@@ -27,8 +27,8 @@
   // deepcrawl@ prefix as a version, cannot move this pin: move source to the
   // newest deepcrawl@ tag and source.version with it by hand.
   "source": {
-    "ref": "deepcrawl@0.5.5",
-    "sha": "c40e8e567b7d85b36bf45aa6b5d828249e1831ba",
+    "ref": "deepcrawl@0.5.7",
+    "sha": "be0c116de4eab234eb6b0f313d15dd4dca85e7b1",
     "version": "0.5.5"
   },
   "install": {
