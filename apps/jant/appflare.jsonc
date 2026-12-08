@@ -37,7 +37,7 @@
   "maintainers": ["MendyLanda"],
   // The starter has no tags; upstream commits to main with each Jant release
   // ("sync with jant v0.8.0"), so the pin follows main.
-  "source": { "ref": "main", "sha": "71816e81e5714cbb8eae82a790149cf816f96c8d" },
+  "source": { "ref": "main", "sha": "549bea957de7a4dae0c5010b440f8b328b4f6c7e" },
   "install": {
     "packageManager": "npm",
     // No build: @jant/core ships its Worker code and its built client
