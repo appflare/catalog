@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T15:22:23.225Z",
+  "generatedAt": "2026-12-08T15:43:20.142Z",
   "apps": [
     {
       "slug": "2fa",
@@ -1092,17 +1092,17 @@
         "Netdata"
       ],
       "addedAt": "2026-09-27T10:46:59+03:00",
-      "version": "0.0.0-20261201.a1c78a5",
+      "version": "0.0.0-20261207.9e21fa8",
       "artifacts": {
-        "zip": "https://github.com/appflare/catalog/releases/download/cf-server-monitor@0.0.0-20261201.a1c78a5/cf-server-monitor-0.0.0-20261201.a1c78a5.zip",
-        "manifest": "https://github.com/appflare/catalog/releases/download/cf-server-monitor@0.0.0-20261201.a1c78a5/manifest.json",
-        "sig": "https://github.com/appflare/catalog/releases/download/cf-server-monitor@0.0.0-20261201.a1c78a5/manifest.sig",
-        "digest": "70677ec06ca40a11098771855aa1d551fe745c7bb88b9db030645b4a75b6b207"
+        "zip": "https://github.com/appflare/catalog/releases/download/cf-server-monitor@0.0.0-20261207.9e21fa8/cf-server-monitor-0.0.0-20261207.9e21fa8.zip",
+        "manifest": "https://github.com/appflare/catalog/releases/download/cf-server-monitor@0.0.0-20261207.9e21fa8/manifest.json",
+        "sig": "https://github.com/appflare/catalog/releases/download/cf-server-monitor@0.0.0-20261207.9e21fa8/manifest.sig",
+        "digest": "dc4bf4f97fd85588dc3a135f458ca051961c82da46271fde6076a7051aee38cb"
       },
       "tier": "artifact",
       "plan": "free",
       "requires": [],
-      "lastVerified": "2026-12-08T14:57:50.000Z",
+      "lastVerified": null,
       "authors": [
         {
           "name": "huilang-me",
@@ -3608,12 +3608,12 @@
         "Let AI assistants such as Claude search and answer mail, asking before they send"
       ],
       "addedAt": "2026-11-27T08:07:20+02:00",
-      "version": "0.10.0",
+      "version": "0.11.1",
       "artifacts": {
-        "zip": "https://github.com/appflare/catalog/releases/download/gentlemail@0.10.0/gentlemail-0.10.0.zip",
-        "manifest": "https://github.com/appflare/catalog/releases/download/gentlemail@0.10.0/manifest.json",
-        "sig": "https://github.com/appflare/catalog/releases/download/gentlemail@0.10.0/manifest.sig",
-        "digest": "f88f3dc8fcf6fe32021bf085e9828e8e3aa3aed39b579eddaae2114047a3c664"
+        "zip": "https://github.com/appflare/catalog/releases/download/gentlemail@0.11.1/gentlemail-0.11.1.zip",
+        "manifest": "https://github.com/appflare/catalog/releases/download/gentlemail@0.11.1/manifest.json",
+        "sig": "https://github.com/appflare/catalog/releases/download/gentlemail@0.11.1/manifest.sig",
+        "digest": "f286991efea95405d66f064948d4c1f8c550fbf086b21eb47b6dd2637d40eb4c"
       },
       "tier": "artifact",
       "plan": "paid",
@@ -3669,6 +3669,7 @@
       "services": [
         "d1",
         "r2",
+        "durable-objects",
         "cron",
         "email-routing",
         "zone"
@@ -7128,17 +7129,17 @@
         "TeamViewer"
       ],
       "addedAt": "2026-09-27T05:20:16+03:00",
-      "version": "3.22.37",
+      "version": "3.22.44",
       "artifacts": {
-        "zip": "https://github.com/appflare/catalog/releases/download/reminal@3.22.37/reminal-3.22.37.zip",
-        "manifest": "https://github.com/appflare/catalog/releases/download/reminal@3.22.37/manifest.json",
-        "sig": "https://github.com/appflare/catalog/releases/download/reminal@3.22.37/manifest.sig",
-        "digest": "28593493801d14f752a567e4939781632ca921282e89c6b573332fdb6d966e4a"
+        "zip": "https://github.com/appflare/catalog/releases/download/reminal@3.22.44/reminal-3.22.44.zip",
+        "manifest": "https://github.com/appflare/catalog/releases/download/reminal@3.22.44/manifest.json",
+        "sig": "https://github.com/appflare/catalog/releases/download/reminal@3.22.44/manifest.sig",
+        "digest": "9935aeeb9e1510012ea3f8f3f7999ef2a5347d37bc81f69274b521132c719365"
       },
       "tier": "artifact",
       "plan": "free",
       "requires": [],
-      "lastVerified": "2026-12-08T15:12:41.000Z",
+      "lastVerified": null,
       "authors": [
         {
           "name": "Harshal Gajjar",
