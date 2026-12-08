@@ -25,7 +25,7 @@
   "revision": 3,
   "authors": [{ "name": "Javis", "url": "https://javis-ai.com", "github": "Javis603" }],
   "maintainers": ["MendyLanda"],
-  "source": { "ref": "v0.107.0", "sha": "ecfadfd077e65ed3590aacd0a86881344730027c" },
+  "source": { "ref": "v0.108.0", "sha": "ef5387ae6b5f3fb0a00cbf2343cf9f18bdf1d7d4" },
   "install": {
     "packageManager": "npm",
     // The hub is its own npm project in worker/, with its own lockfile,
