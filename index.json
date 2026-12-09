@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T17:50:49.541Z",
+  "generatedAt": "2026-12-09T18:05:04.277Z",
   "apps": [
     {
       "slug": "2fa",
@@ -77,19 +77,19 @@
         "Notion"
       ],
       "addedAt": "2026-09-27T06:02:01+03:00",
-      "version": "0.0.0-20261201.c24539f",
+      "version": "0.0.0-20261208.2846de9",
       "artifacts": {
-        "zip": "https://github.com/appflare/catalog/releases/download/888wiki@0.0.0-20261201.c24539f/888wiki-0.0.0-20261201.c24539f.zip",
-        "manifest": "https://github.com/appflare/catalog/releases/download/888wiki@0.0.0-20261201.c24539f/manifest.json",
-        "sig": "https://github.com/appflare/catalog/releases/download/888wiki@0.0.0-20261201.c24539f/manifest.sig",
-        "digest": "020b545c1a8f379e7260f35a62120201940e88cbf4040f94ca224610640470d1"
+        "zip": "https://github.com/appflare/catalog/releases/download/888wiki@0.0.0-20261208.2846de9/888wiki-0.0.0-20261208.2846de9.zip",
+        "manifest": "https://github.com/appflare/catalog/releases/download/888wiki@0.0.0-20261208.2846de9/manifest.json",
+        "sig": "https://github.com/appflare/catalog/releases/download/888wiki@0.0.0-20261208.2846de9/manifest.sig",
+        "digest": "67e0d45a905f81933cc2e215f2d9075b225fe8334236a539cefcbf668f772deb"
       },
       "tier": "artifact",
       "plan": "free",
       "requires": [
         "r2"
       ],
-      "lastVerified": "2026-12-09T17:24:15.000Z",
+      "lastVerified": null,
       "authors": [
         {
           "name": "DAVID888",
@@ -2307,19 +2307,19 @@
         "Evernote"
       ],
       "addedAt": "2026-09-27T05:18:00+03:00",
-      "version": "2.34.1",
+      "version": "2.47.0",
       "artifacts": {
-        "zip": "https://github.com/appflare/catalog/releases/download/edgeever@2.34.1/edgeever-2.34.1.zip",
-        "manifest": "https://github.com/appflare/catalog/releases/download/edgeever@2.34.1/manifest.json",
-        "sig": "https://github.com/appflare/catalog/releases/download/edgeever@2.34.1/manifest.sig",
-        "digest": "a70b0f1de5ac8115240f0da8ae39e4ec5d42864001d8d94edcd93d99a075b8a7"
+        "zip": "https://github.com/appflare/catalog/releases/download/edgeever@2.47.0/edgeever-2.47.0.zip",
+        "manifest": "https://github.com/appflare/catalog/releases/download/edgeever@2.47.0/manifest.json",
+        "sig": "https://github.com/appflare/catalog/releases/download/edgeever@2.47.0/manifest.sig",
+        "digest": "48bd1a4797567b7edaa2f1063ad56d1abea92e32f58f823fe8e535606711c353"
       },
       "tier": "artifact",
       "plan": "free",
       "requires": [
         "r2"
       ],
-      "lastVerified": "2026-12-09T17:29:15.000Z",
+      "lastVerified": null,
       "authors": [
         {
           "name": "tianma-if",
@@ -3505,19 +3505,19 @@
         "Giscus"
       ],
       "addedAt": "2026-09-27T05:55:55+03:00",
-      "version": "2.50.0",
+      "version": "2.51.0",
       "artifacts": {
-        "zip": "https://github.com/appflare/catalog/releases/download/garrul@2.50.0/garrul-2.50.0.zip",
-        "manifest": "https://github.com/appflare/catalog/releases/download/garrul@2.50.0/manifest.json",
-        "sig": "https://github.com/appflare/catalog/releases/download/garrul@2.50.0/manifest.sig",
-        "digest": "da7cb5b1ea8267cbf1f45414ea28b0c6e1a833374766575ae948dad8bceb12bd"
+        "zip": "https://github.com/appflare/catalog/releases/download/garrul@2.51.0/garrul-2.51.0.zip",
+        "manifest": "https://github.com/appflare/catalog/releases/download/garrul@2.51.0/manifest.json",
+        "sig": "https://github.com/appflare/catalog/releases/download/garrul@2.51.0/manifest.sig",
+        "digest": "e6e5338bfd18600df97b663c59114e1b229adc1bbc1324ddaf3bd19c4744cb6b"
       },
       "tier": "artifact",
       "plan": "free",
       "requires": [
         "analytics-engine"
       ],
-      "lastVerified": "2026-12-09T17:32:05.000Z",
+      "lastVerified": null,
       "authors": [
         {
           "name": "KingPin",
@@ -4424,19 +4424,19 @@
         "Tumblr"
       ],
       "addedAt": "2026-09-27T12:14:18+03:00",
-      "version": "0.0.0-20261121.71816e8",
+      "version": "0.0.0-20261208.549bea9",
       "artifacts": {
-        "zip": "https://github.com/appflare/catalog/releases/download/jant@0.0.0-20261121.71816e8/jant-0.0.0-20261121.71816e8.zip",
-        "manifest": "https://github.com/appflare/catalog/releases/download/jant@0.0.0-20261121.71816e8/manifest.json",
-        "sig": "https://github.com/appflare/catalog/releases/download/jant@0.0.0-20261121.71816e8/manifest.sig",
-        "digest": "cc811a2c1489867010e9d9b1be19d2a9421715abb0734c58e202d9a250fe3e5f"
+        "zip": "https://github.com/appflare/catalog/releases/download/jant@0.0.0-20261208.549bea9/jant-0.0.0-20261208.549bea9.zip",
+        "manifest": "https://github.com/appflare/catalog/releases/download/jant@0.0.0-20261208.549bea9/manifest.json",
+        "sig": "https://github.com/appflare/catalog/releases/download/jant@0.0.0-20261208.549bea9/manifest.sig",
+        "digest": "3e58b7fd81f2dafce2f386dbabaf139717839a9b684470f7a000feedb9727a1e"
       },
       "tier": "artifact",
       "plan": "free",
       "requires": [
         "r2"
       ],
-      "lastVerified": "2026-12-09T17:33:53.000Z",
+      "lastVerified": null,
       "authors": [
         {
           "name": "Jant",
@@ -8729,17 +8729,17 @@
         "Optionally publish combined totals without device or account identifiers"
       ],
       "addedAt": "2026-09-27T11:42:03+03:00",
-      "version": "0.98.0",
+      "version": "0.108.0",
       "artifacts": {
-        "zip": "https://github.com/appflare/catalog/releases/download/token-monitor@0.98.0/token-monitor-0.98.0.zip",
-        "manifest": "https://github.com/appflare/catalog/releases/download/token-monitor@0.98.0/manifest.json",
-        "sig": "https://github.com/appflare/catalog/releases/download/token-monitor@0.98.0/manifest.sig",
-        "digest": "e3d8ae9dd6ea81899d76fa52c6327e119e4c5f54ee8cc67ce8027fd40a430bda"
+        "zip": "https://github.com/appflare/catalog/releases/download/token-monitor@0.108.0/token-monitor-0.108.0.zip",
+        "manifest": "https://github.com/appflare/catalog/releases/download/token-monitor@0.108.0/manifest.json",
+        "sig": "https://github.com/appflare/catalog/releases/download/token-monitor@0.108.0/manifest.sig",
+        "digest": "f1a1fc40e312e49676b4998f3a4b407baca443c78a889ca85575510888389e61"
       },
       "tier": "artifact",
       "plan": "free",
       "requires": [],
-      "lastVerified": "2026-12-09T17:44:37.000Z",
+      "lastVerified": null,
       "authors": [
         {
           "name": "Javis",
