@@ -23,7 +23,7 @@
   ],
   "maintainers": ["MendyLanda"],
   // Upstream has no release tags; the pin is the head of main.
-  "source": { "ref": "main", "sha": "e62e76ae5ca4dd28e751607b331bb47bb1feddfe" },
+  "source": { "ref": "main", "sha": "9b51c2d61a35fac2e432cda4414ea4d9159f06ea" },
   "install": {
     "packageManager": "pnpm",
     "wranglerConfig": "wrangler.toml"
