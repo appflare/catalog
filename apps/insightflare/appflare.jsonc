@@ -27,7 +27,7 @@
     { "name": "RavelloH", "url": "https://ravelloh.com", "github": "RavelloH", "x": "ravellohh" }
   ],
   "maintainers": ["MendyLanda"],
-  "source": { "ref": "v0.7.1", "sha": "1c9d2058381d5627ad9ece041761ba960b102809" },
+  "source": { "ref": "v0.8.0", "sha": "6f5ab5b4053a20e70b70f2a3a700d3c952495410" },
   "install": {
     "packageManager": "npm",
     "wranglerConfig": "wrangler.toml",
