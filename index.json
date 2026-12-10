@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T19:23:10.083Z",
+  "generatedAt": "2026-12-10T19:51:21.285Z",
   "apps": [
     {
       "slug": "2fa",
@@ -3608,12 +3608,12 @@
         "Let AI assistants such as Claude search and answer mail, asking before they send"
       ],
       "addedAt": "2026-11-27T08:07:20+02:00",
-      "version": "0.11.1",
+      "version": "0.11.2",
       "artifacts": {
-        "zip": "https://github.com/appflare/catalog/releases/download/gentlemail@0.11.1/gentlemail-0.11.1.zip",
-        "manifest": "https://github.com/appflare/catalog/releases/download/gentlemail@0.11.1/manifest.json",
-        "sig": "https://github.com/appflare/catalog/releases/download/gentlemail@0.11.1/manifest.sig",
-        "digest": "f286991efea95405d66f064948d4c1f8c550fbf086b21eb47b6dd2637d40eb4c"
+        "zip": "https://github.com/appflare/catalog/releases/download/gentlemail@0.11.2/gentlemail-0.11.2.zip",
+        "manifest": "https://github.com/appflare/catalog/releases/download/gentlemail@0.11.2/manifest.json",
+        "sig": "https://github.com/appflare/catalog/releases/download/gentlemail@0.11.2/manifest.sig",
+        "digest": "4f50c6eadf82203e7e75f2e9cb0b41d0fe8864b4b5fc43a11d64ecda72137476"
       },
       "tier": "artifact",
       "plan": "paid",
@@ -4245,106 +4245,6 @@
       "accessOffer": "offered"
     },
     {
-      "slug": "insightflare",
-      "repo": "RavelloH/InsightFlare",
-      "name": "InsightFlare",
-      "summary": "Privacy-friendly web analytics that runs entirely on Cloudflare: a tracking script, a realtime dashboard with maps and funnels, and an API for AI agents, on D1, a Durable Object and Analytics Engine.",
-      "tagline": "See your website traffic and visitor trends in one dashboard",
-      "features": [
-        "Count page views and visitors without cookies",
-        "Watch visits as they happen",
-        "See visitors' locations, devices and browsers",
-        "Compare traffic from referrals and marketing campaigns",
-        "Track clicks and other custom events",
-        "See where visitors drop out of a sequence of steps"
-      ],
-      "alternativeTo": [
-        "Google Analytics"
-      ],
-      "addedAt": "2026-09-27T05:18:00+03:00",
-      "version": "0.7.1",
-      "artifacts": {
-        "zip": "https://github.com/appflare/catalog/releases/download/insightflare@0.7.1/insightflare-0.7.1.zip",
-        "manifest": "https://github.com/appflare/catalog/releases/download/insightflare@0.7.1/manifest.json",
-        "sig": "https://github.com/appflare/catalog/releases/download/insightflare@0.7.1/manifest.sig",
-        "digest": "82198139d8f1e45b332de7a1b0a514b5d38256ae1c7a38f89946314f4348c2b8"
-      },
-      "tier": "artifact",
-      "plan": "free",
-      "requires": [
-        "analytics-engine"
-      ],
-      "lastVerified": "2026-12-09T17:33:19.000Z",
-      "authors": [
-        {
-          "name": "RavelloH",
-          "url": "https://ravelloh.com",
-          "github": "RavelloH",
-          "x": "ravellohh"
-        }
-      ],
-      "maintainers": [
-        "MendyLanda"
-      ],
-      "media": {
-        "icon": {
-          "url": "https://appflare.github.io/catalog/apps/insightflare/icon.png",
-          "sha256": "1cbe17dddadd86cbddfc378205a936fc9f2f1d0fdae0f6c90c6bfa527ba8a8e5"
-        },
-        "screenshots": [
-          {
-            "url": "https://appflare.github.io/catalog/apps/insightflare/screenshots/01-realtime-visitors.png",
-            "sha256": "932eb606f86e104d6dd685bb0eb9d837b971c6f3e40cc152eaafb218b69b3867",
-            "alt": "InsightFlare: Realtime visitors"
-          },
-          {
-            "url": "https://appflare.github.io/catalog/apps/insightflare/screenshots/02-team-dashboard.png",
-            "sha256": "b0d2cf6999739fe76d2abcf761e3a1eef3ec143fa7f026ae36c9ba3615983c2e",
-            "alt": "InsightFlare: Team dashboard"
-          },
-          {
-            "url": "https://appflare.github.io/catalog/apps/insightflare/screenshots/03-page-traffic.png",
-            "sha256": "b3d4ac1249a263c07a9f57165d497e3093379d323ed99fb945dfcf85e43f795d",
-            "alt": "InsightFlare: Page traffic"
-          },
-          {
-            "url": "https://appflare.github.io/catalog/apps/insightflare/screenshots/04-location-analysis.png",
-            "sha256": "b58cb8f9a455a3f4c5a5f4f0b862e2f371de0bc4b7d9491462ffa09fb99f5f0d",
-            "alt": "InsightFlare: Location analysis"
-          },
-          {
-            "url": "https://appflare.github.io/catalog/apps/insightflare/screenshots/05-conversion-funnel.png",
-            "sha256": "07a13b6832e218aeb6b0cd2db23a274bfe1eede3f8f0fbbeb8829cc80124192a",
-            "alt": "InsightFlare: Conversion funnel"
-          },
-          {
-            "url": "https://appflare.github.io/catalog/apps/insightflare/screenshots/06-site-settings.png",
-            "sha256": "9c40fb605358d86f5cf8e68f4796b984ae944b7c4d4babe2033ef03db5058e1e",
-            "alt": "InsightFlare: Site settings"
-          }
-        ]
-      },
-      "services": [
-        "kv",
-        "d1",
-        "durable-objects",
-        "analytics-engine",
-        "cron"
-      ],
-      "categories": [
-        "analytics"
-      ],
-      "license": "MIT",
-      "revision": 3,
-      "catalogManifest": {
-        "url": "https://appflare.github.io/catalog/apps/insightflare/manifest.json",
-        "sha256": "f6263c27c1a2a7ba81cfc9136851c6012ff51127a5a562ee23769036c8d46ddb",
-        "keyId": "catalog-2026-09",
-        "signature": "0Bn5c4M0BT64WKpA5dzy639xut4RwKyP7EpUvNQPAuQXnD5XStKMIJnal3jV1oooMu+S86XtJPKbWzNNwpX/AQ=="
-      },
-      "accessOffer": "offered"
-    },
-    {
       "slug": "isupmap",
       "repo": "Jaironlanda/isupmap",
       "name": "isUpMap",
@@ -4966,12 +4866,12 @@
         "Gmail"
       ],
       "addedAt": "2026-09-24T07:29:19+03:00",
-      "version": "0.0.0-20261204.df2bcf4",
+      "version": "0.0.0-20261209.25f2bf3",
       "artifacts": {
-        "zip": "https://github.com/appflare/catalog/releases/download/mailflare@0.0.0-20261204.df2bcf4/mailflare-0.0.0-20261204.df2bcf4.zip",
-        "manifest": "https://github.com/appflare/catalog/releases/download/mailflare@0.0.0-20261204.df2bcf4/manifest.json",
-        "sig": "https://github.com/appflare/catalog/releases/download/mailflare@0.0.0-20261204.df2bcf4/manifest.sig",
-        "digest": "1cbdad8029cc05b95bd95e7d07a602517d273fe18b938d732c422912497355ce"
+        "zip": "https://github.com/appflare/catalog/releases/download/mailflare@0.0.0-20261209.25f2bf3/mailflare-0.0.0-20261209.25f2bf3.zip",
+        "manifest": "https://github.com/appflare/catalog/releases/download/mailflare@0.0.0-20261209.25f2bf3/manifest.json",
+        "sig": "https://github.com/appflare/catalog/releases/download/mailflare@0.0.0-20261209.25f2bf3/manifest.sig",
+        "digest": "25f7e76d0b6e6c806fa111fa31a9d5151d85be68585058befad6d4fc9690f6f9"
       },
       "tier": "artifact",
       "plan": "paid",
@@ -8366,17 +8266,17 @@
         "Use the same sign-in helper with Decap CMS"
       ],
       "addedAt": "2026-09-27T10:43:20+03:00",
-      "version": "0.0.0-20261122.e62e76a",
+      "version": "0.0.0-20261208.9b51c2d",
       "artifacts": {
-        "zip": "https://github.com/appflare/catalog/releases/download/sveltia-cms-auth@0.0.0-20261122.e62e76a/sveltia-cms-auth-0.0.0-20261122.e62e76a.zip",
-        "manifest": "https://github.com/appflare/catalog/releases/download/sveltia-cms-auth@0.0.0-20261122.e62e76a/manifest.json",
-        "sig": "https://github.com/appflare/catalog/releases/download/sveltia-cms-auth@0.0.0-20261122.e62e76a/manifest.sig",
-        "digest": "06633e7c3caebb08605b4f200079034f14756373643a126a1ab52597951c2af3"
+        "zip": "https://github.com/appflare/catalog/releases/download/sveltia-cms-auth@0.0.0-20261208.9b51c2d/sveltia-cms-auth-0.0.0-20261208.9b51c2d.zip",
+        "manifest": "https://github.com/appflare/catalog/releases/download/sveltia-cms-auth@0.0.0-20261208.9b51c2d/manifest.json",
+        "sig": "https://github.com/appflare/catalog/releases/download/sveltia-cms-auth@0.0.0-20261208.9b51c2d/manifest.sig",
+        "digest": "322da8cae5a3b8b64dfb6fd75f2f7052399ed9c773a538818189c63e7cc50913"
       },
       "tier": "artifact",
       "plan": "free",
       "requires": [],
-      "lastVerified": "2026-12-10T19:16:38.000Z",
+      "lastVerified": null,
       "authors": [
         {
           "name": "Sveltia",
