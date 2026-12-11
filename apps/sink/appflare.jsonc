@@ -35,7 +35,7 @@
     }
   ],
   "maintainers": ["MendyLanda"],
-  "source": { "ref": "v0.3.1", "sha": "bafa4e1f7e3ec034929e11e5542c4c3e116d69da" },
+  "source": { "ref": "v0.3.6", "sha": "5b8f44562a98f7532a85d89bed2fd84b796348a6" },
   "install": {
     "packageManager": "pnpm",
     "wranglerConfig": "wrangler.jsonc",
