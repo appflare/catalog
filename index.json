@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T19:51:21.285Z",
+  "generatedAt": "2026-12-11T08:37:27.018Z",
   "apps": [
     {
       "slug": "2fa",
@@ -77,19 +77,19 @@
         "Notion"
       ],
       "addedAt": "2026-09-27T06:02:01+03:00",
-      "version": "0.0.0-20261208.2846de9",
+      "version": "0.0.0-20261210.7d44f39",
       "artifacts": {
-        "zip": "https://github.com/appflare/catalog/releases/download/888wiki@0.0.0-20261208.2846de9/888wiki-0.0.0-20261208.2846de9.zip",
-        "manifest": "https://github.com/appflare/catalog/releases/download/888wiki@0.0.0-20261208.2846de9/manifest.json",
-        "sig": "https://github.com/appflare/catalog/releases/download/888wiki@0.0.0-20261208.2846de9/manifest.sig",
-        "digest": "67e0d45a905f81933cc2e215f2d9075b225fe8334236a539cefcbf668f772deb"
+        "zip": "https://github.com/appflare/catalog/releases/download/888wiki@0.0.0-20261210.7d44f39/888wiki-0.0.0-20261210.7d44f39.zip",
+        "manifest": "https://github.com/appflare/catalog/releases/download/888wiki@0.0.0-20261210.7d44f39/manifest.json",
+        "sig": "https://github.com/appflare/catalog/releases/download/888wiki@0.0.0-20261210.7d44f39/manifest.sig",
+        "digest": "d71f8af9436a081f9f0abe301076959de2b50dc574145d82df07f2f98693a0df"
       },
       "tier": "artifact",
       "plan": "free",
       "requires": [
         "r2"
       ],
-      "lastVerified": "2026-12-10T18:57:32.000Z",
+      "lastVerified": null,
       "authors": [
         {
           "name": "DAVID888",
@@ -521,57 +521,6 @@
       ],
       "license": "MIT",
       "revision": 5,
-      "accessOffer": "offered"
-    },
-    {
-      "slug": "bark-worker",
-      "repo": "cwxiaos/bark-worker",
-      "name": "Bark Worker",
-      "summary": "Your own push server for Bark, the iOS notification app: send notifications to your iPhone from scripts and services with a simple HTTP call, with devices stored in D1.",
-      "tagline": "Send notifications to your iPhone from your own server",
-      "features": [
-        "Send custom notifications to your iPhone through the Bark app",
-        "Notify several registered devices in one request",
-        "Trigger a notification by opening a link"
-      ],
-      "alternativeTo": [
-        "Pushover"
-      ],
-      "addedAt": "2026-09-26T23:19:31+03:00",
-      "version": "2.2.6",
-      "artifacts": {
-        "zip": "https://github.com/appflare/catalog/releases/download/bark-worker@2.2.6/bark-worker-2.2.6.zip",
-        "manifest": "https://github.com/appflare/catalog/releases/download/bark-worker@2.2.6/manifest.json",
-        "sig": "https://github.com/appflare/catalog/releases/download/bark-worker@2.2.6/manifest.sig",
-        "digest": "47dbb2fdcedc3b11953ce728533ac7a77608c0a6e073f524603a294ffc7fe00e"
-      },
-      "tier": "artifact",
-      "plan": "free",
-      "requires": [],
-      "lastVerified": "2026-12-10T18:57:56.000Z",
-      "authors": [
-        {
-          "name": "cwxia0s",
-          "github": "cwxiaos"
-        }
-      ],
-      "maintainers": [
-        "MendyLanda"
-      ],
-      "services": [
-        "d1"
-      ],
-      "categories": [
-        "notifications"
-      ],
-      "license": "GPL-3.0-only",
-      "revision": 3,
-      "catalogManifest": {
-        "url": "https://appflare.github.io/catalog/apps/bark-worker/manifest.json",
-        "sha256": "f6ea336a773d0c5c56df102f3774f2228223473f42121d64d90ef497b354e33f",
-        "keyId": "catalog-2026-09",
-        "signature": "iDImK1yZWQtAPaqXztqEzIPhsT4n23qYQlANhdne/VepD5kX/nzy+D+P7AOV+U4WOuvc+vLh10KLjfOHpNytBg=="
-      },
       "accessOffer": "offered"
     },
     {
@@ -1995,17 +1944,17 @@
         "Firecrawl"
       ],
       "addedAt": "2026-09-27T06:13:42+03:00",
-      "version": "0.5.5",
+      "version": "0.5.7",
       "artifacts": {
-        "zip": "https://github.com/appflare/catalog/releases/download/deepcrawl@0.5.5/deepcrawl-0.5.5.zip",
-        "manifest": "https://github.com/appflare/catalog/releases/download/deepcrawl@0.5.5/manifest.json",
-        "sig": "https://github.com/appflare/catalog/releases/download/deepcrawl@0.5.5/manifest.sig",
-        "digest": "8e2aef25c0c8afee8eb8ed083284b44917df210ff53e4acc879b027c228ac2c2"
+        "zip": "https://github.com/appflare/catalog/releases/download/deepcrawl@0.5.7/deepcrawl-0.5.7.zip",
+        "manifest": "https://github.com/appflare/catalog/releases/download/deepcrawl@0.5.7/manifest.json",
+        "sig": "https://github.com/appflare/catalog/releases/download/deepcrawl@0.5.7/manifest.sig",
+        "digest": "909b3380a8371de4d81cca251e2dcae92fa0ebfdf639f015ea6e39f39e314881"
       },
       "tier": "artifact",
       "plan": "free",
       "requires": [],
-      "lastVerified": "2026-12-10T19:01:19.000Z",
+      "lastVerified": null,
       "authors": [
         {
           "name": "Felix Lu",
@@ -2025,7 +1974,8 @@
       },
       "services": [
         "kv",
-        "d1"
+        "d1",
+        "cron"
       ],
       "categories": [
         "developer-tools",
@@ -2033,12 +1983,6 @@
       ],
       "license": "MIT",
       "revision": 5,
-      "catalogManifest": {
-        "url": "https://appflare.github.io/catalog/apps/deepcrawl/manifest.json",
-        "sha256": "aa64e95457d39e0c3f549ea8764dbb19d4b2314435e2d1a376637f2abc8125d3",
-        "keyId": "catalog-2026-09",
-        "signature": "P2iC4n4ZpbMiBdVQG+7SG9nMeqIdul351zUqwwDcSnU/xG+c2IhpcrVNyB5SK291AyZg/AirZ9PcCHGgvEJMAg=="
-      },
       "accessOffer": "offered"
     },
     {
@@ -2307,19 +2251,19 @@
         "Evernote"
       ],
       "addedAt": "2026-09-27T05:18:00+03:00",
-      "version": "2.47.0",
+      "version": "2.49.0",
       "artifacts": {
-        "zip": "https://github.com/appflare/catalog/releases/download/edgeever@2.47.0/edgeever-2.47.0.zip",
-        "manifest": "https://github.com/appflare/catalog/releases/download/edgeever@2.47.0/manifest.json",
-        "sig": "https://github.com/appflare/catalog/releases/download/edgeever@2.47.0/manifest.sig",
-        "digest": "48bd1a4797567b7edaa2f1063ad56d1abea92e32f58f823fe8e535606711c353"
+        "zip": "https://github.com/appflare/catalog/releases/download/edgeever@2.49.0/edgeever-2.49.0.zip",
+        "manifest": "https://github.com/appflare/catalog/releases/download/edgeever@2.49.0/manifest.json",
+        "sig": "https://github.com/appflare/catalog/releases/download/edgeever@2.49.0/manifest.sig",
+        "digest": "42519d50e89e91b525524477f6da61dafbb5e5f03900ada599cf4cca5abb1687"
       },
       "tier": "artifact",
       "plan": "free",
       "requires": [
         "r2"
       ],
-      "lastVerified": "2026-12-10T19:02:47.000Z",
+      "lastVerified": null,
       "authors": [
         {
           "name": "tianma-if",
@@ -3454,17 +3398,17 @@
         "Request higher quality video playback"
       ],
       "addedAt": "2026-09-27T10:43:20+03:00",
-      "version": "0.0.0-20261101.6d5f912",
+      "version": "0.0.0-20261210.956ffdf",
       "artifacts": {
-        "zip": "https://github.com/appflare/catalog/releases/download/fxtiktok@0.0.0-20261101.6d5f912/fxtiktok-0.0.0-20261101.6d5f912.zip",
-        "manifest": "https://github.com/appflare/catalog/releases/download/fxtiktok@0.0.0-20261101.6d5f912/manifest.json",
-        "sig": "https://github.com/appflare/catalog/releases/download/fxtiktok@0.0.0-20261101.6d5f912/manifest.sig",
-        "digest": "46ef061f27433dd09ba0fee4c685dfd51096655ffcb82d3656113bb9527e0ff8"
+        "zip": "https://github.com/appflare/catalog/releases/download/fxtiktok@0.0.0-20261210.956ffdf/fxtiktok-0.0.0-20261210.956ffdf.zip",
+        "manifest": "https://github.com/appflare/catalog/releases/download/fxtiktok@0.0.0-20261210.956ffdf/manifest.json",
+        "sig": "https://github.com/appflare/catalog/releases/download/fxtiktok@0.0.0-20261210.956ffdf/manifest.sig",
+        "digest": "46fe94bf741814b9685770d82feb159030c7803f37730ecfba273329ac570691"
       },
       "tier": "artifact",
       "plan": "free",
       "requires": [],
-      "lastVerified": "2026-12-10T19:04:32.000Z",
+      "lastVerified": null,
       "authors": [
         {
           "name": "dargy",
@@ -4242,6 +4186,100 @@
         "keyId": "catalog-2026-09",
         "signature": "zvJ5a+IKExFyCPhqduB2xXbuxg0KzJJt9X91xR5asjVs9rftXrpNWONcPtaIVJOZvehiUeHrqKqB9zLrlxshCQ=="
       },
+      "accessOffer": "offered"
+    },
+    {
+      "slug": "insightflare",
+      "repo": "RavelloH/InsightFlare",
+      "name": "InsightFlare",
+      "summary": "Privacy-friendly web analytics that runs entirely on Cloudflare: a tracking script, a realtime dashboard with maps and funnels, and an API for AI agents, on D1, a Durable Object and Analytics Engine.",
+      "tagline": "See your website traffic and visitor trends in one dashboard",
+      "features": [
+        "Count page views and visitors without cookies",
+        "Watch visits as they happen",
+        "See visitors' locations, devices and browsers",
+        "Compare traffic from referrals and marketing campaigns",
+        "Track clicks and other custom events",
+        "See where visitors drop out of a sequence of steps"
+      ],
+      "alternativeTo": [
+        "Google Analytics"
+      ],
+      "addedAt": "2026-09-27T05:18:00+03:00",
+      "version": "0.8.0",
+      "artifacts": {
+        "zip": "https://github.com/appflare/catalog/releases/download/insightflare@0.8.0/insightflare-0.8.0.zip",
+        "manifest": "https://github.com/appflare/catalog/releases/download/insightflare@0.8.0/manifest.json",
+        "sig": "https://github.com/appflare/catalog/releases/download/insightflare@0.8.0/manifest.sig",
+        "digest": "84b664e48d2859f4bcfcfc1dedaf4cdbc21056137c069f217e0c949c6d9c980d"
+      },
+      "tier": "artifact",
+      "plan": "free",
+      "requires": [
+        "analytics-engine"
+      ],
+      "lastVerified": null,
+      "authors": [
+        {
+          "name": "RavelloH",
+          "url": "https://ravelloh.com",
+          "github": "RavelloH",
+          "x": "ravellohh"
+        }
+      ],
+      "maintainers": [
+        "MendyLanda"
+      ],
+      "media": {
+        "icon": {
+          "url": "https://appflare.github.io/catalog/apps/insightflare/icon.png",
+          "sha256": "1cbe17dddadd86cbddfc378205a936fc9f2f1d0fdae0f6c90c6bfa527ba8a8e5"
+        },
+        "screenshots": [
+          {
+            "url": "https://appflare.github.io/catalog/apps/insightflare/screenshots/01-realtime-visitors.png",
+            "sha256": "932eb606f86e104d6dd685bb0eb9d837b971c6f3e40cc152eaafb218b69b3867",
+            "alt": "InsightFlare: Realtime visitors"
+          },
+          {
+            "url": "https://appflare.github.io/catalog/apps/insightflare/screenshots/02-team-dashboard.png",
+            "sha256": "b0d2cf6999739fe76d2abcf761e3a1eef3ec143fa7f026ae36c9ba3615983c2e",
+            "alt": "InsightFlare: Team dashboard"
+          },
+          {
+            "url": "https://appflare.github.io/catalog/apps/insightflare/screenshots/03-page-traffic.png",
+            "sha256": "b3d4ac1249a263c07a9f57165d497e3093379d323ed99fb945dfcf85e43f795d",
+            "alt": "InsightFlare: Page traffic"
+          },
+          {
+            "url": "https://appflare.github.io/catalog/apps/insightflare/screenshots/04-location-analysis.png",
+            "sha256": "b58cb8f9a455a3f4c5a5f4f0b862e2f371de0bc4b7d9491462ffa09fb99f5f0d",
+            "alt": "InsightFlare: Location analysis"
+          },
+          {
+            "url": "https://appflare.github.io/catalog/apps/insightflare/screenshots/05-conversion-funnel.png",
+            "sha256": "07a13b6832e218aeb6b0cd2db23a274bfe1eede3f8f0fbbeb8829cc80124192a",
+            "alt": "InsightFlare: Conversion funnel"
+          },
+          {
+            "url": "https://appflare.github.io/catalog/apps/insightflare/screenshots/06-site-settings.png",
+            "sha256": "9c40fb605358d86f5cf8e68f4796b984ae944b7c4d4babe2033ef03db5058e1e",
+            "alt": "InsightFlare: Site settings"
+          }
+        ]
+      },
+      "services": [
+        "kv",
+        "d1",
+        "durable-objects",
+        "analytics-engine",
+        "cron"
+      ],
+      "categories": [
+        "analytics"
+      ],
+      "license": "MIT",
+      "revision": 3,
       "accessOffer": "offered"
     },
     {
@@ -6017,12 +6055,12 @@
         "Ahrefs"
       ],
       "addedAt": "2026-09-24T08:09:39+03:00",
-      "version": "0.1.34",
+      "version": "0.1.35",
       "artifacts": {
-        "zip": "https://github.com/appflare/catalog/releases/download/open-seo@0.1.34/open-seo-0.1.34.zip",
-        "manifest": "https://github.com/appflare/catalog/releases/download/open-seo@0.1.34/manifest.json",
-        "sig": "https://github.com/appflare/catalog/releases/download/open-seo@0.1.34/manifest.sig",
-        "digest": "da2261980d41ef94dc0d15ee528ddac9d40b3c96f8572de8504636d60089ee98"
+        "zip": "https://github.com/appflare/catalog/releases/download/open-seo@0.1.35/open-seo-0.1.35.zip",
+        "manifest": "https://github.com/appflare/catalog/releases/download/open-seo@0.1.35/manifest.json",
+        "sig": "https://github.com/appflare/catalog/releases/download/open-seo@0.1.35/manifest.sig",
+        "digest": "51da1898dc7a6f2281ff6617e359f77fb0b07c697da576f005abfcfe75b74aa4"
       },
       "tier": "artifact",
       "plan": "free",
@@ -6030,7 +6068,7 @@
         "r2",
         "access"
       ],
-      "lastVerified": "2026-12-10T19:11:27.000Z",
+      "lastVerified": null,
       "authors": [
         {
           "name": "Ben Senescu",
@@ -6212,12 +6250,12 @@
         "Keep characters, locations and lighting consistent across scenes"
       ],
       "addedAt": "2026-09-27T12:03:21+03:00",
-      "version": "0.0.0-20261204.27df9b2",
+      "version": "0.0.0-20261209.192bc97",
       "artifacts": {
-        "zip": "https://github.com/appflare/catalog/releases/download/openstory@0.0.0-20261204.27df9b2/openstory-0.0.0-20261204.27df9b2.zip",
-        "manifest": "https://github.com/appflare/catalog/releases/download/openstory@0.0.0-20261204.27df9b2/manifest.json",
-        "sig": "https://github.com/appflare/catalog/releases/download/openstory@0.0.0-20261204.27df9b2/manifest.sig",
-        "digest": "f1c3fcdce60bfaed80c745bea9e2633da1bb651a1ac6c2460ad16181a8e0d1c1"
+        "zip": "https://github.com/appflare/catalog/releases/download/openstory@0.0.0-20261209.192bc97/openstory-0.0.0-20261209.192bc97.zip",
+        "manifest": "https://github.com/appflare/catalog/releases/download/openstory@0.0.0-20261209.192bc97/manifest.json",
+        "sig": "https://github.com/appflare/catalog/releases/download/openstory@0.0.0-20261209.192bc97/manifest.sig",
+        "digest": "484767be42c76443c9bfaaaf03d076e96ac060cb2b73456900a1d4e14017eae7"
       },
       "tier": "artifact",
       "plan": "paid",
@@ -7945,186 +7983,6 @@
       "accessOffer": "offered"
     },
     {
-      "slug": "shrtnr",
-      "repo": "oddbit/shrtnr",
-      "name": "shrtnr",
-      "summary": "A URL shortener you drive from code and AI assistants: a REST API with typed SDKs, an MCP server, per-user links behind Cloudflare Access, bundles and click analytics, on D1 and KV.",
-      "tagline": "Create short links and track clicks in one place",
-      "features": [
-        "Give one destination several short addresses and track each separately",
-        "Group campaign links and see their combined click statistics",
-        "See clicks by country, referrer, device, and browser",
-        "Create QR codes and count scans separately from link clicks",
-        "Set links to expire or disable them without losing their click history",
-        "Manage links through an API or an AI assistant after setting up Access"
-      ],
-      "alternativeTo": [
-        "Bitly"
-      ],
-      "addedAt": "2026-09-27T04:19:23+03:00",
-      "version": "0.42.1",
-      "artifacts": {
-        "zip": "https://github.com/appflare/catalog/releases/download/shrtnr@0.42.1/shrtnr-0.42.1.zip",
-        "manifest": "https://github.com/appflare/catalog/releases/download/shrtnr@0.42.1/manifest.json",
-        "sig": "https://github.com/appflare/catalog/releases/download/shrtnr@0.42.1/manifest.sig",
-        "digest": "a261513c4d8a8641b900bfa2e4b7432eeee049e30f280acadb6ef09a63cbdb02"
-      },
-      "tier": "artifact",
-      "plan": "free",
-      "requires": [],
-      "lastVerified": "2026-12-10T19:15:32.000Z",
-      "authors": [
-        {
-          "name": "Oddbit",
-          "url": "https://oddbit.id",
-          "github": "oddbit",
-          "x": "evenbit"
-        },
-        {
-          "name": "Dennis Alund",
-          "github": "DennisAlund",
-          "x": "DennisAlund"
-        }
-      ],
-      "maintainers": [
-        "MendyLanda"
-      ],
-      "media": {
-        "screenshots": [
-          {
-            "url": "https://appflare.github.io/catalog/apps/shrtnr/screenshots/01-dashboard.png",
-            "sha256": "0901b28a4672fa51c3baa09d5c3cd44933a7e41d10338c8f49fb892861a16a1a",
-            "alt": "shrtnr: Dashboard"
-          },
-          {
-            "url": "https://appflare.github.io/catalog/apps/shrtnr/screenshots/02-link-analytics.png",
-            "sha256": "25d3060b7909990753e8069b74644f372730546579c96cd3a4f36d819c78759c",
-            "alt": "shrtnr: Link analytics"
-          },
-          {
-            "url": "https://appflare.github.io/catalog/apps/shrtnr/screenshots/03-bundle-analytics.png",
-            "sha256": "d016dc404a713f2f4bb53f4fa31b2ccf0b6da122a3c6a45de787adf2c3e41570",
-            "alt": "shrtnr: Bundle analytics"
-          },
-          {
-            "url": "https://appflare.github.io/catalog/apps/shrtnr/screenshots/04-bundles.png",
-            "sha256": "23ea8ae471e2c82914b65945b8339dca18f8cb9c7c98b9e8ad85405528919c90",
-            "alt": "shrtnr: Bundles"
-          },
-          {
-            "url": "https://appflare.github.io/catalog/apps/shrtnr/screenshots/05-api-keys.png",
-            "sha256": "a80f72012362b10fb83bc92d5c45b5be732ca50b8e6edb9bf5233f9bc1a492ee",
-            "alt": "shrtnr: Api keys"
-          }
-        ]
-      },
-      "services": [
-        "kv",
-        "d1",
-        "durable-objects"
-      ],
-      "categories": [
-        "utilities",
-        "analytics"
-      ],
-      "license": "Apache-2.0",
-      "revision": 6,
-      "catalogManifest": {
-        "url": "https://appflare.github.io/catalog/apps/shrtnr/manifest.json",
-        "sha256": "5061f1b0e7b754ce50a0dbc73409950ff1fa06f03f5f3d5e03c74300d61f0eee",
-        "keyId": "catalog-2026-09",
-        "signature": "axLwboAxFEhrGZjJzobRb8/fCrRFhj1G/yKS2oo60GIzmcIB89Y7BiWrr9r6skbEUbEo8D8vLYefvun1gsj5DA=="
-      },
-      "accessOffer": "offered"
-    },
-    {
-      "slug": "sink",
-      "repo": "miantiao-me/Sink",
-      "name": "Sink",
-      "summary": "Link shortener with visit analytics: custom slugs, expiring links, QR codes, AI slug suggestions and a realtime globe, all on Cloudflare.",
-      "tagline": "Create short links and track their visits",
-      "features": [
-        "Choose custom link addresses or get AI suggestions",
-        "Set passwords and expiry dates for shared links",
-        "Redirect visitors to different destinations by device or country",
-        "Generate QR codes for your links",
-        "See visit charts and a live globe after adding a Cloudflare analytics token",
-        "Import and export links as JSON"
-      ],
-      "alternativeTo": [
-        "Bitly"
-      ],
-      "addedAt": "2026-09-27T01:13:10+03:00",
-      "version": "0.3.1",
-      "artifacts": {
-        "zip": "https://github.com/appflare/catalog/releases/download/sink@0.3.1/sink-0.3.1.zip",
-        "manifest": "https://github.com/appflare/catalog/releases/download/sink@0.3.1/manifest.json",
-        "sig": "https://github.com/appflare/catalog/releases/download/sink@0.3.1/manifest.sig",
-        "digest": "b8834c323f80e6481e0168d7dc2fa9ff186a63e63f56e2c1988d21e1a92c6816"
-      },
-      "tier": "artifact",
-      "plan": "free",
-      "requires": [
-        "r2",
-        "workers-ai"
-      ],
-      "lastVerified": "2026-12-10T19:15:38.000Z",
-      "authors": [
-        {
-          "name": "miantiao",
-          "url": "https://miantiao.me",
-          "github": "miantiao-me",
-          "x": "miantiao_me"
-        }
-      ],
-      "maintainers": [
-        "MendyLanda"
-      ],
-      "media": {
-        "icon": {
-          "url": "https://appflare.github.io/catalog/apps/sink/icon.png",
-          "sha256": "07eb308b47d29f08f2d629285c20b138741630e0bbe6562c0b437ec5415ba5e4"
-        },
-        "cover": {
-          "url": "https://appflare.github.io/catalog/apps/sink/cover.png",
-          "sha256": "fb266928b6a876616d0f76bc01dc2d53939352f1cdd8861edae089feaf9610fd"
-        },
-        "screenshots": [
-          {
-            "url": "https://appflare.github.io/catalog/apps/sink/screenshots/01-analytics-dashboard.png",
-            "sha256": "c690fdfbb56f8671de5c63017b919f83bf64439d0c291cf8695a878e1637d626",
-            "alt": "Sink: Analytics dashboard"
-          },
-          {
-            "url": "https://appflare.github.io/catalog/apps/sink/screenshots/02-link-list.png",
-            "sha256": "dcef30afcfb5288e47f868b55da306225b7c9f2f56ce34a7359ce2a463135f10",
-            "alt": "Sink: Link list"
-          }
-        ]
-      },
-      "services": [
-        "kv",
-        "d1",
-        "r2",
-        "analytics-engine",
-        "cron",
-        "workers-ai"
-      ],
-      "categories": [
-        "utilities",
-        "analytics"
-      ],
-      "license": "AGPL-3.0-only",
-      "revision": 4,
-      "catalogManifest": {
-        "url": "https://appflare.github.io/catalog/apps/sink/manifest.json",
-        "sha256": "ca27f790a131c029ed9afecf52af9b68d6f96c11d42dad00054bdb41808db48b",
-        "keyId": "catalog-2026-09",
-        "signature": "873vBEOXDxZoc+Q8xLn2wfAfZu9cDJkZRU2HTTry7L1rQtC4qOjxZUIKyOV4hfW6YnNCf4Bfw8wmEeb0yPtcDw=="
-      },
-      "accessOffer": "offered"
-    },
-    {
       "slug": "skland-attendance",
       "repo": "AEtherside/skland-daily-attendance",
       "name": "Skland Daily Attendance",
@@ -8629,17 +8487,17 @@
         "Optionally publish combined totals without device or account identifiers"
       ],
       "addedAt": "2026-09-27T11:42:03+03:00",
-      "version": "0.108.0",
+      "version": "0.109.0",
       "artifacts": {
-        "zip": "https://github.com/appflare/catalog/releases/download/token-monitor@0.108.0/token-monitor-0.108.0.zip",
-        "manifest": "https://github.com/appflare/catalog/releases/download/token-monitor@0.108.0/manifest.json",
-        "sig": "https://github.com/appflare/catalog/releases/download/token-monitor@0.108.0/manifest.sig",
-        "digest": "f1a1fc40e312e49676b4998f3a4b407baca443c78a889ca85575510888389e61"
+        "zip": "https://github.com/appflare/catalog/releases/download/token-monitor@0.109.0/token-monitor-0.109.0.zip",
+        "manifest": "https://github.com/appflare/catalog/releases/download/token-monitor@0.109.0/manifest.json",
+        "sig": "https://github.com/appflare/catalog/releases/download/token-monitor@0.109.0/manifest.sig",
+        "digest": "7eb24d524c46032f8fb127edef6797da5db0ef936573fee5e66c3b6dbb32c9ad"
       },
       "tier": "artifact",
       "plan": "free",
       "requires": [],
-      "lastVerified": "2026-12-10T19:17:11.000Z",
+      "lastVerified": null,
       "authors": [
         {
           "name": "Javis",
