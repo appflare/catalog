@@ -36,8 +36,8 @@
   // neither prefix as a version: move source to the newest app-v tag and
   // source.version with it by hand.
   "source": {
-    "ref": "app-v0.44.0",
-    "sha": "46600b727cfa7480e39558b1881ca1a48b5d7cd1",
+    "ref": "app-v0.45.0",
+    "sha": "e9398d9f55d195c6cbdb51ab9979ae9477706a50",
     "version": "0.44.0"
   },
   "install": {
