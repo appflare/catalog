@@ -37,8 +37,8 @@
     "health": { "path": "/openapi.json" }
   },
   // D1, R2, Queues (10,000 operations a day), Vectorize, and Workers AI all
-  // have free tiers. The two indexes share Vectorize's free 5 million stored
-  // dimensions, about 4,800 embeddings at 1024 dimensions each.
+  // have free tiers. The index fits about 4,800 embeddings at 1024 dimensions
+  // in Vectorize's free 5 million stored dimensions.
   "plan": "free",
   // R2 has to be enabled on the account first. Workers AI computes the
   // embeddings for semantic search, the default provider.
@@ -99,14 +99,15 @@
       "content": "Memos clients and scripts connect with a personal access token from Settings. MCP clients connect to `{{appUrl}}/mcp`. The API is described at {{appUrl}}/openapi.json."
     }
   ],
-  // Both indexes are created before the Worker is uploaded, and their shape
-  // cannot change later. They match upstream's provisioning script: the
-  // embedding model @cf/qwen/qwen3-embedding-0.6b returns 1024 dimensions, and
-  // upstream creates both indexes with cosine distance.
+  // The index is created before the Worker is uploaded, and its shape cannot
+  // change later. It matches upstream's provisioning script: the embedding
+  // model @cf/qwen/qwen3-embedding-0.6b returns 1024 dimensions, and upstream
+  // creates the index with cosine distance. Upstream removed Agent Memory and
+  // its VECTORIZE_MEMORIES index in 0.33.0; an update from an earlier
+  // version leaves that index in the account, no longer bound.
   "resources": {
     "vectorize": {
-      "VECTORIZE_MEMOS": { "dimensions": 1024, "metric": "cosine" },
-      "VECTORIZE_MEMORIES": { "dimensions": 1024, "metric": "cosine" }
+      "VECTORIZE_MEMOS": { "dimensions": 1024, "metric": "cosine" }
     }
   },
   // Upstream tags every release with a semver tag and a changelog entry that
