@@ -1071,6 +1071,9 @@ function fakeAccount(state: {
   return fn;
 }
 
+/** Cleanup's checks without the waits between them. */
+const settleNow = { rounds: 3, intervalMs: 5_000, sleep: async () => {} };
+
 describe("cleanupCiInstall", () => {
   const plan: CiInstallPlan = {
     name: "ci-hello-pr1",
@@ -1134,7 +1137,7 @@ describe("cleanupCiInstall", () => {
 
   it("deletes the Worker and every planned resource by name, and nothing else", async () => {
     const state = populated();
-    expect(await cleanupCiInstall(fakeAccount(state), plan)).toEqual([]);
+    expect(await cleanupCiInstall(fakeAccount(state), plan, settleNow)).toEqual([]);
     expect([...state.scripts]).toEqual(["someone-else"]);
     expect(state.kv).toEqual([{ id: "kv2", title: "keep-me" }]);
     expect(state.d1).toEqual([]);
@@ -1161,7 +1164,7 @@ describe("cleanupCiInstall", () => {
       consumer_id: "c2",
       script: "someone-else",
     });
-    const problems = await cleanupCiInstall(fakeAccount(state), plan);
+    const problems = await cleanupCiInstall(fakeAccount(state), plan, settleNow);
     expect(state.queues.get("ci-hello-pr1-tasks")?.consumers).toEqual([
       { consumer_id: "c2", script: "someone-else" },
     ]);
@@ -1172,7 +1175,11 @@ describe("cleanupCiInstall", () => {
   });
 
   it("reports a Vectorize index it could not delete", async () => {
-    const problems = await cleanupCiInstall(fakeAccount(populated("/vectorize/v2/indexes/")), plan);
+    const problems = await cleanupCiInstall(
+      fakeAccount(populated("/vectorize/v2/indexes/")),
+      plan,
+      settleNow,
+    );
     expect(problems).toEqual([
       "vectorize ci-hello-pr1-vectors: delete failed: HTTP 409 (10008 bucket not empty)",
       "vectorize ci-hello-pr1-vectors still exists",
@@ -1208,7 +1215,11 @@ describe("cleanupCiInstall", () => {
   });
 
   it("reports anything it could not delete", async () => {
-    const problems = await cleanupCiInstall(fakeAccount(populated("/r2/buckets/")), plan);
+    const problems = await cleanupCiInstall(
+      fakeAccount(populated("/r2/buckets/")),
+      plan,
+      settleNow,
+    );
     expect(problems).toEqual([
       "r2 ci-hello-pr1-media: delete failed: HTTP 409 (10008 bucket not empty)",
       "r2 ci-hello-pr1-media still exists",
@@ -1233,7 +1244,7 @@ describe("cleanupCiInstall", () => {
       objects: new Map([["ci-hello-pr1-media", ["stuck"]]]),
       stuckObjects: true,
     };
-    const problems = await cleanupCiInstall(fakeAccount(state), plan);
+    const problems = await cleanupCiInstall(fakeAccount(state), plan, settleNow);
     expect(problems[0]).toMatch(/still has objects after 100 rounds of deletes/);
     expect(problems).toContain("r2 ci-hello-pr1-media still exists");
   });
@@ -1520,7 +1531,7 @@ describe.skipIf(!appflareAvailable)("service bindings match @appflare/schema", (
 // Apps of several Workers
 
 describe("planCiApp for an app of one Worker", () => {
-  it("is planCiInstall's plan, deployed alone, with wrangler provisioning its KV", () => {
+  it("is planCiInstall's plan, deployed alone, with its KV namespace created first", () => {
     const m = manifest((m) => {
       worker(m).bindings = [
         { type: "kv_namespace", name: "CUT_KV" },
@@ -1548,7 +1559,10 @@ describe("planCiApp for an app of one Worker", () => {
     const plan = planCiInstall(m, "ci-hello-pr1", options);
     expect(app.workers).toEqual([{ entryName: null, primary: true, plan, manifest: m }]);
     expect(app.resources).toEqual(plan.resources);
-    expect(app.kvNamespaces).toEqual([]);
+    // Created through the API, so a retried deploy binds the same one by id.
+    expect(app.kvNamespaces).toEqual([
+      { type: "kv", name: "ci-hello-pr1-cut-kv", binding: "CUT_KV" },
+    ]);
     expect(app.d1).toEqual([{ ...plan.d1[0], worker: "ci-hello-pr1" }]);
   });
 
@@ -1773,7 +1787,7 @@ describe("cleanupCiApp", () => {
       workers: [{ plan: { name: "ci-duo-pr1-jobs" } }, { plan: { name: "ci-duo-pr1" } }],
       resources: [],
     };
-    const problems = await cleanupCiApp(fakeAccount(state), app);
+    const problems = await cleanupCiApp(fakeAccount(state), app, settleNow);
     expect(problems).toEqual([
       "Worker ci-duo-pr1-jobs: delete failed: HTTP 409 (10008 bucket not empty)",
       expect.stringMatching(/^Worker ci-duo-pr1-jobs still exists/),

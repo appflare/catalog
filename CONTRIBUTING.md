@@ -1556,6 +1556,11 @@ builds `@appflare/pack` and what it depends on. Then it runs
 its `dist/` and its own production `node_modules`. The two go into a tarball,
 because artifact upload would drop the symlinks in `node_modules`. The tarball is
 uploaded as the workflow artifact `appflare-packer`. No app code runs in this job.
+The artifact is kept for 7 days, as long as the run's other artifacts, so **Re-run
+failed jobs** works on a run up to a week old: the re-run downloads the same
+bundle and checks it against the same sha256 (below). On an older run that
+download fails with **Packer bundle not found**; re-run all jobs instead, which
+builds the bundle again.
 
 `build-packer` also reports the tarball's sha256 as a job output. Every job that
 downloads the bundle (`.github/actions/use-packer`, and the `sign` job, which
@@ -1966,8 +1971,16 @@ self-deploying entries have no install check in CI (see "Sandbox tier" and
    finishes before the next run deploys.
 4. Create the Vectorize indexes and queues through the API (wrangler does not
    create them from a binding), each index's metadata indexes right after it, as
-   the manager creates them, then `wrangler deploy --strict`, which provisions
-   the other missing resources. Right after the deploy, each R2 bucket with
+   the manager creates them, and the KV namespaces, then `wrangler deploy
+   --strict`, which provisions the other missing resources. A deploy that fails
+   for a passing reason on Cloudflare's side runs again, up to three times, 10,
+   20 and 40 seconds later, and the log says why: `This Worker does not exist on
+   your account` (code 10007) right after wrangler printed `Uploaded <worker>`,
+   `Queue name ... is already taken` (code 11009) for a queue the check had just
+   created and wrangler's lookup did not list yet, and `Upstream service
+   unavailable` (code 7009). Any other failure is not retried. A retry deploys the same config under the same Worker name, and
+   binds the D1 databases, R2 buckets, queues and KV namespaces the failed
+   attempt left by name or id. Right after the deploy, each R2 bucket with
    lifecycle rules gets them as the manager sets them: the bucket's own rules are
    read, the declared ones merged in with the manager's own function (keeping
    Cloudflare's default rule for unfinished multipart uploads), and the result
@@ -2018,7 +2031,9 @@ self-deploying entries have no install check in CI (see "Sandbox tier" and
    pages (`error code: <n>`) are still retried.
 6. Always, even after a failure or cancellation: remove the Worker's queue
    consumers, delete the Worker and every resource by name, then confirm each
-   is gone. R2 buckets are emptied first,
+   is gone. Cloudflare's lists can show a Worker or a queue for a while after it
+   is deleted, so what is still listed is deleted and checked again every 5
+   seconds, for up to 25 seconds. R2 buckets are emptied first,
    since only an empty bucket can be deleted; this gives up after 100 rounds of
    1000 deletes. The job fails if anything is left.
 
@@ -2026,8 +2041,9 @@ How this differs from installing with the manager:
 
 - **Provisioning.** The manager creates each KV namespace, D1 database, and R2
   bucket through the API and records it, so update and uninstall work from its
-  own records. Here `wrangler deploy` provisions them from bindings without ids,
-  and cleanup finds them again by name. Both use the same names,
+  own records. Here the KV namespaces are created through the API, `wrangler
+  deploy` provisions the rest from bindings without ids, and cleanup finds them
+  all again by name. Both use the same names,
   `<worker>-<binding, lowercased, "_" becomes "-">`. A queue only a consumer
   names (usually a dead-letter queue) is `<worker>-<its upstream name>`. The
   one exception is a Workflow, which the CI install names that way to keep runs

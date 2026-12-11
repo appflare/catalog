@@ -1086,7 +1086,8 @@ export function planCiInstall(
     const resource = resourceName(appName, binding.name);
     switch (binding.type) {
       case "kv_namespace":
-        // No name field: wrangler titles it `<worker>-<binding>` itself.
+        // No name field: the check creates the namespace with this title
+        // and fills in its id (see withKvIds).
         kv.push({ binding: binding.name });
         resources.push({ type: "kv", name: resource, binding: binding.name });
         break;
@@ -1503,8 +1504,8 @@ export interface CiAppPlan {
   queues: string[];
   /**
    * KV namespaces the check creates through the API before the deploys and
-   * writes into every Worker's config by id (see {@link withKvIds}): empty for
-   * an app of one Worker, whose deploy provisions its own.
+   * writes into every Worker's config by id (see {@link withKvIds}), for an
+   * app of one Worker too, so that a retried deploy finds them.
    */
   kvNamespaces: CiResource[];
   /**
@@ -1562,7 +1563,11 @@ export function planCiApp(
       r2Lifecycles: plan.r2Lifecycles,
       hyperdriveConfigs: plan.hyperdriveConfigs,
       queues: plan.queues,
-      kvNamespaces: [],
+      // Created through the API before the deploy, not by wrangler: a
+      // binding without an id cannot name its namespace, so a deploy retried
+      // after wrangler had made one would try to make it again and fail on
+      // the title.
+      kvNamespaces: plan.resources.filter((r) => r.type === "kv"),
       d1: plan.d1.map((database) => ({ ...database, worker: name })),
       probePath: plan.probePath,
       probeMode: plan.probeMode,
@@ -1711,7 +1716,7 @@ export function withKvIds(
 }
 
 /**
- * Creates each KV namespace an app of several Workers shares, with
+ * Creates each KV namespace of the app (shared by its Workers), with
  * `POST /storage/kv/namespaces` and `{ title }`, and returns their ids by
  * binding name. Run after the cleanup of an earlier run, like the queues.
  */
@@ -2615,6 +2620,109 @@ export async function waitForHealth(
 }
 
 // ---------------------------------------------------------------------------
+// Deploy retries
+
+/**
+ * How long to wait before each retry of a deploy that failed for a reason
+ * {@link transientDeployFailure} recognises: at most three retries, 70 s of
+ * waiting in all.
+ */
+export const DEPLOY_RETRY_DELAYS_MS: readonly number[] = [10_000, 20_000, 40_000];
+
+/** wrangler colours its errors; the patterns below match the plain text. */
+const ANSI_ESCAPE = new RegExp(`${String.fromCharCode(27)}\\[[0-9;]*m`, "g");
+
+function escapeRegExp(text: string): string {
+  return text.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+}
+
+/**
+ * Why a failed `wrangler deploy` of `worker` is worth running again, or null.
+ * Only failures on Cloudflare's side that pass by themselves count, so a
+ * configuration error is never retried:
+ *
+ * - code 10007, "This Worker does not exist on your account", after wrangler
+ *   printed `Uploaded <worker>`: right after an upload, the API wrangler then
+ *   reads the Worker's workers.dev setting from can still miss the Worker;
+ * - code 11009, "Queue name ... is already taken", for one of `ownQueues`:
+ *   the check created that queue through the API just before the deploy, so
+ *   it is no one else's, and wrangler, which looks queues up by name, did not
+ *   see it yet and tried to create it again;
+ * - code 7009, "Upstream service unavailable": the API was unavailable
+ *   (wrangler itself retries a plain 5xx answer before it gives up).
+ */
+export function transientDeployFailure(
+  output: string,
+  worker: string,
+  ownQueues: readonly string[],
+): string | null {
+  const text = output.replace(ANSI_ESCAPE, "");
+  const uploaded = text.search(new RegExp(`^Uploaded ${escapeRegExp(worker)} \\(`, "m"));
+  const missing = text.indexOf("[code: 10007]");
+  if (uploaded >= 0 && missing > uploaded) {
+    return `Cloudflare did not find ${worker} right after uploading it (code 10007)`;
+  }
+  const taken = text.match(/Queue name '([^']+)' is already taken.*\[code: 11009\]/);
+  if (taken !== null && ownQueues.includes(taken[1] as string)) {
+    return `wrangler did not see the queue ${taken[1]} this check had just created (code 11009)`;
+  }
+  if (text.includes("[code: 7009]")) {
+    return "the Cloudflare API was unavailable (code 7009)";
+  }
+  return null;
+}
+
+/** How one `wrangler` run ended: its exit status and everything it printed. */
+export interface WranglerRun {
+  status: number | null;
+  output: string;
+  /** Set when wrangler could not be started at all. */
+  error?: string;
+}
+
+/**
+ * Runs `deploy` (a `wrangler deploy` of `worker`) until it succeeds, again
+ * after each failure {@link transientDeployFailure} recognises, waiting
+ * `delaysMs` before each retry, and throws on any other failure or when the
+ * retries run out. Each retry is logged with its reason. A retry deploys the
+ * same config under the same Worker name: wrangler uploads a new version of
+ * the Worker the failed attempt may have created, binds the D1 databases, R2
+ * buckets and queues it already made by name, and the KV namespaces have ids
+ * the check created before the first attempt.
+ */
+export async function deployWithRetries(options: {
+  worker: string;
+  ownQueues: readonly string[];
+  deploy: () => Promise<WranglerRun>;
+  sleep: (ms: number) => Promise<void>;
+  log: (message: string) => void;
+  delaysMs?: readonly number[];
+}): Promise<void> {
+  const delays = options.delaysMs ?? DEPLOY_RETRY_DELAYS_MS;
+  for (let retries = 0; ; retries++) {
+    const run = await options.deploy();
+    if (run.error === undefined && run.status === 0) {
+      return;
+    }
+    const failure = `wrangler deploy --strict failed${run.error !== undefined ? `: ${run.error}` : ` (exit ${run.status})`}`;
+    const reason =
+      run.error === undefined
+        ? transientDeployFailure(run.output, options.worker, options.ownQueues)
+        : null;
+    const delay = delays[retries];
+    if (reason === null || delay === undefined) {
+      const after = retries === 0 ? "" : ` after ${retries} ${retries === 1 ? "retry" : "retries"}`;
+      throw new Error(`${failure}${after}`);
+    }
+    options.log(
+      `retrying the deploy of ${options.worker} in ${delay / 1000} s (retry ${retries + 1} of ` +
+        `${delays.length}): ${failure} because ${reason}, a passing failure on Cloudflare's side`,
+    );
+    await options.sleep(delay);
+  }
+}
+
+// ---------------------------------------------------------------------------
 // Cloudflare API (cleanup and the workers.dev subdomain)
 
 export interface CfResponse {
@@ -2980,6 +3088,11 @@ async function removeQueueConsumers(
       }
       const base = `/queues/${encodeURIComponent(queueId)}/consumers`;
       const list = await request("GET", base);
+      if (list.status === 404) {
+        // The list by name can still show a queue for a while after it is
+        // deleted; one that is gone has no consumers left.
+        continue;
+      }
       if (list.status !== 200 || !Array.isArray(list.body?.result)) {
         throw new Error(`listing consumers failed: ${describe(list)}`);
       }
@@ -3010,15 +3123,39 @@ async function removeQueueConsumers(
 }
 
 /**
+ * How long cleanup keeps checking that what it deleted is gone. Cloudflare's
+ * lists can show a Worker or a queue for a while after it was deleted, so a
+ * thing still listed is deleted again and checked again, up to `rounds` checks
+ * `intervalMs` apart, before it counts as left behind.
+ */
+export interface CleanupSettle {
+  rounds: number;
+  intervalMs: number;
+  sleep: (ms: number) => Promise<void>;
+}
+
+/** Up to six checks five seconds apart: 25 s of waiting at most. */
+export const CLEANUP_SETTLE: CleanupSettle = {
+  rounds: 6,
+  intervalMs: 5_000,
+  sleep: (ms) => new Promise((resolve) => setTimeout(resolve, ms)),
+};
+
+/**
  * Removes the Worker's queue consumers, then deletes the CI Worker (with
  * `force=true`, like `wrangler delete --force`, so Durable Object and other
  * bindings do not block it) and every resource in the plan, then checks that
- * each is gone (a queue that is gone takes its consumers with it). Missing
- * things are fine (the deploy may have failed before creating them). Returns
- * every problem; empty means the account is clean.
+ * each is gone (a queue that is gone takes its consumers with it), deleting
+ * and checking again what is still there as `settle` says. Missing things are
+ * fine (the deploy may have failed before creating them). Returns every
+ * problem; empty means the account is clean.
  */
-export async function cleanupCiInstall(request: CfRequest, plan: CiInstallPlan): Promise<string[]> {
-  return cleanupWorkers(request, [plan.name], plan.resources);
+export async function cleanupCiInstall(
+  request: CfRequest,
+  plan: CiInstallPlan,
+  settle: CleanupSettle = CLEANUP_SETTLE,
+): Promise<string[]> {
+  return cleanupWorkers(request, [plan.name], plan.resources, settle);
 }
 
 /**
@@ -3030,61 +3167,99 @@ export async function cleanupCiInstall(request: CfRequest, plan: CiInstallPlan):
 export async function cleanupCiApp(
   request: CfRequest,
   app: Pick<CiAppPlan, "resources"> & { workers: { plan: Pick<CiInstallPlan, "name"> }[] },
+  settle: CleanupSettle = CLEANUP_SETTLE,
 ): Promise<string[]> {
-  return cleanupWorkers(request, app.workers.map((w) => w.plan.name).reverse(), app.resources);
+  return cleanupWorkers(
+    request,
+    app.workers.map((w) => w.plan.name).reverse(),
+    app.resources,
+    settle,
+  );
+}
+
+/** A Worker or a resource cleanup deletes. */
+type CleanupItem = { worker: string } | { resource: CiResource };
+
+function scriptPath(name: string): string {
+  return `/workers/scripts/${encodeURIComponent(name)}`;
+}
+
+/** Deletes `item` if it exists; returns what went wrong. */
+async function deleteItem(request: CfRequest, item: CleanupItem): Promise<string[]> {
+  if ("worker" in item) {
+    const del = await request("DELETE", `${scriptPath(item.worker)}?force=true`);
+    return del.status === 200 || del.status === 404
+      ? []
+      : [`Worker ${item.worker}: delete failed: ${describe(del)}`];
+  }
+  const { resource } = item;
+  try {
+    const id = await findResource(request, resource);
+    if (id === null) {
+      return [];
+    }
+    if (resource.type === "r2") {
+      await emptyR2Bucket(request, id);
+    }
+    const res = await request("DELETE", deletePath(resource, id));
+    return res.status === 200 || res.status === 404
+      ? []
+      : [`${resource.type} ${resource.name}: delete failed: ${describe(res)}`];
+  } catch (err) {
+    return [
+      `${resource.type} ${resource.name}: ${err instanceof Error ? err.message : String(err)}`,
+    ];
+  }
+}
+
+/** Why `item` does not count as gone yet, or null when it is gone. */
+async function leftOver(request: CfRequest, item: CleanupItem): Promise<string | null> {
+  if ("worker" in item) {
+    const gone = await request("GET", `${scriptPath(item.worker)}/settings`);
+    return gone.status === 404 ? null : `Worker ${item.worker} still exists (${describe(gone)})`;
+  }
+  const { resource } = item;
+  try {
+    return (await findResource(request, resource)) === null
+      ? null
+      : `${resource.type} ${resource.name} still exists`;
+  } catch (err) {
+    return `${resource.type} ${resource.name}: ${err instanceof Error ? err.message : String(err)}`;
+  }
 }
 
 async function cleanupWorkers(
   request: CfRequest,
   names: readonly string[],
   resources: readonly CiResource[],
+  settle: CleanupSettle,
 ): Promise<string[]> {
   const problems = await removeQueueConsumers(request, names, resources);
-  const scriptPath = (name: string) => `/workers/scripts/${encodeURIComponent(name)}`;
-  for (const name of names) {
-    const del = await request("DELETE", `${scriptPath(name)}?force=true`);
-    if (del.status !== 200 && del.status !== 404) {
-      problems.push(`Worker ${name}: delete failed: ${describe(del)}`);
+  // Workers first: a Worker may bind the resources.
+  let pending: CleanupItem[] = [
+    ...names.map((worker) => ({ worker })),
+    ...resources.map((resource) => ({ resource })),
+  ];
+  for (let round = 1; ; round++) {
+    const failed = new Map<CleanupItem, string[]>();
+    for (const item of pending) {
+      failed.set(item, await deleteItem(request, item));
     }
-  }
-  for (const resource of resources) {
-    try {
-      const id = await findResource(request, resource);
-      if (id === null) {
-        continue;
+    // Confirm, rather than trust the delete responses.
+    const left: { item: CleanupItem; problem: string }[] = [];
+    for (const item of pending) {
+      const problem = await leftOver(request, item);
+      if (problem !== null) {
+        left.push({ item, problem });
       }
-      if (resource.type === "r2") {
-        await emptyR2Bucket(request, id);
-      }
-      const res = await request("DELETE", deletePath(resource, id));
-      if (res.status !== 200 && res.status !== 404) {
-        problems.push(`${resource.type} ${resource.name}: delete failed: ${describe(res)}`);
-      }
-    } catch (err) {
-      problems.push(
-        `${resource.type} ${resource.name}: ${err instanceof Error ? err.message : String(err)}`,
-      );
     }
-  }
-  // Confirm, rather than trust the delete responses.
-  for (const name of names) {
-    const gone = await request("GET", `${scriptPath(name)}/settings`);
-    if (gone.status !== 404) {
-      problems.push(`Worker ${name} still exists (${describe(gone)})`);
+    if (left.length === 0 || round >= settle.rounds) {
+      const failures = left.flatMap(({ item }) => failed.get(item) ?? []);
+      return [...new Set([...problems, ...failures, ...left.map(({ problem }) => problem)])];
     }
+    await settle.sleep(settle.intervalMs);
+    pending = left.map(({ item }) => item);
   }
-  for (const resource of resources) {
-    try {
-      if ((await findResource(request, resource)) !== null) {
-        problems.push(`${resource.type} ${resource.name} still exists`);
-      }
-    } catch (err) {
-      problems.push(
-        `${resource.type} ${resource.name}: ${err instanceof Error ? err.message : String(err)}`,
-      );
-    }
-  }
-  return [...new Set(problems)];
 }
 
 // ---------------------------------------------------------------------------

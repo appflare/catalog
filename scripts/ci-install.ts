@@ -1,4 +1,4 @@
-import { spawnSync } from "node:child_process";
+import { spawn, spawnSync } from "node:child_process";
 import {
   appendFileSync,
   existsSync,
@@ -41,6 +41,7 @@ import {
   createVectorizeIndexes,
   DEPLOY_CONFIG,
   d1Steps,
+  deployWithRetries,
   derivedVarValues,
   type HealthMode,
   type HealthResult,
@@ -62,6 +63,7 @@ import {
   setR2LifecycleRules,
   skipReport,
   unpackArtifact,
+  type WranglerRun,
   waitForHealth,
   withHyperdriveIds,
   withKvIds,
@@ -117,6 +119,14 @@ deploy   Unpacks the artifact (checking every file's sha256), removes anything
          install.health.mode says). A failed
          deploy may still have uploaded the Worker; cleanup deletes it.
 
+         A deploy that fails for a passing reason on Cloudflare's side is
+         run again, up to three times, 10, 20 and 40 s later, and the log
+         says why: code 10007 (the Worker not found) right after wrangler
+         uploaded it, code 11009 for a queue the check had just created,
+         and code 7009 (the API unavailable).
+         Any other failure is not retried. KV namespaces are created
+         through the API before the deploy, so a retry binds the same ones.
+
          A Worker of static assets only (no modules and no main module)
          is deployed with its assets and compatibility settings
          alone: the config names no main, and no module rules. _redirects
@@ -162,7 +172,9 @@ deploy   Unpacks the artifact (checking every file's sha256), removes anything
          reason, and succeeds.
 cleanup  Removes the queue consumers of every Worker, deletes every Worker
          and every resource the deploy may have created, and fails unless
-         all of them are gone.
+         all of them are gone. Something still listed is deleted and
+         checked again, every 5 s for up to 25 s, since Cloudflare's lists
+         can show a Worker or a queue for a while after it is deleted.
 
 Needs CLOUDFLARE_API_TOKEN and CLOUDFLARE_ACCOUNT_ID, CI_ACCOUNT_PLAN set to paid
 when the account is on Workers Paid, and APPFLARE_DIR (the packer bundle, for
@@ -214,6 +226,36 @@ function wrangler(bin: string, cwd: string, args: string[], stdin?: string): voi
       `wrangler ${args.join(" ")} failed${res.error ? `: ${res.error.message}` : ` (exit ${res.status})`}`,
     );
   }
+}
+
+/**
+ * Runs wrangler like {@link wrangler}, showing its output as it comes and
+ * returning it too, so a failed deploy can be told apart from a passing
+ * failure on Cloudflare's side.
+ */
+function wranglerCaptured(bin: string, cwd: string, args: string[]): Promise<WranglerRun> {
+  return new Promise((resolve) => {
+    const child = spawn(
+      process.execPath,
+      [bin, ...args, "--config", path.join(cwd, DEPLOY_CONFIG)],
+      {
+        cwd,
+        env: { ...packerEnv(process.env), CI: "1", WRANGLER_SEND_METRICS: "false" },
+        stdio: ["ignore", "pipe", "pipe"],
+      },
+    );
+    let output = "";
+    child.stdout.on("data", (chunk: Buffer) => {
+      process.stdout.write(chunk);
+      output += chunk.toString("utf8");
+    });
+    child.stderr.on("data", (chunk: Buffer) => {
+      process.stderr.write(chunk);
+      output += chunk.toString("utf8");
+    });
+    child.on("error", (err) => resolve({ status: null, output, error: err.message }));
+    child.on("close", (status) => resolve({ status, output }));
+  });
 }
 
 async function loadArtifact(dir: string): Promise<{ manifest: ArtifactManifest; zipPath: string }> {
@@ -335,9 +377,10 @@ async function deployAndCheck(
   };
   // A re-run reuses the names; start from a clean account.
   await cleanup(request, app);
-  // wrangler provisions KV, D1, and R2 from bindings without ids, but not
+  // wrangler provisions D1 and R2 from bindings without ids, but not
   // Vectorize indexes or named queues: those must exist before the deploy
-  // binds them. So must the KV namespaces Workers of one app share.
+  // binds them. KV namespaces are created here too, shared by the Workers
+  // of one app, so that a retried deploy binds the same ones by id.
   await createVectorizeIndexes(request, app);
   await createQueues(request, app);
   const kvIds = await createKvNamespaces(request, app);
@@ -371,7 +414,13 @@ async function deployAndCheck(
     writeFileSync(path.join(dir, DEPLOY_CONFIG), `${JSON.stringify(config, null, 2)}\n`);
     info(`deploying ${w.manifest.app}@${w.manifest.version} as ${w.plan.name}`);
     try {
-      wrangler(bin, dir, ["deploy", "--strict"]);
+      await deployWithRetries({
+        worker: w.plan.name,
+        ownQueues: app.queues,
+        deploy: () => wranglerCaptured(bin, dir, ["deploy", "--strict"]),
+        sleep: (ms) => new Promise((r) => setTimeout(r, ms)),
+        log: info,
+      });
     } catch (err) {
       // wrangler uploads the script before it updates triggers, so a deploy
       // that fails there (a trigger configuration "only partially updated")
