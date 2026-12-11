@@ -29,7 +29,7 @@
   "source": {
     "ref": "deepcrawl@0.5.7",
     "sha": "be0c116de4eab234eb6b0f313d15dd4dca85e7b1",
-    "version": "0.5.5"
+    "version": "0.5.7"
   },
   "install": {
     "packageManager": "pnpm",
