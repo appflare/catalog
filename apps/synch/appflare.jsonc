@@ -22,10 +22,12 @@
     { "name": "hhhjin", "url": "https://hyeongjin.com", "github": "hhhjin" }
   ],
   "maintainers": ["MendyLanda"],
-  // One release line for the whole repository: each tag ships the Obsidian
-  // plugin, and the server in apps/api at the same commit is the one that
-  // plugin version expects.
-  "source": { "ref": "0.5.10", "sha": "4f88a19036c99427b52c6e9067f0d5e55494e475" },
+  // One release line for the whole repository: each tag up to 0.5.12 ships
+  // the Obsidian plugin, and the server in apps/api at the same commit is the
+  // one that plugin version expects. From 0.6.0 the tag is on a standalone
+  // copy of the plugin's sources with no history and no apps/api; the release
+  // commit it was made from is on main.
+  "source": { "ref": "0.5.12", "sha": "0817f37dd7c22ddbda9b7507f10dec4977fbf375" },
   "install": {
     // A pnpm workspace (apps/*, packages/*); the root lockfile covers apps/api.
     "packageManager": "pnpm",
