@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T08:46:28.631Z",
+  "generatedAt": "2026-12-11T09:56:28.685Z",
   "apps": [
     {
       "slug": "2fa",
@@ -19,17 +19,17 @@
         "Authy"
       ],
       "addedAt": "2026-09-26T23:19:31+03:00",
-      "version": "1.13.1",
+      "version": "2.0.0",
       "artifacts": {
-        "zip": "https://github.com/appflare/catalog/releases/download/2fa@1.13.1/2fa-1.13.1.zip",
-        "manifest": "https://github.com/appflare/catalog/releases/download/2fa@1.13.1/manifest.json",
-        "sig": "https://github.com/appflare/catalog/releases/download/2fa@1.13.1/manifest.sig",
-        "digest": "28de2353193d9cc2e0d8b7f8709f718c44bcb17fc21e76483ab443ccb2ba5db8"
+        "zip": "https://github.com/appflare/catalog/releases/download/2fa@2.0.0/2fa-2.0.0.zip",
+        "manifest": "https://github.com/appflare/catalog/releases/download/2fa@2.0.0/manifest.json",
+        "sig": "https://github.com/appflare/catalog/releases/download/2fa@2.0.0/manifest.sig",
+        "digest": "ec929b2a16655e88bf7918b5e7acf29ceb8a8dfb965fa52c226e70a04825d8c0"
       },
       "tier": "artifact",
       "plan": "free",
       "requires": [],
-      "lastVerified": "2026-12-10T18:57:11.000Z",
+      "lastVerified": null,
       "authors": [
         {
           "name": "wuzf",
@@ -521,6 +521,51 @@
       ],
       "license": "MIT",
       "revision": 5,
+      "accessOffer": "offered"
+    },
+    {
+      "slug": "bark-worker",
+      "repo": "cwxiaos/bark-worker",
+      "name": "Bark Worker",
+      "summary": "Your own push server for Bark, the iOS notification app: send notifications to your iPhone from scripts and services with a simple HTTP call, with devices stored in D1.",
+      "tagline": "Send notifications to your iPhone from your own server",
+      "features": [
+        "Send custom notifications to your iPhone through the Bark app",
+        "Notify several registered devices in one request",
+        "Trigger a notification by opening a link"
+      ],
+      "alternativeTo": [
+        "Pushover"
+      ],
+      "addedAt": "2026-09-26T23:19:31+03:00",
+      "version": "2.3.6",
+      "artifacts": {
+        "zip": "https://github.com/appflare/catalog/releases/download/bark-worker@2.3.6/bark-worker-2.3.6.zip",
+        "manifest": "https://github.com/appflare/catalog/releases/download/bark-worker@2.3.6/manifest.json",
+        "sig": "https://github.com/appflare/catalog/releases/download/bark-worker@2.3.6/manifest.sig",
+        "digest": "c9a89689300b350b700bbdea6e9514e31e9da8ce8e835e6ea4cc810ca49b7987"
+      },
+      "tier": "artifact",
+      "plan": "free",
+      "requires": [],
+      "lastVerified": null,
+      "authors": [
+        {
+          "name": "cwxia0s",
+          "github": "cwxiaos"
+        }
+      ],
+      "maintainers": [
+        "MendyLanda"
+      ],
+      "services": [
+        "d1"
+      ],
+      "categories": [
+        "notifications"
+      ],
+      "license": "GPL-3.0-only",
+      "revision": 3,
       "accessOffer": "offered"
     },
     {
@@ -1635,17 +1680,17 @@
         "Termius"
       ],
       "addedAt": "2026-09-26T23:19:31+03:00",
-      "version": "0.0.0-20261205.c9e9f9f",
+      "version": "0.0.0-20261207.d8e729a",
       "artifacts": {
-        "zip": "https://github.com/appflare/catalog/releases/download/cloudssh@0.0.0-20261205.c9e9f9f/cloudssh-0.0.0-20261205.c9e9f9f.zip",
-        "manifest": "https://github.com/appflare/catalog/releases/download/cloudssh@0.0.0-20261205.c9e9f9f/manifest.json",
-        "sig": "https://github.com/appflare/catalog/releases/download/cloudssh@0.0.0-20261205.c9e9f9f/manifest.sig",
-        "digest": "f87155c56abed09b8a08c69df73681fbc9ddb6627d29be1d6efe0b8b054ec847"
+        "zip": "https://github.com/appflare/catalog/releases/download/cloudssh@0.0.0-20261207.d8e729a/cloudssh-0.0.0-20261207.d8e729a.zip",
+        "manifest": "https://github.com/appflare/catalog/releases/download/cloudssh@0.0.0-20261207.d8e729a/manifest.json",
+        "sig": "https://github.com/appflare/catalog/releases/download/cloudssh@0.0.0-20261207.d8e729a/manifest.sig",
+        "digest": "3430475dc794357329b0db5eabf14806f3d153e9f818b173ac6d6613e6c985ae"
       },
       "tier": "artifact",
       "plan": "free",
       "requires": [],
-      "lastVerified": "2026-12-10T19:00:39.000Z",
+      "lastVerified": null,
       "authors": [
         {
           "name": "TanXin",
@@ -3046,12 +3091,12 @@
         "flomo"
       ],
       "addedAt": "2026-09-23T20:44:39+03:00",
-      "version": "0.25.0",
+      "version": "0.33.0",
       "artifacts": {
-        "zip": "https://github.com/appflare/catalog/releases/download/flaremo@0.25.0/flaremo-0.25.0.zip",
-        "manifest": "https://github.com/appflare/catalog/releases/download/flaremo@0.25.0/manifest.json",
-        "sig": "https://github.com/appflare/catalog/releases/download/flaremo@0.25.0/manifest.sig",
-        "digest": "819dabefde22fd5654081265ac993b4a9579a86a61ebba2694eb81fcc0254d9b"
+        "zip": "https://github.com/appflare/catalog/releases/download/flaremo@0.33.0/flaremo-0.33.0.zip",
+        "manifest": "https://github.com/appflare/catalog/releases/download/flaremo@0.33.0/manifest.json",
+        "sig": "https://github.com/appflare/catalog/releases/download/flaremo@0.33.0/manifest.sig",
+        "digest": "c4a5e493e4c23d2343becadf63ee4888ca26f485c4d6e58968bc93cc540fa652"
       },
       "tier": "artifact",
       "plan": "free",
@@ -3059,7 +3104,7 @@
         "r2",
         "workers-ai"
       ],
-      "lastVerified": "2026-12-10T19:04:24.000Z",
+      "lastVerified": null,
       "authors": [
         {
           "name": "realchendahuang",
@@ -3297,12 +3342,12 @@
         "Guerrilla Mail"
       ],
       "addedAt": "2026-09-27T11:44:15+03:00",
-      "version": "5.3.2",
+      "version": "5.3.3",
       "artifacts": {
-        "zip": "https://github.com/appflare/catalog/releases/download/freemail@5.3.2/freemail-5.3.2.zip",
-        "manifest": "https://github.com/appflare/catalog/releases/download/freemail@5.3.2/manifest.json",
-        "sig": "https://github.com/appflare/catalog/releases/download/freemail@5.3.2/manifest.sig",
-        "digest": "d09339d635eab40d6d452b08c66f7394dc1d069878791c39ac96f6d379c622f5"
+        "zip": "https://github.com/appflare/catalog/releases/download/freemail@5.3.3/freemail-5.3.3.zip",
+        "manifest": "https://github.com/appflare/catalog/releases/download/freemail@5.3.3/manifest.json",
+        "sig": "https://github.com/appflare/catalog/releases/download/freemail@5.3.3/manifest.sig",
+        "digest": "a355f95cbb4c17ca7ffc51b36b8159aaa1cf68f4b6ef5aaaa372860f49458f27"
       },
       "tier": "artifact",
       "plan": "free",
@@ -3311,7 +3356,7 @@
         "zone",
         "email-routing"
       ],
-      "lastVerified": "2026-12-10T19:04:34.000Z",
+      "lastVerified": null,
       "authors": [
         {
           "name": "iding",
@@ -5782,19 +5827,19 @@
         "Blynk"
       ],
       "addedAt": "2026-09-27T06:13:42+03:00",
-      "version": "1.0.1",
+      "version": "1.0.3",
       "artifacts": {
-        "zip": "https://github.com/appflare/catalog/releases/download/nodrix@1.0.1/nodrix-1.0.1.zip",
-        "manifest": "https://github.com/appflare/catalog/releases/download/nodrix@1.0.1/manifest.json",
-        "sig": "https://github.com/appflare/catalog/releases/download/nodrix@1.0.1/manifest.sig",
-        "digest": "8ff7b0209fe379456bdba50fb77c482940f53bffa975250f29e054b0cf13981f"
+        "zip": "https://github.com/appflare/catalog/releases/download/nodrix@1.0.3/nodrix-1.0.3.zip",
+        "manifest": "https://github.com/appflare/catalog/releases/download/nodrix@1.0.3/manifest.json",
+        "sig": "https://github.com/appflare/catalog/releases/download/nodrix@1.0.3/manifest.sig",
+        "digest": "2216ac612ada23b5738f8ea4a91720d3c91d20f8b06fb8514e7d02ffc45e1696"
       },
       "tier": "artifact",
       "plan": "free",
       "requires": [
         "r2"
       ],
-      "lastVerified": "2026-12-08T15:09:07.000Z",
+      "lastVerified": null,
       "authors": [
         {
           "name": "Arjun Krishna",
@@ -8343,19 +8388,19 @@
         "Obsidian Sync"
       ],
       "addedAt": "2026-09-27T04:47:37+03:00",
-      "version": "0.5.10",
+      "version": "0.5.12",
       "artifacts": {
-        "zip": "https://github.com/appflare/catalog/releases/download/synch@0.5.10/synch-0.5.10.zip",
-        "manifest": "https://github.com/appflare/catalog/releases/download/synch@0.5.10/manifest.json",
-        "sig": "https://github.com/appflare/catalog/releases/download/synch@0.5.10/manifest.sig",
-        "digest": "5c6a7917e96419c68f0ed1158c476e53ca21ebf2a9e86db9425923e6c0da6b36"
+        "zip": "https://github.com/appflare/catalog/releases/download/synch@0.5.12/synch-0.5.12.zip",
+        "manifest": "https://github.com/appflare/catalog/releases/download/synch@0.5.12/manifest.json",
+        "sig": "https://github.com/appflare/catalog/releases/download/synch@0.5.12/manifest.sig",
+        "digest": "a80a9dbe664d7fb81a56a8ac933bb2daf71d4a086d211ed13be6538c988ff724"
       },
       "tier": "artifact",
       "plan": "free",
       "requires": [
         "r2"
       ],
-      "lastVerified": "2026-12-10T19:16:30.000Z",
+      "lastVerified": null,
       "authors": [
         {
           "name": "Synch",
@@ -8592,19 +8637,19 @@
         "Termius"
       ],
       "addedAt": "2026-09-27T05:20:16+03:00",
-      "version": "0.0.16",
+      "version": "0.0.18",
       "artifacts": {
-        "zip": "https://github.com/appflare/catalog/releases/download/ternssh@0.0.16/ternssh-0.0.16.zip",
-        "manifest": "https://github.com/appflare/catalog/releases/download/ternssh@0.0.16/manifest.json",
-        "sig": "https://github.com/appflare/catalog/releases/download/ternssh@0.0.16/manifest.sig",
-        "digest": "4215688a2b93e7bd52b200d4abc69d3f0df4ab57adeb85cea4e45739b39bd02f"
+        "zip": "https://github.com/appflare/catalog/releases/download/ternssh@0.0.18/ternssh-0.0.18.zip",
+        "manifest": "https://github.com/appflare/catalog/releases/download/ternssh@0.0.18/manifest.json",
+        "sig": "https://github.com/appflare/catalog/releases/download/ternssh@0.0.18/manifest.sig",
+        "digest": "ff445bb3944d541ce426bd72886e5c7d70cab4f99c663323dd6cd0efe91543ac"
       },
       "tier": "artifact",
       "plan": "free",
       "requires": [
         "access"
       ],
-      "lastVerified": "2026-12-10T19:17:20.000Z",
+      "lastVerified": null,
       "authors": [
         {
           "name": "Kashiwa",
