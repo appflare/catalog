@@ -1,15 +1,21 @@
 {
-  // Upstream's repository holds 18 Workers (the router, the workshop backend
-  // and 16 gatekeepers) and deploys them with its own service: its release
-  // build bundles every package, and the deploy service adds the bindings
-  // and settings that are not in the checked-in wrangler configs
-  // (scripts/release/manifest-lib.ts:1-17, 469-515). This entry installs all
-  // 17 that the deploy service offers: the router, the workshop, the two
-  // gatekeepers it preinstalls (Context and Scheduler) and the 13 gatekeepers
-  // for outside services. gatekeeper-email is left out, as upstream leaves it
-  // out of every install (NOT_INSTALLABLE, manifest-lib.ts:271-273): it
-  // receives mail through Email Routing on a zone, which an install served
-  // from workers.dev does not have.
+  // Upstream's repository holds 24 Workers (the router, the workshop backend,
+  // the PDF renderer and 21 gatekeepers) and deploys them with its own
+  // service: its release build bundles every package, and the deploy service
+  // adds the bindings and settings that are not in the checked-in wrangler
+  // configs (scripts/release/manifest-lib.ts:1-17, 502-575). This entry
+  // installs 17 of them: the router, the workshop, Context and Scheduler
+  // (which the deploy service preinstalls) and 13 gatekeepers for outside
+  // services.
+  //
+  // Left out: gatekeeper-email, as upstream leaves it out of every install
+  // (NOT_INSTALLABLE, manifest-lib.ts:314-316): it receives mail through
+  // Email Routing on a zone, which an install served from workers.dev does
+  // not have. The PDF renderer, see the google Worker below. And the Web
+  // Search, GitLab, Microsoft 365, PagerDuty and X gatekeepers: Appflare's
+  // update does not create a Worker a new version adds (it refuses the
+  // update and asks for a reinstall), so adding one to this released entry
+  // would strand every existing install on its version.
   //
   // The config patches below add what upstream's deploy service adds at
   // upload time. No upstream pull request yet: upstream deploys through that
@@ -36,12 +42,12 @@
   ],
   "maintainers": ["MendyLanda"],
   // Upstream has no tags or releases, so the entry follows the default branch by commit.
-  "source": { "ref": "main", "sha": "b4f706a108ca184a5d8f126e272c30ae8d39d807" },
+  "source": { "ref": "main", "sha": "421efec6b9111db6a30b24480f9668ec6f22d2f7" },
   "install": {
     "packageManager": "pnpm",
     "wranglerConfig": "packages/router/wrangler.jsonc",
     // Cloudflare Access mode is a build-time switch of the frontend
-    // (packages/workshop-frontend/src/useAuth.ts:6); upstream's release builds
+    // (packages/workshop-frontend/src/useAuth.ts:12); upstream's release builds
     // with it on (scripts/release/build-release.ts:219-231), as the starter does.
     "buildEnv": { "VITE_CF_ACCESS_MODE": "true" },
     // The generated files the Workers import (the Context and Scheduler
@@ -62,15 +68,15 @@
       {
         // The only public Worker: it serves the frontend and forwards /api to
         // the workshop and /gatekeeper/<name> to the gatekeeper whose
-        // GATEKEEPER_<NAME> binding matches (packages/router/src/index.ts:24-49).
+        // GATEKEEPER_<NAME> binding matches (packages/router/src/index.ts:72-93).
         "name": "router",
         "wranglerConfig": "packages/router/wrangler.jsonc",
         "primary": true,
         // Upstream checks in only the backend binding; its deploy service adds
         // one GATEKEEPER_* binding per installed gatekeeper, without an
-        // entrypoint or props (manifest-lib.ts:492-495). The binding name is
+        // entrypoint or props (manifest-lib.ts:557-560). The binding name is
         // the gatekeeper's install slug upper-cased (releaseShortName,
-        // manifest-lib.ts:374: mcp-portal folds to MCPPORTAL).
+        // manifest-lib.ts:414-427: mcp-portal folds to MCPPORTAL).
         "configPatch": {
           "services": [
             { "binding": "WORKSHOP_BACKEND", "service": "workshop-backend" },
@@ -98,21 +104,21 @@
         "workersDev": false,
         "configPatch": {
           // The Workers AI binding upstream's deploy service gives every
-          // backend (manifest-lib.ts:473-481): the agents' web fetch tool
+          // backend (manifest-lib.ts:539-546): the agents' web fetch tool
           // converts documents to Markdown through it, and it carries AI
           // Gateway traffic without an API token.
           "ai": { "binding": "WORKERS_AI" },
           // The vendor bindings the deploy service adds to the backend, one
           // per installed gatekeeper, through GatekeeperVendor
-          // (manifest-lib.ts:482-491). The workshop finds its gatekeepers by
+          // (manifest-lib.ts:547-556). The workshop finds its gatekeepers by
           // these names (packages/workshop-backend/src/auth/auth-vendors.ts:3-31).
           "services": [
             {
               // No props on purpose, so Context keeps its library under its
               // default sharing domain, "default"
               // (packages/gatekeeper-context/src/domain.ts:5,
-              // library-gatekeeper.ts:394). Upstream's deploy service sets the
-              // instance's public origin instead (manifest-lib.ts:486-490).
+              // library-gatekeeper.ts:414). Upstream's deploy service sets the
+              // instance's public origin instead (manifest-lib.ts:551-555).
               // The sharing domain only separates data between deployments
               // that share one Context Worker, and every Appflare install has
               // its own. {{appUrl}} would also change whenever a custom domain
@@ -211,7 +217,7 @@
       // The gatekeepers for outside services. Each answers under the router
       // at /gatekeeper/<slug> and reads that address from BASE_URL, which
       // upstream's deploy service sets to <public origin>/gatekeeper/<slug>
-      // (manifest-lib.ts:497); OAuth providers send people back to
+      // (manifest-lib.ts:566); OAuth providers send people back to
       // BASE_URL/oauth. They stay off workers.dev: the router reaches them
       // over service bindings, the workshop through GatekeeperVendor. Each
       // imports configurator pages its buildCommand generates
@@ -242,7 +248,18 @@
         "wranglerConfig": "packages/gatekeeper-google/wrangler.jsonc",
         "workersDev": false,
         "buildCommand": "pnpm exec vp run -F @gadgets/google-gatekeeper --no-cache build:configurator",
-        "configPatch": { "vars": { "BASE_URL": "{{appUrl}}/gatekeeper/google" } }
+        "configPatch": {
+          "vars": { "BASE_URL": "{{appUrl}}/gatekeeper/google" },
+          // Leaves out PDF_RENDERER, the config's only service binding: it
+          // points at upstream's pdf-renderer Worker, which this entry does
+          // not ship (see the top of this file). The gatekeeper is written to
+          // run without it (packages/gatekeeper-google/src/drive-pdf.ts:198-199,
+          // 225, 489-505): it still reads a PDF's own text through its AI
+          // binding and transcribes a scan from the page images it stores; it
+          // refuses a scan whose pages would have to be drawn, and skips the
+          // pages without text of a PDF that has text elsewhere.
+          "services": []
+        }
       },
       {
         // People connect their own Home Assistant address and token in the app.
@@ -316,8 +333,9 @@
   // Gadgets run in Dynamic Workers (the workshop's LOADER Worker Loader
   // binding), which only Workers Paid has.
   "plan": "paid",
-  // BLUEPRINT_CONTENT is an R2 bucket, gadget PDF exports use Browser
-  // Rendering, and the workshop has a Workers AI binding. The last two are
+  // BLUEPRINT_CONTENT and FEEDBACK_IMAGES are R2 buckets, gadget PDF exports
+  // use Browser Rendering, and the workshop and the Google gatekeeper have
+  // Workers AI bindings. The last two are
   // what the manager must support: keyed secrets (each gatekeeper's own
   // CLIENT_ID and CLIENT_SECRET), and the config patches that set BASE_URL
   // and add the AI binding.
@@ -331,17 +349,17 @@
   ],
   // The frontend is built in Access mode, so it has no sign-in page: the
   // workshop takes the user from the Access JWT the router passes on
-  // (packages/workshop-backend/src/server.ts:891-905) and refuses /api
+  // (packages/workshop-backend/src/server.ts:1184-1202) and refuses /api
   // without one. Every Appflare user can sign in.
   "access": { "mode": "required" },
   "vars": [
     {
-      // packages/workshop-backend/src/server.ts:122-138: parsed as a JSON
-      // array and matched exactly (includes) against the Access email, so
-      // the case must match too.
+      // packages/workshop-backend/src/auth/config.ts:26-47: parsed as a
+      // JSON array and matched against the Access email, with ASCII letters
+      // compared regardless of case.
       "name": "ADMINS",
       "label": "Administrators",
-      "help": "A JSON list of the emails that may open the admin page, each in double quotes, for example [\"you@example.com\", \"ops@example.com\"]. Write each email exactly as Cloudflare Access reports it, same upper and lower case: the app compares them letter for letter. Text that is not a JSON list makes the admin page fail.",
+      "help": "A JSON list of the emails that may open the admin page, each in double quotes, for example [\"you@example.com\", \"ops@example.com\"]. Upper and lower case do not matter. Text that is not a JSON list makes the admin page fail.",
       "workers": ["workshop"]
     },
     {
@@ -368,13 +386,11 @@
       "workers": ["workshop"]
     },
     {
-      // AI Gateway mode (packages/workshop-backend/src/ai-gateway.ts:72-130,
+      // AI Gateway mode (packages/workshop-backend/src/ai-gateway.ts:107-133,
       // docs/ai-gateway-billing.md "Configuration"). With the WORKERS_AI
-      // binding the gateway in this account needs no token, except for the
-      // google provider, which only goes over HTTPS
-      // (workshop-shared/src/api.ts:1903). The check runs whenever a model
-      // is looked up (ai-gateway.ts:116-130, 162-165), so a google provider
-      // without the token breaks every model, not only Google's.
+      // binding the gateway in this account needs no token, for every
+      // provider: google goes through the binding too
+      // (packages/workshop-backend/src/ai-models.ts:353-367, 575-585).
       "name": "CF_AI_GATEWAY",
       "label": "AI Gateway name",
       "help": "Optional. The name of an AI Gateway in this account, such as default, to offer everyone its models without keys of their own. Leave it empty and each user adds models with their own provider keys.",
@@ -388,7 +404,7 @@
     {
       "name": "CF_AI_GATEWAY_PROVIDERS",
       "label": "AI Gateway providers",
-      "help": "The providers the gateway serves, comma separated, from anthropic, openai, google and cloudflare (Workers AI). Used only with an AI Gateway name. If you list google, also set the AI Gateway token: without it no model works, Google's or any other.",
+      "help": "The providers the gateway serves, comma separated, from anthropic, openai, google and cloudflare (Workers AI). Used only with an AI Gateway name.",
       "default": "cloudflare",
       "workers": ["workshop"]
     },
@@ -401,7 +417,7 @@
     },
     {
       // packages/gatekeeper-mcp-portal/README.md "Configuration" and
-      // src/config.ts:67-100. Upstream's deploy service takes no inputs for
+      // src/config.ts:64-101. Upstream's deploy service takes no inputs for
       // this gatekeeper; without a URL it hides itself.
       "name": "MCP_PORTAL_URL",
       "label": "MCP server portal address",
@@ -436,7 +452,7 @@
   ],
   // Each gatekeeper for an outside service reads its OAuth client as
   // CLIENT_ID and CLIENT_SECRET, a client of its own
-  // (manifest-lib.ts:261-269, 305-318, and the deploy-inputs.json of
+  // (manifest-lib.ts:303-312, 350-362, and the deploy-inputs.json of
   // gatekeeper-github, -google, -notion and -slack). All are optional: a
   // gatekeeper without its client shows a not-configured page when someone
   // connects it.
@@ -444,7 +460,7 @@
     {
       "name": "CF_AI_GATEWAY_API_TOKEN",
       "label": "AI Gateway token",
-      "help": "Optional. Needed when the AI Gateway providers include google, which the gateway serves only over HTTPS. A Cloudflare API token with the AI Gateway Run and Read permissions on this account.",
+      "help": "Optional, and not needed for a gateway in this account, which the app reaches through its Workers AI binding. A Cloudflare API token with the AI Gateway Run and Read permissions on this account.",
       "link": {
         "label": "Create a token",
         "url": "https://dash.cloudflare.com/profile/api-tokens"
@@ -480,7 +496,7 @@
       "name": "CLIENT_ID",
       "key": "GOOGLE_CLIENT_ID",
       "label": "Google client ID",
-      "help": "Optional. Lets people connect Gmail, Drive, Docs, Sheets, Calendar, Chat and BigQuery. In Google Cloud, enable those APIs, set up the OAuth consent screen, and create an OAuth client of type Web application with the redirect URI set to this app's address followed by /gatekeeper/google/oauth. Enter its client ID and client secret.",
+      "help": "Optional. Lets people connect Gmail, Drive, Docs, Sheets, Slides, Calendar, Chat, Groups and BigQuery. In Google Cloud, enable those APIs (Groups is the Cloud Identity API, and Chat also needs the People API), set up the OAuth consent screen, and create an OAuth client of type Web application with the redirect URI set to this app's address followed by /gatekeeper/google/oauth. Enter its client ID and client secret.",
       "link": {
         "label": "Google Cloud credentials",
         "url": "https://console.cloud.google.com/apis/credentials"
