@@ -22,7 +22,7 @@
   "source": {
     "ref": "create-talorys@0.1.8",
     "sha": "420005a3ce1b432eb1c46112289fa84d2a2271e4",
-    "version": "0.1.7"
+    "version": "0.1.8"
   },
   "install": {
     "packageManager": "npm",
