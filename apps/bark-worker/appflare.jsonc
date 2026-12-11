@@ -28,7 +28,7 @@
     // without a lockfile and leaves dev dependencies out; the pack log records
     // the hash of the lockfile it writes.
     "installDirs": [{ "path": ".", "lockfile": "none", "devDependencies": false }],
-    "wranglerConfig": "wrangler.json",
+    "wranglerConfig": "wrangler.jsonc",
     // Runs Worker code and reads D1 (the device count). With a basic auth
     // secret set it answers 401, which the check also counts as healthy.
     "health": { "path": "/info" }
