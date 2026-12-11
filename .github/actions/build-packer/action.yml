@@ -100,5 +100,9 @@ runs:
         name: appflare-packer
         path: ${{ runner.temp }}/appflare-packer.tgz
         if-no-files-found: error
-        retention-days: 1
+        # Kept as long as the run's other artifacts, so "Re-run failed jobs"
+        # works on a pull request that waited for up to a week. A re-run
+        # downloads this same bundle, and every job still checks it against
+        # the sha256 this job reported.
+        retention-days: 7
         compression-level: 0
