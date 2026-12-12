@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T19:20:14.364Z",
+  "generatedAt": "2026-12-12T19:48:00.104Z",
   "apps": [
     {
       "slug": "2fa",
@@ -77,19 +77,19 @@
         "Notion"
       ],
       "addedAt": "2026-09-27T06:02:01+03:00",
-      "version": "0.0.0-20261210.7d44f39",
+      "version": "0.0.0-20261211.b223186",
       "artifacts": {
-        "zip": "https://github.com/appflare/catalog/releases/download/888wiki@0.0.0-20261210.7d44f39/888wiki-0.0.0-20261210.7d44f39.zip",
-        "manifest": "https://github.com/appflare/catalog/releases/download/888wiki@0.0.0-20261210.7d44f39/manifest.json",
-        "sig": "https://github.com/appflare/catalog/releases/download/888wiki@0.0.0-20261210.7d44f39/manifest.sig",
-        "digest": "d71f8af9436a081f9f0abe301076959de2b50dc574145d82df07f2f98693a0df"
+        "zip": "https://github.com/appflare/catalog/releases/download/888wiki@0.0.0-20261211.b223186/888wiki-0.0.0-20261211.b223186.zip",
+        "manifest": "https://github.com/appflare/catalog/releases/download/888wiki@0.0.0-20261211.b223186/manifest.json",
+        "sig": "https://github.com/appflare/catalog/releases/download/888wiki@0.0.0-20261211.b223186/manifest.sig",
+        "digest": "05f2a0045485c0f01b93d07ab71f9f2956c5d00e1f00303e9c51a4b558ccbe96"
       },
       "tier": "artifact",
       "plan": "free",
       "requires": [
         "r2"
       ],
-      "lastVerified": "2026-12-12T18:58:02.000Z",
+      "lastVerified": null,
       "authors": [
         {
           "name": "DAVID888",
@@ -1680,17 +1680,17 @@
         "Termius"
       ],
       "addedAt": "2026-09-26T23:19:31+03:00",
-      "version": "0.0.0-20261207.d8e729a",
+      "version": "0.0.0-20261211.847a05a",
       "artifacts": {
-        "zip": "https://github.com/appflare/catalog/releases/download/cloudssh@0.0.0-20261207.d8e729a/cloudssh-0.0.0-20261207.d8e729a.zip",
-        "manifest": "https://github.com/appflare/catalog/releases/download/cloudssh@0.0.0-20261207.d8e729a/manifest.json",
-        "sig": "https://github.com/appflare/catalog/releases/download/cloudssh@0.0.0-20261207.d8e729a/manifest.sig",
-        "digest": "3430475dc794357329b0db5eabf14806f3d153e9f818b173ac6d6613e6c985ae"
+        "zip": "https://github.com/appflare/catalog/releases/download/cloudssh@0.0.0-20261211.847a05a/cloudssh-0.0.0-20261211.847a05a.zip",
+        "manifest": "https://github.com/appflare/catalog/releases/download/cloudssh@0.0.0-20261211.847a05a/manifest.json",
+        "sig": "https://github.com/appflare/catalog/releases/download/cloudssh@0.0.0-20261211.847a05a/manifest.sig",
+        "digest": "a07a6fbbeb4a950578954adc8448ab5216dd03ed35a5e310faf32092891a2c28"
       },
       "tier": "artifact",
       "plan": "free",
       "requires": [],
-      "lastVerified": "2026-12-12T19:00:37.000Z",
+      "lastVerified": null,
       "authors": [
         {
           "name": "TanXin",
@@ -3597,12 +3597,12 @@
         "Let AI assistants such as Claude search and answer mail, asking before they send"
       ],
       "addedAt": "2026-11-27T08:07:20+02:00",
-      "version": "0.11.2",
+      "version": "0.12.0",
       "artifacts": {
-        "zip": "https://github.com/appflare/catalog/releases/download/gentlemail@0.11.2/gentlemail-0.11.2.zip",
-        "manifest": "https://github.com/appflare/catalog/releases/download/gentlemail@0.11.2/manifest.json",
-        "sig": "https://github.com/appflare/catalog/releases/download/gentlemail@0.11.2/manifest.sig",
-        "digest": "4f50c6eadf82203e7e75f2e9cb0b41d0fe8864b4b5fc43a11d64ecda72137476"
+        "zip": "https://github.com/appflare/catalog/releases/download/gentlemail@0.12.0/gentlemail-0.12.0.zip",
+        "manifest": "https://github.com/appflare/catalog/releases/download/gentlemail@0.12.0/manifest.json",
+        "sig": "https://github.com/appflare/catalog/releases/download/gentlemail@0.12.0/manifest.sig",
+        "digest": "e240644fc7e2d9aa59dd62fcb142794add2246116573bfabf28f8eb4dc649b9a"
       },
       "tier": "artifact",
       "plan": "paid",
@@ -4949,12 +4949,12 @@
         "Gmail"
       ],
       "addedAt": "2026-09-24T07:29:19+03:00",
-      "version": "0.0.0-20261209.25f2bf3",
+      "version": "0.6.0",
       "artifacts": {
-        "zip": "https://github.com/appflare/catalog/releases/download/mailflare@0.0.0-20261209.25f2bf3/mailflare-0.0.0-20261209.25f2bf3.zip",
-        "manifest": "https://github.com/appflare/catalog/releases/download/mailflare@0.0.0-20261209.25f2bf3/manifest.json",
-        "sig": "https://github.com/appflare/catalog/releases/download/mailflare@0.0.0-20261209.25f2bf3/manifest.sig",
-        "digest": "25f7e76d0b6e6c806fa111fa31a9d5151d85be68585058befad6d4fc9690f6f9"
+        "zip": "https://github.com/appflare/catalog/releases/download/mailflare@0.6.0/mailflare-0.6.0.zip",
+        "manifest": "https://github.com/appflare/catalog/releases/download/mailflare@0.6.0/manifest.json",
+        "sig": "https://github.com/appflare/catalog/releases/download/mailflare@0.6.0/manifest.sig",
+        "digest": "fb02b71ecd8e800e26e32c05f5fef9c296aad399ed110d34f38f20b5d20d47e8"
       },
       "tier": "artifact",
       "plan": "paid",
@@ -6366,19 +6366,19 @@
         "Pastebin"
       ],
       "addedAt": "2026-09-26T23:19:31+03:00",
-      "version": "0.0.0-20261203.d8c48d9",
+      "version": "0.0.0-20261211.c2bd7a3",
       "artifacts": {
-        "zip": "https://github.com/appflare/catalog/releases/download/pastebin-worker@0.0.0-20261203.d8c48d9/pastebin-worker-0.0.0-20261203.d8c48d9.zip",
-        "manifest": "https://github.com/appflare/catalog/releases/download/pastebin-worker@0.0.0-20261203.d8c48d9/manifest.json",
-        "sig": "https://github.com/appflare/catalog/releases/download/pastebin-worker@0.0.0-20261203.d8c48d9/manifest.sig",
-        "digest": "c6b64e568f207bbaf6345967b5c023e43fc9392192dd296d52efc7016fe81ba9"
+        "zip": "https://github.com/appflare/catalog/releases/download/pastebin-worker@0.0.0-20261211.c2bd7a3/pastebin-worker-0.0.0-20261211.c2bd7a3.zip",
+        "manifest": "https://github.com/appflare/catalog/releases/download/pastebin-worker@0.0.0-20261211.c2bd7a3/manifest.json",
+        "sig": "https://github.com/appflare/catalog/releases/download/pastebin-worker@0.0.0-20261211.c2bd7a3/manifest.sig",
+        "digest": "05ef903d4455d4980b53e52850036ada2f53f28a923d62bbcb0a0a1cefa5b2ba"
       },
       "tier": "artifact",
       "plan": "free",
       "requires": [
         "r2"
       ],
-      "lastVerified": "2026-12-12T19:10:31.000Z",
+      "lastVerified": null,
       "authors": [
         {
           "name": "Sharzy",
@@ -7416,17 +7416,17 @@
         "Restrict feed requests with an optional access key"
       ],
       "addedAt": "2026-09-27T12:13:25+03:00",
-      "version": "1.5.2",
+      "version": "1.5.3",
       "artifacts": {
-        "zip": "https://github.com/appflare/catalog/releases/download/rsshub-never-die@1.5.2/rsshub-never-die-1.5.2.zip",
-        "manifest": "https://github.com/appflare/catalog/releases/download/rsshub-never-die@1.5.2/manifest.json",
-        "sig": "https://github.com/appflare/catalog/releases/download/rsshub-never-die@1.5.2/manifest.sig",
-        "digest": "41ddf99a07a92db03eae6e2827851befd01ab4206f9303f2f4df7f7399c08430"
+        "zip": "https://github.com/appflare/catalog/releases/download/rsshub-never-die@1.5.3/rsshub-never-die-1.5.3.zip",
+        "manifest": "https://github.com/appflare/catalog/releases/download/rsshub-never-die@1.5.3/manifest.json",
+        "sig": "https://github.com/appflare/catalog/releases/download/rsshub-never-die@1.5.3/manifest.sig",
+        "digest": "23d8bc81d0f1b09bb6b774c25694e9fa4dc4ce73c918f53cb1f4475e3218bb0d"
       },
       "tier": "artifact",
       "plan": "free",
       "requires": [],
-      "lastVerified": "2026-12-12T19:13:01.000Z",
+      "lastVerified": null,
       "authors": [
         {
           "name": "CaoMeiYouRen",
