@@ -18,7 +18,7 @@
   "categories": ["security", "utilities"],
   "authors": [{ "name": "wuzf", "github": "wuzf" }],
   "maintainers": ["MendyLanda"],
-  "source": { "ref": "v2.0.0", "sha": "0b066d4749f1cdb0d9aac89d0806a4ffd2f03a82" },
+  "source": { "ref": "v2.0.1", "sha": "622ab14f89efb67eaf6a5b3a1beea994125a7078" },
   "install": {
     "packageManager": "npm",
     // Plain JavaScript with no build step. Upstream's deploy script only
