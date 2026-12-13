@@ -29,7 +29,7 @@
   "revision": 4,
   "authors": [{ "name": "chthollyphile", "github": "chthollyphile" }],
   "maintainers": ["MendyLanda"],
-  "source": { "ref": "v0.8.2", "sha": "2ac1f6262d2f9f342217ea7a0b3df5bf63c9f72b" },
+  "source": { "ref": "v0.8.3", "sha": "69dc5296b825fa23b737b58f2e1673b5abe5a6fe" },
   "install": {
     "packageManager": "npm",
     // The config at the root is the one upstream's Deploy button reads: the
