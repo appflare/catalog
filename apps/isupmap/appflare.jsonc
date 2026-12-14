@@ -31,7 +31,7 @@
     { "name": "Jairon Landa", "url": "https://jaironlanda.com", "github": "Jaironlanda" }
   ],
   "maintainers": ["MendyLanda"],
-  "source": { "ref": "v1.0.3", "sha": "55582069363c3579d978d147618f63fc7106d24e" },
+  "source": { "ref": "v1.1.1", "sha": "2034a155947ec7ea2dddfbb81dd8892972c19d03" },
   "install": {
     "packageManager": "npm",
     "wranglerConfig": "wrangler.jsonc"
