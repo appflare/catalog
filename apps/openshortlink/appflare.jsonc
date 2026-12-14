@@ -33,7 +33,7 @@
     { "name": "OpenShort.link contributors", "url": "https://openshort.link", "github": "idhamsy" }
   ],
   "maintainers": ["MendyLanda"],
-  "source": { "ref": "v0.11.0", "sha": "7e05244381ab8c02f4569b7c05729c5429ce0e7f" },
+  "source": { "ref": "v0.11.2", "sha": "e95e88e7eed6966608fe04fc2cbe143056049512" },
   "install": {
     // Upstream documents npm, but its unpinned ranges no longer resolve with
     // npm's strict peer checks (today's wrangler wants @cloudflare/workers-types
