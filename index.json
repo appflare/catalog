@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T20:28:37.393Z",
+  "generatedAt": "2026-12-14T21:01:51.290Z",
   "apps": [
     {
       "slug": "2fa",
@@ -19,17 +19,17 @@
         "Authy"
       ],
       "addedAt": "2026-09-26T23:19:31+03:00",
-      "version": "2.0.0",
+      "version": "2.0.1",
       "artifacts": {
-        "zip": "https://github.com/appflare/catalog/releases/download/2fa@2.0.0/2fa-2.0.0.zip",
-        "manifest": "https://github.com/appflare/catalog/releases/download/2fa@2.0.0/manifest.json",
-        "sig": "https://github.com/appflare/catalog/releases/download/2fa@2.0.0/manifest.sig",
-        "digest": "ec929b2a16655e88bf7918b5e7acf29ceb8a8dfb965fa52c226e70a04825d8c0"
+        "zip": "https://github.com/appflare/catalog/releases/download/2fa@2.0.1/2fa-2.0.1.zip",
+        "manifest": "https://github.com/appflare/catalog/releases/download/2fa@2.0.1/manifest.json",
+        "sig": "https://github.com/appflare/catalog/releases/download/2fa@2.0.1/manifest.sig",
+        "digest": "c55160da70c2dc27522b72023cf10bfde1eed48f7a4c0e9f2d7cd94a1351d41d"
       },
       "tier": "artifact",
       "plan": "free",
       "requires": [],
-      "lastVerified": "2026-12-14T20:02:42.000Z",
+      "lastVerified": null,
       "authors": [
         {
           "name": "wuzf",
@@ -6210,75 +6210,6 @@
         "sha256": "813bfd64f41c561fd95f6448b49a43b04fe7b500206f7cabdba2aba6738fe2ea",
         "keyId": "catalog-2026-09",
         "signature": "DzZAI+2jLY5todAaoILQ3vNEO2XUzcQH6q7egaaPPQpqaXEl4Bj5WntY+pP1chWomtl+ktyKTKWZ1q/l1gtXBw=="
-      },
-      "accessOffer": "offered"
-    },
-    {
-      "slug": "openshortlink",
-      "repo": "idhamsy/openshortlink",
-      "name": "OpenShort.link",
-      "summary": "Link shortener and link management for your own domains: geo and device redirects, QR codes, tags, teams with roles, API keys, and click analytics on Analytics Engine.",
-      "tagline": "Create short links on your own domains and track their clicks",
-      "features": [
-        "Choose custom short addresses for links on your domains",
-        "Send visitors to different destinations by country or device",
-        "Create downloadable QR codes for your links",
-        "See daily click totals for each link",
-        "Organize links with tags and categories",
-        "Give teammates permission to view or edit links"
-      ],
-      "alternativeTo": [
-        "Bitly",
-        "Rebrandly"
-      ],
-      "addedAt": "2026-09-27T06:13:42+03:00",
-      "version": "0.11.0",
-      "artifacts": {
-        "zip": "https://github.com/appflare/catalog/releases/download/openshortlink@0.11.0/openshortlink-0.11.0.zip",
-        "manifest": "https://github.com/appflare/catalog/releases/download/openshortlink@0.11.0/manifest.json",
-        "sig": "https://github.com/appflare/catalog/releases/download/openshortlink@0.11.0/manifest.sig",
-        "digest": "a34d83e032083f494886855eee892f9fc4a6304ccc0f096cd4a7b30bf6b40c72"
-      },
-      "tier": "artifact",
-      "plan": "free",
-      "requires": [
-        "analytics-engine"
-      ],
-      "lastVerified": "2026-12-14T20:17:11.000Z",
-      "authors": [
-        {
-          "name": "OpenShort.link contributors",
-          "url": "https://openshort.link",
-          "github": "idhamsy"
-        }
-      ],
-      "maintainers": [
-        "MendyLanda"
-      ],
-      "media": {
-        "icon": {
-          "url": "https://appflare.github.io/catalog/apps/openshortlink/icon.png",
-          "sha256": "251d9d4b011d7bbe15718e9b396d890c8027df6eae8b1abb4a023d3df46365c3"
-        },
-        "screenshots": []
-      },
-      "services": [
-        "kv",
-        "d1",
-        "analytics-engine",
-        "cron"
-      ],
-      "categories": [
-        "utilities",
-        "analytics"
-      ],
-      "license": "AGPL-3.0-only",
-      "revision": 3,
-      "catalogManifest": {
-        "url": "https://appflare.github.io/catalog/apps/openshortlink/manifest.json",
-        "sha256": "c7b905cbe318555ea86c73bc3b5037d5c8b1f80f193f2a39d373e6924cf7164a",
-        "keyId": "catalog-2026-09",
-        "signature": "NbS4Et2AIs0SYhBQZba8l1ww/qPXIfxH5i3ur/dDK5SXwUDvtYM/SfJWMojfvFxLEbcPBWF7HwE+2WWGnSD4CA=="
       },
       "accessOffer": "offered"
     },
