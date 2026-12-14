@@ -26,7 +26,7 @@
   "revision": 3,
   "authors": [{ "name": "KingPin", "url": "https://sumguy.com", "github": "KingPin" }],
   "maintainers": ["MendyLanda"],
-  "source": { "ref": "v2.51.0", "sha": "fd9130aec683f78f6f5030ea3c3e42a2fe32c7b2" },
+  "source": { "ref": "v2.52.0", "sha": "802396e252d26a521053fb53572039ad244261f0" },
   "install": {
     "packageManager": "npm",
     // Upstream keeps only this example config in the repository (the real one
