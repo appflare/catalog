@@ -25,7 +25,7 @@
     { "name": "Wardim", "url": "https://wardim.dev", "github": "Wardim-Solutions-digitales" }
   ],
   "maintainers": ["warnottedimitri"],
-  "source": { "ref": "v0.6.1", "sha": "834c65af9f9d69e5c86e5a22f4a313ab91f38ba5" },
+  "source": { "ref": "v0.6.2", "sha": "b8b2c4968611b79b91ceacc6d23a4342a88c071d" },
   "install": {
     "packageManager": "npm",
     "wranglerConfig": "wrangler.jsonc",
