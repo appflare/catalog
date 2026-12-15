@@ -21,9 +21,11 @@
   "repo": "Wardim-Solutions-digitales/app.passant.app",
   "license": "AGPL-3.0-only",
   "categories": ["analytics", "privacy"],
-  "authors": [{ "name": "Wardim", "url": "https://wardim.dev", "github": "Wardim-Solutions-digitales" }],
+  "authors": [
+    { "name": "Wardim", "url": "https://wardim.dev", "github": "Wardim-Solutions-digitales" }
+  ],
   "maintainers": ["warnottedimitri"],
-  "source": { "ref": "v0.4.0", "sha": "f11ecb964dffa5e2ba09551aa2cc09f439cd1b09" },
+  "source": { "ref": "v0.6.1", "sha": "834c65af9f9d69e5c86e5a22f4a313ab91f38ba5" },
   "install": {
     "packageManager": "npm",
     "wranglerConfig": "wrangler.jsonc",
