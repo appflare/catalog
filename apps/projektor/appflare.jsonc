@@ -18,7 +18,7 @@
   "categories": ["productivity", "developer-tools", "ai"],
   "authors": [{ "name": "Thomas Dickson", "url": "https://tom-dickson.com", "github": "TAJD" }],
   "maintainers": ["MendyLanda"],
-  "source": { "ref": "v0.13.0", "sha": "037786143c16bdf6ed669bea7fbeeefad916c91c" },
+  "source": { "ref": "v0.13.1", "sha": "eea95645646344bd34e14195bb166d813b6f99c6" },
   "install": {
     "packageManager": "pnpm",
     // The API Worker, which also serves the web app as static assets.
