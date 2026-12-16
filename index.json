@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T00:15:41.001Z",
+  "generatedAt": "2026-12-16T00:31:10.080Z",
   "apps": [
     {
       "slug": "2fa",
@@ -77,19 +77,19 @@
         "Notion"
       ],
       "addedAt": "2026-09-27T06:02:01+03:00",
-      "version": "0.0.0-20261211.b223186",
+      "version": "0.0.0-20261214.48797f1",
       "artifacts": {
-        "zip": "https://github.com/appflare/catalog/releases/download/888wiki@0.0.0-20261211.b223186/888wiki-0.0.0-20261211.b223186.zip",
-        "manifest": "https://github.com/appflare/catalog/releases/download/888wiki@0.0.0-20261211.b223186/manifest.json",
-        "sig": "https://github.com/appflare/catalog/releases/download/888wiki@0.0.0-20261211.b223186/manifest.sig",
-        "digest": "05f2a0045485c0f01b93d07ab71f9f2956c5d00e1f00303e9c51a4b558ccbe96"
+        "zip": "https://github.com/appflare/catalog/releases/download/888wiki@0.0.0-20261214.48797f1/888wiki-0.0.0-20261214.48797f1.zip",
+        "manifest": "https://github.com/appflare/catalog/releases/download/888wiki@0.0.0-20261214.48797f1/manifest.json",
+        "sig": "https://github.com/appflare/catalog/releases/download/888wiki@0.0.0-20261214.48797f1/manifest.sig",
+        "digest": "ee2ba85daf8488be2fda74c64d8cf074031dbc4f914467838a9f7935898e22ec"
       },
       "tier": "artifact",
       "plan": "free",
       "requires": [
         "r2"
       ],
-      "lastVerified": "2026-12-15T23:51:19.000Z",
+      "lastVerified": null,
       "authors": [
         {
           "name": "DAVID888",
@@ -358,17 +358,17 @@
         "UptimeRobot"
       ],
       "addedAt": "2026-09-27T04:47:37+03:00",
-      "version": "0.0.0-20261205.7273597",
+      "version": "0.0.0-20261214.2282384",
       "artifacts": {
-        "zip": "https://github.com/appflare/catalog/releases/download/atalaya@0.0.0-20261205.7273597/atalaya-0.0.0-20261205.7273597.zip",
-        "manifest": "https://github.com/appflare/catalog/releases/download/atalaya@0.0.0-20261205.7273597/manifest.json",
-        "sig": "https://github.com/appflare/catalog/releases/download/atalaya@0.0.0-20261205.7273597/manifest.sig",
-        "digest": "242992947c568fc8c4163a398e6b68467905f3b4fcd36c26fa7af6e38f119882"
+        "zip": "https://github.com/appflare/catalog/releases/download/atalaya@0.0.0-20261214.2282384/atalaya-0.0.0-20261214.2282384.zip",
+        "manifest": "https://github.com/appflare/catalog/releases/download/atalaya@0.0.0-20261214.2282384/manifest.json",
+        "sig": "https://github.com/appflare/catalog/releases/download/atalaya@0.0.0-20261214.2282384/manifest.sig",
+        "digest": "f088779c333e5b90cd489374721ef31a8853932b55f2816bab5db5673f9992fb"
       },
       "tier": "artifact",
       "plan": "free",
       "requires": [],
-      "lastVerified": "2026-12-15T23:51:21.000Z",
+      "lastVerified": null,
       "authors": [
         {
           "name": "Daniel Carrillo",
@@ -3227,17 +3227,17 @@
         "Generate song colour themes with your own Gemini API key"
       ],
       "addedAt": "2026-09-27T10:46:59+03:00",
-      "version": "0.8.2",
+      "version": "0.8.4",
       "artifacts": {
-        "zip": "https://github.com/appflare/catalog/releases/download/folia@0.8.2/folia-0.8.2.zip",
-        "manifest": "https://github.com/appflare/catalog/releases/download/folia@0.8.2/manifest.json",
-        "sig": "https://github.com/appflare/catalog/releases/download/folia@0.8.2/manifest.sig",
-        "digest": "423560b0852de9b2c84c5efb08632f27082fe4feb3bb784429f6a491b9689d24"
+        "zip": "https://github.com/appflare/catalog/releases/download/folia@0.8.4/folia-0.8.4.zip",
+        "manifest": "https://github.com/appflare/catalog/releases/download/folia@0.8.4/manifest.json",
+        "sig": "https://github.com/appflare/catalog/releases/download/folia@0.8.4/manifest.sig",
+        "digest": "fe29d4aba74e7813b071d0d380960049e47bc5a5ff43ab59143f6423587c9562"
       },
       "tier": "artifact",
       "plan": "free",
       "requires": [],
-      "lastVerified": "2026-12-15T23:57:06.000Z",
+      "lastVerified": null,
       "authors": [
         {
           "name": "chthollyphile",
@@ -3494,19 +3494,19 @@
         "Giscus"
       ],
       "addedAt": "2026-09-27T05:55:55+03:00",
-      "version": "2.51.0",
+      "version": "2.52.0",
       "artifacts": {
-        "zip": "https://github.com/appflare/catalog/releases/download/garrul@2.51.0/garrul-2.51.0.zip",
-        "manifest": "https://github.com/appflare/catalog/releases/download/garrul@2.51.0/manifest.json",
-        "sig": "https://github.com/appflare/catalog/releases/download/garrul@2.51.0/manifest.sig",
-        "digest": "e6e5338bfd18600df97b663c59114e1b229adc1bbc1324ddaf3bd19c4744cb6b"
+        "zip": "https://github.com/appflare/catalog/releases/download/garrul@2.52.0/garrul-2.52.0.zip",
+        "manifest": "https://github.com/appflare/catalog/releases/download/garrul@2.52.0/manifest.json",
+        "sig": "https://github.com/appflare/catalog/releases/download/garrul@2.52.0/manifest.sig",
+        "digest": "25fb812cf293ea422561b9efa5e2509da04dfca70d63791ee4cc258ef57e8939"
       },
       "tier": "artifact",
       "plan": "free",
       "requires": [
         "analytics-engine"
       ],
-      "lastVerified": "2026-12-15T23:58:36.000Z",
+      "lastVerified": null,
       "authors": [
         {
           "name": "KingPin",
@@ -4345,19 +4345,19 @@
         "Downdetector"
       ],
       "addedAt": "2026-09-27T06:14:13+03:00",
-      "version": "1.0.3",
+      "version": "1.1.1",
       "artifacts": {
-        "zip": "https://github.com/appflare/catalog/releases/download/isupmap@1.0.3/isupmap-1.0.3.zip",
-        "manifest": "https://github.com/appflare/catalog/releases/download/isupmap@1.0.3/manifest.json",
-        "sig": "https://github.com/appflare/catalog/releases/download/isupmap@1.0.3/manifest.sig",
-        "digest": "70db09fa0c08ad5420d545295d3aceb5dfbda36db19dc68a14b187aaad1bffd4"
+        "zip": "https://github.com/appflare/catalog/releases/download/isupmap@1.1.1/isupmap-1.1.1.zip",
+        "manifest": "https://github.com/appflare/catalog/releases/download/isupmap@1.1.1/manifest.json",
+        "sig": "https://github.com/appflare/catalog/releases/download/isupmap@1.1.1/manifest.sig",
+        "digest": "9dbce0c6659beaa74146e9f589931fa9dc038978183a5a72d8e79691bc7c60a8"
       },
       "tier": "artifact",
       "plan": "free",
       "requires": [
         "analytics-engine"
       ],
-      "lastVerified": "2026-12-15T23:59:30.000Z",
+      "lastVerified": null,
       "authors": [
         {
           "name": "Jairon Landa",
@@ -4949,12 +4949,12 @@
         "Gmail"
       ],
       "addedAt": "2026-09-24T07:29:19+03:00",
-      "version": "0.6.0",
+      "version": "0.6.1",
       "artifacts": {
-        "zip": "https://github.com/appflare/catalog/releases/download/mailflare@0.6.0/mailflare-0.6.0.zip",
-        "manifest": "https://github.com/appflare/catalog/releases/download/mailflare@0.6.0/manifest.json",
-        "sig": "https://github.com/appflare/catalog/releases/download/mailflare@0.6.0/manifest.sig",
-        "digest": "fb02b71ecd8e800e26e32c05f5fef9c296aad399ed110d34f38f20b5d20d47e8"
+        "zip": "https://github.com/appflare/catalog/releases/download/mailflare@0.6.1/mailflare-0.6.1.zip",
+        "manifest": "https://github.com/appflare/catalog/releases/download/mailflare@0.6.1/manifest.json",
+        "sig": "https://github.com/appflare/catalog/releases/download/mailflare@0.6.1/manifest.sig",
+        "digest": "aad270b3aa5d5f113c1053f8d3bea068bf223622972249c1ac7110aaa7cbc748"
       },
       "tier": "artifact",
       "plan": "paid",
@@ -6214,6 +6214,69 @@
       "accessOffer": "offered"
     },
     {
+      "slug": "openshortlink",
+      "repo": "idhamsy/openshortlink",
+      "name": "OpenShort.link",
+      "summary": "Link shortener and link management for your own domains: geo and device redirects, QR codes, tags, teams with roles, API keys, and click analytics on Analytics Engine.",
+      "tagline": "Create short links on your own domains and track their clicks",
+      "features": [
+        "Choose custom short addresses for links on your domains",
+        "Send visitors to different destinations by country or device",
+        "Create downloadable QR codes for your links",
+        "See daily click totals for each link",
+        "Organize links with tags and categories",
+        "Give teammates permission to view or edit links"
+      ],
+      "alternativeTo": [
+        "Bitly",
+        "Rebrandly"
+      ],
+      "addedAt": "2026-09-27T06:13:42+03:00",
+      "version": "0.11.2",
+      "artifacts": {
+        "zip": "https://github.com/appflare/catalog/releases/download/openshortlink@0.11.2/openshortlink-0.11.2.zip",
+        "manifest": "https://github.com/appflare/catalog/releases/download/openshortlink@0.11.2/manifest.json",
+        "sig": "https://github.com/appflare/catalog/releases/download/openshortlink@0.11.2/manifest.sig",
+        "digest": "78e81966acefaed2dbdfdcd8e8ae243f5455d855a1f77e90a7ef771852a2cfeb"
+      },
+      "tier": "artifact",
+      "plan": "free",
+      "requires": [
+        "analytics-engine"
+      ],
+      "lastVerified": null,
+      "authors": [
+        {
+          "name": "OpenShort.link contributors",
+          "url": "https://openshort.link",
+          "github": "idhamsy"
+        }
+      ],
+      "maintainers": [
+        "MendyLanda"
+      ],
+      "media": {
+        "icon": {
+          "url": "https://appflare.github.io/catalog/apps/openshortlink/icon.png",
+          "sha256": "251d9d4b011d7bbe15718e9b396d890c8027df6eae8b1abb4a023d3df46365c3"
+        },
+        "screenshots": []
+      },
+      "services": [
+        "kv",
+        "d1",
+        "analytics-engine",
+        "cron"
+      ],
+      "categories": [
+        "utilities",
+        "analytics"
+      ],
+      "license": "AGPL-3.0-only",
+      "revision": 3,
+      "accessOffer": "offered"
+    },
+    {
       "slug": "openstory",
       "repo": "openstory-so/openstory",
       "name": "OpenStory",
@@ -6226,12 +6289,12 @@
         "Keep characters, locations and lighting consistent across scenes"
       ],
       "addedAt": "2026-09-27T12:03:21+03:00",
-      "version": "0.0.0-20261209.192bc97",
+      "version": "0.0.0-20261214.43ee4bd",
       "artifacts": {
-        "zip": "https://github.com/appflare/catalog/releases/download/openstory@0.0.0-20261209.192bc97/openstory-0.0.0-20261209.192bc97.zip",
-        "manifest": "https://github.com/appflare/catalog/releases/download/openstory@0.0.0-20261209.192bc97/manifest.json",
-        "sig": "https://github.com/appflare/catalog/releases/download/openstory@0.0.0-20261209.192bc97/manifest.sig",
-        "digest": "484767be42c76443c9bfaaaf03d076e96ac060cb2b73456900a1d4e14017eae7"
+        "zip": "https://github.com/appflare/catalog/releases/download/openstory@0.0.0-20261214.43ee4bd/openstory-0.0.0-20261214.43ee4bd.zip",
+        "manifest": "https://github.com/appflare/catalog/releases/download/openstory@0.0.0-20261214.43ee4bd/manifest.json",
+        "sig": "https://github.com/appflare/catalog/releases/download/openstory@0.0.0-20261214.43ee4bd/manifest.sig",
+        "digest": "8fe56efdf421f1d32d2bc51fd5bc4171d8dacc8f97e24e4dfe7d91c33fb821fb"
       },
       "tier": "artifact",
       "plan": "paid",
