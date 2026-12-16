@@ -23,7 +23,7 @@
   // Upstream has no release tags; the pin tracks the default branch, goshujin.
   "source": {
     "ref": "goshujin",
-    "sha": "c2bd7a322ca56b87fe9ef0822674adacd97ecb42"
+    "sha": "75f48d7754c413fbaca9782bacc9aa205decaf33"
   },
   "install": {
     "packageManager": "pnpm",
