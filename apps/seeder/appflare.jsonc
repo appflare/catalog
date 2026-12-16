@@ -30,7 +30,7 @@
     { "name": "Thaqif Rosdi", "github": "takippu" }
   ],
   "maintainers": ["MendyLanda"],
-  "source": { "ref": "v2.1.1", "sha": "30758646a438a51950173be81abf77803a6dc4dd" },
+  "source": { "ref": "v2.2.0", "sha": "b27624bbc6466956a1e64eb0057105e992e7012f" },
   "install": {
     "packageManager": "npm",
     "wranglerConfig": "wrangler.jsonc",
