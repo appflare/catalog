@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T15:20:25.630Z",
+  "generatedAt": "2026-12-16T15:32:20.810Z",
   "apps": [
     {
       "slug": "2fa",
@@ -1680,17 +1680,17 @@
         "Termius"
       ],
       "addedAt": "2026-09-26T23:19:31+03:00",
-      "version": "0.0.0-20261211.847a05a",
+      "version": "0.0.0-20261215.7c82118",
       "artifacts": {
-        "zip": "https://github.com/appflare/catalog/releases/download/cloudssh@0.0.0-20261211.847a05a/cloudssh-0.0.0-20261211.847a05a.zip",
-        "manifest": "https://github.com/appflare/catalog/releases/download/cloudssh@0.0.0-20261211.847a05a/manifest.json",
-        "sig": "https://github.com/appflare/catalog/releases/download/cloudssh@0.0.0-20261211.847a05a/manifest.sig",
-        "digest": "a07a6fbbeb4a950578954adc8448ab5216dd03ed35a5e310faf32092891a2c28"
+        "zip": "https://github.com/appflare/catalog/releases/download/cloudssh@0.0.0-20261215.7c82118/cloudssh-0.0.0-20261215.7c82118.zip",
+        "manifest": "https://github.com/appflare/catalog/releases/download/cloudssh@0.0.0-20261215.7c82118/manifest.json",
+        "sig": "https://github.com/appflare/catalog/releases/download/cloudssh@0.0.0-20261215.7c82118/manifest.sig",
+        "digest": "43ff5bfb417838b3e14f6b625d4d39b44a7abc80580f5c3f9514d23f7c608364"
       },
       "tier": "artifact",
       "plan": "free",
       "requires": [],
-      "lastVerified": "2026-12-16T14:56:31.000Z",
+      "lastVerified": null,
       "authors": [
         {
           "name": "TanXin",
@@ -2296,19 +2296,19 @@
         "Evernote"
       ],
       "addedAt": "2026-09-27T05:18:00+03:00",
-      "version": "2.49.0",
+      "version": "2.57.0",
       "artifacts": {
-        "zip": "https://github.com/appflare/catalog/releases/download/edgeever@2.49.0/edgeever-2.49.0.zip",
-        "manifest": "https://github.com/appflare/catalog/releases/download/edgeever@2.49.0/manifest.json",
-        "sig": "https://github.com/appflare/catalog/releases/download/edgeever@2.49.0/manifest.sig",
-        "digest": "42519d50e89e91b525524477f6da61dafbb5e5f03900ada599cf4cca5abb1687"
+        "zip": "https://github.com/appflare/catalog/releases/download/edgeever@2.57.0/edgeever-2.57.0.zip",
+        "manifest": "https://github.com/appflare/catalog/releases/download/edgeever@2.57.0/manifest.json",
+        "sig": "https://github.com/appflare/catalog/releases/download/edgeever@2.57.0/manifest.sig",
+        "digest": "c4390a898bb94991d855e7b1790974d0b756d9421aa0f91f9267990b3f60c37d"
       },
       "tier": "artifact",
       "plan": "free",
       "requires": [
         "r2"
       ],
-      "lastVerified": "2026-12-16T14:59:13.000Z",
+      "lastVerified": null,
       "authors": [
         {
           "name": "tianma-if",
@@ -5968,17 +5968,17 @@
         "BrowserLeaks"
       ],
       "addedAt": "2026-09-27T10:46:59+03:00",
-      "version": "0.0.0-20261201.de3e11f",
+      "version": "0.0.0-20261215.bc4dec8",
       "artifacts": {
-        "zip": "https://github.com/appflare/catalog/releases/download/one-ip@0.0.0-20261201.de3e11f/one-ip-0.0.0-20261201.de3e11f.zip",
-        "manifest": "https://github.com/appflare/catalog/releases/download/one-ip@0.0.0-20261201.de3e11f/manifest.json",
-        "sig": "https://github.com/appflare/catalog/releases/download/one-ip@0.0.0-20261201.de3e11f/manifest.sig",
-        "digest": "30aaa9ada8677c36c8b77ccdb987962caa9ab69fc6b1d749ab74231e59f2deb1"
+        "zip": "https://github.com/appflare/catalog/releases/download/one-ip@0.0.0-20261215.bc4dec8/one-ip-0.0.0-20261215.bc4dec8.zip",
+        "manifest": "https://github.com/appflare/catalog/releases/download/one-ip@0.0.0-20261215.bc4dec8/manifest.json",
+        "sig": "https://github.com/appflare/catalog/releases/download/one-ip@0.0.0-20261215.bc4dec8/manifest.sig",
+        "digest": "ef60e29443fbc5c58c9e173e8472c1425d5b721eeddd108fcca58317e9c371ec"
       },
       "tier": "artifact",
       "plan": "free",
       "requires": [],
-      "lastVerified": "2026-12-16T15:07:08.000Z",
+      "lastVerified": null,
       "authors": [
         {
           "name": "Hu Zhihui",
@@ -6100,12 +6100,12 @@
         "Ahrefs"
       ],
       "addedAt": "2026-09-24T08:09:39+03:00",
-      "version": "0.1.35",
+      "version": "0.1.36",
       "artifacts": {
-        "zip": "https://github.com/appflare/catalog/releases/download/open-seo@0.1.35/open-seo-0.1.35.zip",
-        "manifest": "https://github.com/appflare/catalog/releases/download/open-seo@0.1.35/manifest.json",
-        "sig": "https://github.com/appflare/catalog/releases/download/open-seo@0.1.35/manifest.sig",
-        "digest": "51da1898dc7a6f2281ff6617e359f77fb0b07c697da576f005abfcfe75b74aa4"
+        "zip": "https://github.com/appflare/catalog/releases/download/open-seo@0.1.36/open-seo-0.1.36.zip",
+        "manifest": "https://github.com/appflare/catalog/releases/download/open-seo@0.1.36/manifest.json",
+        "sig": "https://github.com/appflare/catalog/releases/download/open-seo@0.1.36/manifest.sig",
+        "digest": "8b81759361434279a42fcaf0b41b24213a2b034f4f1d4b8a862ede8da0b3f4e8"
       },
       "tier": "artifact",
       "plan": "free",
@@ -6113,7 +6113,7 @@
         "r2",
         "access"
       ],
-      "lastVerified": "2026-12-16T00:04:39.000Z",
+      "lastVerified": null,
       "authors": [
         {
           "name": "Ben Senescu",
@@ -6360,19 +6360,19 @@
         "Pastebin"
       ],
       "addedAt": "2026-09-26T23:19:31+03:00",
-      "version": "0.0.0-20261211.c2bd7a3",
+      "version": "0.0.0-20261215.75f48d7",
       "artifacts": {
-        "zip": "https://github.com/appflare/catalog/releases/download/pastebin-worker@0.0.0-20261211.c2bd7a3/pastebin-worker-0.0.0-20261211.c2bd7a3.zip",
-        "manifest": "https://github.com/appflare/catalog/releases/download/pastebin-worker@0.0.0-20261211.c2bd7a3/manifest.json",
-        "sig": "https://github.com/appflare/catalog/releases/download/pastebin-worker@0.0.0-20261211.c2bd7a3/manifest.sig",
-        "digest": "05ef903d4455d4980b53e52850036ada2f53f28a923d62bbcb0a0a1cefa5b2ba"
+        "zip": "https://github.com/appflare/catalog/releases/download/pastebin-worker@0.0.0-20261215.75f48d7/pastebin-worker-0.0.0-20261215.75f48d7.zip",
+        "manifest": "https://github.com/appflare/catalog/releases/download/pastebin-worker@0.0.0-20261215.75f48d7/manifest.json",
+        "sig": "https://github.com/appflare/catalog/releases/download/pastebin-worker@0.0.0-20261215.75f48d7/manifest.sig",
+        "digest": "8f36f7b9dc86f4769f889953a7e68052c9b6466b8b6aa7ef2d4f17d42fafc215"
       },
       "tier": "artifact",
       "plan": "free",
       "requires": [
         "r2"
       ],
-      "lastVerified": "2026-12-16T15:08:39.000Z",
+      "lastVerified": null,
       "authors": [
         {
           "name": "Sharzy",
@@ -6601,12 +6601,12 @@
         "Jira"
       ],
       "addedAt": "2026-09-27T06:13:42+03:00",
-      "version": "0.11.4",
+      "version": "0.13.1",
       "artifacts": {
-        "zip": "https://github.com/appflare/catalog/releases/download/projektor@0.11.4/projektor-0.11.4.zip",
-        "manifest": "https://github.com/appflare/catalog/releases/download/projektor@0.11.4/manifest.json",
-        "sig": "https://github.com/appflare/catalog/releases/download/projektor@0.11.4/manifest.sig",
-        "digest": "0f00d3274f93c310a4bb0ce7ce5daf179dff0882f204ed03747a21b59f43edd0"
+        "zip": "https://github.com/appflare/catalog/releases/download/projektor@0.13.1/projektor-0.13.1.zip",
+        "manifest": "https://github.com/appflare/catalog/releases/download/projektor@0.13.1/manifest.json",
+        "sig": "https://github.com/appflare/catalog/releases/download/projektor@0.13.1/manifest.sig",
+        "digest": "e2687e2c2255746ea0645ef1fbfd41fdc27f97322afb8d9ab9c6ac0a47696f7a"
       },
       "tier": "artifact",
       "plan": "free",
@@ -6614,7 +6614,7 @@
         "r2",
         "access"
       ],
-      "lastVerified": "2026-12-16T15:09:30.000Z",
+      "lastVerified": null,
       "authors": [
         {
           "name": "Thomas Dickson",
@@ -8858,17 +8858,17 @@
         "Set minimum usage levels before alerts are sent"
       ],
       "addedAt": "2026-09-27T04:19:23+03:00",
-      "version": "0.0.0-20261010.1d0d49d",
+      "version": "0.0.0-20261215.fc3b0b2",
       "artifacts": {
-        "zip": "https://github.com/appflare/catalog/releases/download/usage-guard-collector@0.0.0-20261010.1d0d49d/usage-guard-collector-0.0.0-20261010.1d0d49d.zip",
-        "manifest": "https://github.com/appflare/catalog/releases/download/usage-guard-collector@0.0.0-20261010.1d0d49d/manifest.json",
-        "sig": "https://github.com/appflare/catalog/releases/download/usage-guard-collector@0.0.0-20261010.1d0d49d/manifest.sig",
-        "digest": "5f3c20ee6f59bca8a2bb61ef3a3023c8d32fc87fc303bc7cb6bc00a13c598844"
+        "zip": "https://github.com/appflare/catalog/releases/download/usage-guard-collector@0.0.0-20261215.fc3b0b2/usage-guard-collector-0.0.0-20261215.fc3b0b2.zip",
+        "manifest": "https://github.com/appflare/catalog/releases/download/usage-guard-collector@0.0.0-20261215.fc3b0b2/manifest.json",
+        "sig": "https://github.com/appflare/catalog/releases/download/usage-guard-collector@0.0.0-20261215.fc3b0b2/manifest.sig",
+        "digest": "b1cc5addac436513340d1b73ddefef8409d6f7fbffa09edd58d241b2efff26a9"
       },
       "tier": "artifact",
       "plan": "free",
       "requires": [],
-      "lastVerified": "2026-12-16T15:15:29.000Z",
+      "lastVerified": null,
       "authors": [
         {
           "name": "Howard",
