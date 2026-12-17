@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T10:57:21.610Z",
+  "generatedAt": "2026-12-17T11:06:33.790Z",
   "apps": [
     {
       "slug": "2fa",
@@ -3672,63 +3672,6 @@
       "accessOffer": "offered"
     },
     {
-      "slug": "git-on-cloudflare",
-      "repo": "zllovesuki/git-on-cloudflare",
-      "name": "git-on-cloudflare",
-      "summary": "A git server on Workers: push and clone over HTTPS, browse code in a web interface, with repositories in Durable Objects and R2.",
-      "tagline": "Host your code and browse changes in your own Cloudflare account",
-      "features": [
-        "Push and clone repositories over HTTPS",
-        "Browse source files, commits and changes in your browser",
-        "Explore side-branch history inside merge commits",
-        "Keep repositories private or let anyone browse public ones",
-        "Create access tokens to control who can push code"
-      ],
-      "addedAt": "2026-09-27T05:56:12+03:00",
-      "version": "0.0.0-20260513.007a96e",
-      "artifacts": {
-        "zip": "https://github.com/appflare/catalog/releases/download/git-on-cloudflare@0.0.0-20260513.007a96e/git-on-cloudflare-0.0.0-20260513.007a96e.zip",
-        "manifest": "https://github.com/appflare/catalog/releases/download/git-on-cloudflare@0.0.0-20260513.007a96e/manifest.json",
-        "sig": "https://github.com/appflare/catalog/releases/download/git-on-cloudflare@0.0.0-20260513.007a96e/manifest.sig",
-        "digest": "2f81ae01133e099307671a1a0234bc59cc23e21e29b9a98f414937e7edc7aa83"
-      },
-      "tier": "artifact",
-      "plan": "paid",
-      "requires": [
-        "r2"
-      ],
-      "lastVerified": null,
-      "authors": [
-        {
-          "name": "Rachel Chen",
-          "url": "https://limic.dev",
-          "github": "zllovesuki"
-        }
-      ],
-      "maintainers": [
-        "MendyLanda"
-      ],
-      "services": [
-        "kv",
-        "d1",
-        "r2",
-        "durable-objects",
-        "queues"
-      ],
-      "categories": [
-        "developer-tools"
-      ],
-      "license": "MIT",
-      "revision": 3,
-      "catalogManifest": {
-        "url": "https://appflare.github.io/catalog/apps/git-on-cloudflare/manifest.json",
-        "sha256": "001fcc57d3dca4721ed158c3424a558309edf573cfb2636e94b7fdcd3954e157",
-        "keyId": "catalog-2026-09",
-        "signature": "MhNi1TU7/LJMYETU2UU8yvTcFwEhTvZrTE/SsKawitZZRXw4M5uv4W6KzLAZXIF0mLNEaiXvU2Kq+NmtiZbYBQ=="
-      },
-      "accessOffer": "offered"
-    },
-    {
       "slug": "glance",
       "repo": "plivo-labs/glance",
       "name": "Glance",
@@ -6289,12 +6232,12 @@
         "Keep characters, locations and lighting consistent across scenes"
       ],
       "addedAt": "2026-09-27T12:03:21+03:00",
-      "version": "0.0.0-20261214.43ee4bd",
+      "version": "0.0.0-20261216.376bd76",
       "artifacts": {
-        "zip": "https://github.com/appflare/catalog/releases/download/openstory@0.0.0-20261214.43ee4bd/openstory-0.0.0-20261214.43ee4bd.zip",
-        "manifest": "https://github.com/appflare/catalog/releases/download/openstory@0.0.0-20261214.43ee4bd/manifest.json",
-        "sig": "https://github.com/appflare/catalog/releases/download/openstory@0.0.0-20261214.43ee4bd/manifest.sig",
-        "digest": "8fe56efdf421f1d32d2bc51fd5bc4171d8dacc8f97e24e4dfe7d91c33fb821fb"
+        "zip": "https://github.com/appflare/catalog/releases/download/openstory@0.0.0-20261216.376bd76/openstory-0.0.0-20261216.376bd76.zip",
+        "manifest": "https://github.com/appflare/catalog/releases/download/openstory@0.0.0-20261216.376bd76/manifest.json",
+        "sig": "https://github.com/appflare/catalog/releases/download/openstory@0.0.0-20261216.376bd76/manifest.sig",
+        "digest": "cfb6e45e687bc7a945b07d21c850e6c0c7cfa992bfbfd495f2dfd995917edd26"
       },
       "tier": "artifact",
       "plan": "paid",
@@ -7741,12 +7684,12 @@
         "Trello"
       ],
       "addedAt": "2026-09-27T06:14:13+03:00",
-      "version": "2.1.1",
+      "version": "2.2.0",
       "artifacts": {
-        "zip": "https://github.com/appflare/catalog/releases/download/seeder@2.1.1/seeder-2.1.1.zip",
-        "manifest": "https://github.com/appflare/catalog/releases/download/seeder@2.1.1/manifest.json",
-        "sig": "https://github.com/appflare/catalog/releases/download/seeder@2.1.1/manifest.sig",
-        "digest": "183d1de22d18affca0757640b49388916d9397dd25902eb9a17c4ff6671a70f5"
+        "zip": "https://github.com/appflare/catalog/releases/download/seeder@2.2.0/seeder-2.2.0.zip",
+        "manifest": "https://github.com/appflare/catalog/releases/download/seeder@2.2.0/manifest.json",
+        "sig": "https://github.com/appflare/catalog/releases/download/seeder@2.2.0/manifest.sig",
+        "digest": "477e0b92212ec444fadc34f9f03e1027f451f4bf029f098701153eb560e72389"
       },
       "tier": "artifact",
       "plan": "paid",
