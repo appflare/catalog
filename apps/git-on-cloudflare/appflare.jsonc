@@ -24,7 +24,7 @@
   "authors": [{ "name": "Rachel Chen", "url": "https://limic.dev", "github": "zllovesuki" }],
   "maintainers": ["MendyLanda"],
   // No release tags upstream; the pin tracks main.
-  "source": { "ref": "main", "sha": "007a96eae94c8f562d223f81eb7548c8f7c38673" },
+  "source": { "ref": "main", "sha": "9c6b4b1852c1c4d50266cbb221fb110d72aab349" },
   "install": {
     "packageManager": "npm",
     // Upstream's custom-domain routes in this config are its own and are not
