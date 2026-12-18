@@ -36,7 +36,7 @@
   // The templates repository has no tags; the pin tracks main.
   "source": {
     "ref": "main",
-    "sha": "a7bb43df40b2a1dbc63495579be612837e95aa2e",
+    "sha": "97f59b299a35a4459b2a3ede6d34243d1ab44070",
     // Upstream syncs this repository from each EmDash release ("chore: sync
     // templates from emdash v1.3.0"), and the template depends on emdash
     // ^1.3.0, so the entry shows that release instead of a date-based
