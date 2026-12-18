@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T10:27:52.523Z",
+  "generatedAt": "2026-12-18T10:41:52.532Z",
   "apps": [
     {
       "slug": "2fa",
@@ -1680,17 +1680,17 @@
         "Termius"
       ],
       "addedAt": "2026-09-26T23:19:31+03:00",
-      "version": "0.0.0-20261215.7c82118",
+      "version": "0.0.0-20261217.3341fd7",
       "artifacts": {
-        "zip": "https://github.com/appflare/catalog/releases/download/cloudssh@0.0.0-20261215.7c82118/cloudssh-0.0.0-20261215.7c82118.zip",
-        "manifest": "https://github.com/appflare/catalog/releases/download/cloudssh@0.0.0-20261215.7c82118/manifest.json",
-        "sig": "https://github.com/appflare/catalog/releases/download/cloudssh@0.0.0-20261215.7c82118/manifest.sig",
-        "digest": "43ff5bfb417838b3e14f6b625d4d39b44a7abc80580f5c3f9514d23f7c608364"
+        "zip": "https://github.com/appflare/catalog/releases/download/cloudssh@0.0.0-20261217.3341fd7/cloudssh-0.0.0-20261217.3341fd7.zip",
+        "manifest": "https://github.com/appflare/catalog/releases/download/cloudssh@0.0.0-20261217.3341fd7/manifest.json",
+        "sig": "https://github.com/appflare/catalog/releases/download/cloudssh@0.0.0-20261217.3341fd7/manifest.sig",
+        "digest": "72cf5f53ea51db8236194d7713161c3e0247e75848140f5c12138cc4f1a3a1b2"
       },
       "tier": "artifact",
       "plan": "free",
       "requires": [],
-      "lastVerified": "2026-12-18T10:07:16.000Z",
+      "lastVerified": null,
       "authors": [
         {
           "name": "TanXin",
@@ -3672,6 +3672,57 @@
       "accessOffer": "offered"
     },
     {
+      "slug": "git-on-cloudflare",
+      "repo": "zllovesuki/git-on-cloudflare",
+      "name": "git-on-cloudflare",
+      "summary": "A git server on Workers: push and clone over HTTPS, browse code in a web interface, with repositories in Durable Objects and R2.",
+      "tagline": "Host your code and browse changes in your own Cloudflare account",
+      "features": [
+        "Push and clone repositories over HTTPS",
+        "Browse source files, commits and changes in your browser",
+        "Explore side-branch history inside merge commits",
+        "Keep repositories private or let anyone browse public ones",
+        "Create access tokens to control who can push code"
+      ],
+      "addedAt": "2026-09-27T05:56:12+03:00",
+      "version": "0.0.0-20261216.9c6b4b1",
+      "artifacts": {
+        "zip": "https://github.com/appflare/catalog/releases/download/git-on-cloudflare@0.0.0-20261216.9c6b4b1/git-on-cloudflare-0.0.0-20261216.9c6b4b1.zip",
+        "manifest": "https://github.com/appflare/catalog/releases/download/git-on-cloudflare@0.0.0-20261216.9c6b4b1/manifest.json",
+        "sig": "https://github.com/appflare/catalog/releases/download/git-on-cloudflare@0.0.0-20261216.9c6b4b1/manifest.sig",
+        "digest": "9f66d27ae3bfa9ff3e27d298db48fe3e27fe9fd0bfb91d648c04dd035cf21926"
+      },
+      "tier": "artifact",
+      "plan": "paid",
+      "requires": [
+        "r2"
+      ],
+      "lastVerified": null,
+      "authors": [
+        {
+          "name": "Rachel Chen",
+          "url": "https://limic.dev",
+          "github": "zllovesuki"
+        }
+      ],
+      "maintainers": [
+        "MendyLanda"
+      ],
+      "services": [
+        "kv",
+        "d1",
+        "r2",
+        "durable-objects",
+        "queues"
+      ],
+      "categories": [
+        "developer-tools"
+      ],
+      "license": "MIT",
+      "revision": 3,
+      "accessOffer": "offered"
+    },
+    {
       "slug": "glance",
       "repo": "plivo-labs/glance",
       "name": "Glance",
@@ -4418,17 +4469,17 @@
         "Remove text with similar meanings using a Jina API key"
       ],
       "addedAt": "2026-09-27T10:43:20+03:00",
-      "version": "0.0.0-20261203.56dae92",
+      "version": "0.0.0-20261216.ea60be5",
       "artifacts": {
-        "zip": "https://github.com/appflare/catalog/releases/download/jina-mcp@0.0.0-20261203.56dae92/jina-mcp-0.0.0-20261203.56dae92.zip",
-        "manifest": "https://github.com/appflare/catalog/releases/download/jina-mcp@0.0.0-20261203.56dae92/manifest.json",
-        "sig": "https://github.com/appflare/catalog/releases/download/jina-mcp@0.0.0-20261203.56dae92/manifest.sig",
-        "digest": "6e131f638914d2f7fc7391b7a48bfd96f5b7446664bd11c8ec8b799b059ffa5a"
+        "zip": "https://github.com/appflare/catalog/releases/download/jina-mcp@0.0.0-20261216.ea60be5/jina-mcp-0.0.0-20261216.ea60be5.zip",
+        "manifest": "https://github.com/appflare/catalog/releases/download/jina-mcp@0.0.0-20261216.ea60be5/manifest.json",
+        "sig": "https://github.com/appflare/catalog/releases/download/jina-mcp@0.0.0-20261216.ea60be5/manifest.sig",
+        "digest": "9c2013bae14ead3c66cef29789a78e918a7a376f825e0f441d4e56a657599065"
       },
       "tier": "artifact",
       "plan": "free",
       "requires": [],
-      "lastVerified": "2026-12-18T10:12:36.000Z",
+      "lastVerified": null,
       "authors": [
         {
           "name": "Jina AI",
@@ -7049,17 +7100,17 @@
         "TeamViewer"
       ],
       "addedAt": "2026-09-27T05:20:16+03:00",
-      "version": "3.22.44",
+      "version": "3.22.47",
       "artifacts": {
-        "zip": "https://github.com/appflare/catalog/releases/download/reminal@3.22.44/reminal-3.22.44.zip",
-        "manifest": "https://github.com/appflare/catalog/releases/download/reminal@3.22.44/manifest.json",
-        "sig": "https://github.com/appflare/catalog/releases/download/reminal@3.22.44/manifest.sig",
-        "digest": "9935aeeb9e1510012ea3f8f3f7999ef2a5347d37bc81f69274b521132c719365"
+        "zip": "https://github.com/appflare/catalog/releases/download/reminal@3.22.47/reminal-3.22.47.zip",
+        "manifest": "https://github.com/appflare/catalog/releases/download/reminal@3.22.47/manifest.json",
+        "sig": "https://github.com/appflare/catalog/releases/download/reminal@3.22.47/manifest.sig",
+        "digest": "43ac5fa9b8c2ed07e50c278dd461012bba6552ba2681a26b7c71e7647f9442f2"
       },
       "tier": "artifact",
       "plan": "free",
       "requires": [],
-      "lastVerified": "2026-12-18T10:19:00.000Z",
+      "lastVerified": null,
       "authors": [
         {
           "name": "Harshal Gajjar",
