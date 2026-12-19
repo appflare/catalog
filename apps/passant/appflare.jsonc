@@ -1,0 +1,50 @@
+{
+  // One Worker and one D1 database: the tracker script, the collection
+  // endpoint and the dashboard, which is served as static assets. The schema
+  // is in migrations/, which the wrangler config names, so there is no SQL to
+  // declare here. Until the setup form is completed, it is open to whoever
+  // reaches the address, and the account it creates becomes the owner.
+  "$schema": "https://appflare.github.io/catalog/schema/v1.json",
+  "slug": "passant",
+  "name": "Passant",
+  "summary": "Privacy-friendly web analytics that runs entirely on Cloudflare: one Worker and one D1 database. No cookies, nothing stored in the browser, no IP address kept. Made for people who follow several sites: every site on one page, events such as quote requests counted per site, and viewers who read only the sites you choose for them.",
+  "tagline": "Count the visitors of your websites without cookies",
+  "features": [
+    "See visitors, visits and pageviews for all your sites on one page",
+    "Count quote requests, calls or signups as events, site by site",
+    "Filter every figure by source, country, page or event with one click",
+    "Compare each period with the one before, up to twelve months",
+    "Invite clients as viewers of their own sites only"
+  ],
+  "alternativeTo": ["Google Analytics", "Plausible"],
+  "homepage": "https://passant.app",
+  "repo": "Wardim-Solutions-digitales/app.passant.app",
+  "license": "AGPL-3.0-only",
+  "categories": ["analytics", "privacy"],
+  "authors": [
+    { "name": "Wardim", "url": "https://wardim.dev", "github": "Wardim-Solutions-digitales" }
+  ],
+  "maintainers": ["warnottedimitri"],
+  "source": { "ref": "v0.6.2", "sha": "b8b2c4968611b79b91ceacc6d23a4342a88c071d" },
+  "install": {
+    "packageManager": "npm",
+    "wranglerConfig": "wrangler.jsonc",
+    // Vite builds the dashboard and the tracker script into dist/client, the
+    // assets directory of the wrangler config.
+    "buildCommand": "npm run build"
+  },
+  // One Worker, one D1 database and one cron trigger (the hourly rollup),
+  // which counts against the account's five. PBKDF2_ITERATIONS keeps
+  // upstream's value, chosen for the free plan's 10 ms of CPU.
+  "plan": "free",
+  "postInstall": [
+    {
+      "type": "markdown",
+      "content": "Open {{appUrl}} right away and complete the setup form: it creates the owner account and your first site, and it only works once. Until you do, anyone who finds the address could claim the instance."
+    },
+    {
+      "type": "markdown",
+      "content": "The dashboard then shows the line to paste before `</head>` on your site:\n\n```html\n<script defer src=\"{{appUrl}}/p.js\"></script>\n```\n\nThe site's domain must match the one you registered (`www.` is ignored). Visits appear within a minute."
+    }
+  ]
+}
