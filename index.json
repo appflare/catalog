@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T10:02:35.029Z",
+  "generatedAt": "2026-12-19T10:10:24.877Z",
   "apps": [
     {
       "slug": "2fa",
@@ -77,19 +77,19 @@
         "Notion"
       ],
       "addedAt": "2026-09-27T06:02:01+03:00",
-      "version": "0.0.0-20261214.48797f1",
+      "version": "0.0.0-20261217.f4bb5de",
       "artifacts": {
-        "zip": "https://github.com/appflare/catalog/releases/download/888wiki@0.0.0-20261214.48797f1/888wiki-0.0.0-20261214.48797f1.zip",
-        "manifest": "https://github.com/appflare/catalog/releases/download/888wiki@0.0.0-20261214.48797f1/manifest.json",
-        "sig": "https://github.com/appflare/catalog/releases/download/888wiki@0.0.0-20261214.48797f1/manifest.sig",
-        "digest": "ee2ba85daf8488be2fda74c64d8cf074031dbc4f914467838a9f7935898e22ec"
+        "zip": "https://github.com/appflare/catalog/releases/download/888wiki@0.0.0-20261217.f4bb5de/888wiki-0.0.0-20261217.f4bb5de.zip",
+        "manifest": "https://github.com/appflare/catalog/releases/download/888wiki@0.0.0-20261217.f4bb5de/manifest.json",
+        "sig": "https://github.com/appflare/catalog/releases/download/888wiki@0.0.0-20261217.f4bb5de/manifest.sig",
+        "digest": "c7dd530bf703047d4713b10286c48e05e33791113492027feb4cc9776ee38d01"
       },
       "tier": "artifact",
       "plan": "free",
       "requires": [
         "r2"
       ],
-      "lastVerified": "2026-12-19T09:40:15.000Z",
+      "lastVerified": null,
       "authors": [
         {
           "name": "DAVID888",
@@ -3597,12 +3597,12 @@
         "Let AI assistants such as Claude search and answer mail, asking before they send"
       ],
       "addedAt": "2026-11-27T08:07:20+02:00",
-      "version": "0.12.0",
+      "version": "0.13.0",
       "artifacts": {
-        "zip": "https://github.com/appflare/catalog/releases/download/gentlemail@0.12.0/gentlemail-0.12.0.zip",
-        "manifest": "https://github.com/appflare/catalog/releases/download/gentlemail@0.12.0/manifest.json",
-        "sig": "https://github.com/appflare/catalog/releases/download/gentlemail@0.12.0/manifest.sig",
-        "digest": "e240644fc7e2d9aa59dd62fcb142794add2246116573bfabf28f8eb4dc649b9a"
+        "zip": "https://github.com/appflare/catalog/releases/download/gentlemail@0.13.0/gentlemail-0.13.0.zip",
+        "manifest": "https://github.com/appflare/catalog/releases/download/gentlemail@0.13.0/manifest.json",
+        "sig": "https://github.com/appflare/catalog/releases/download/gentlemail@0.13.0/manifest.sig",
+        "digest": "2939e4d39d6f9d6db9b86253dd8b20ef57ba3ea772f54392192b39fb71d51476"
       },
       "tier": "artifact",
       "plan": "paid",
@@ -4943,12 +4943,12 @@
         "Gmail"
       ],
       "addedAt": "2026-09-24T07:29:19+03:00",
-      "version": "0.6.1",
+      "version": "0.6.2",
       "artifacts": {
-        "zip": "https://github.com/appflare/catalog/releases/download/mailflare@0.6.1/mailflare-0.6.1.zip",
-        "manifest": "https://github.com/appflare/catalog/releases/download/mailflare@0.6.1/manifest.json",
-        "sig": "https://github.com/appflare/catalog/releases/download/mailflare@0.6.1/manifest.sig",
-        "digest": "aad270b3aa5d5f113c1053f8d3bea068bf223622972249c1ac7110aaa7cbc748"
+        "zip": "https://github.com/appflare/catalog/releases/download/mailflare@0.6.2/mailflare-0.6.2.zip",
+        "manifest": "https://github.com/appflare/catalog/releases/download/mailflare@0.6.2/manifest.json",
+        "sig": "https://github.com/appflare/catalog/releases/download/mailflare@0.6.2/manifest.sig",
+        "digest": "279a5f8ddf2003dc81755a1958eead13d1fa00cd35d055fe42cef7ff827817cf"
       },
       "tier": "artifact",
       "plan": "paid",
@@ -6354,19 +6354,19 @@
         "Pastebin"
       ],
       "addedAt": "2026-09-26T23:19:31+03:00",
-      "version": "0.0.0-20261215.75f48d7",
+      "version": "0.0.0-20261218.a0ad942",
       "artifacts": {
-        "zip": "https://github.com/appflare/catalog/releases/download/pastebin-worker@0.0.0-20261215.75f48d7/pastebin-worker-0.0.0-20261215.75f48d7.zip",
-        "manifest": "https://github.com/appflare/catalog/releases/download/pastebin-worker@0.0.0-20261215.75f48d7/manifest.json",
-        "sig": "https://github.com/appflare/catalog/releases/download/pastebin-worker@0.0.0-20261215.75f48d7/manifest.sig",
-        "digest": "8f36f7b9dc86f4769f889953a7e68052c9b6466b8b6aa7ef2d4f17d42fafc215"
+        "zip": "https://github.com/appflare/catalog/releases/download/pastebin-worker@0.0.0-20261218.a0ad942/pastebin-worker-0.0.0-20261218.a0ad942.zip",
+        "manifest": "https://github.com/appflare/catalog/releases/download/pastebin-worker@0.0.0-20261218.a0ad942/manifest.json",
+        "sig": "https://github.com/appflare/catalog/releases/download/pastebin-worker@0.0.0-20261218.a0ad942/manifest.sig",
+        "digest": "476b507a2fd1c88c7f2bd0f69d55365a2a52f848aac7c49744ef49315502b326"
       },
       "tier": "artifact",
       "plan": "free",
       "requires": [
         "r2"
       ],
-      "lastVerified": "2026-12-19T09:51:44.000Z",
+      "lastVerified": null,
       "authors": [
         {
           "name": "Sharzy",
@@ -6595,12 +6595,12 @@
         "Jira"
       ],
       "addedAt": "2026-09-27T06:13:42+03:00",
-      "version": "0.13.1",
+      "version": "0.14.0",
       "artifacts": {
-        "zip": "https://github.com/appflare/catalog/releases/download/projektor@0.13.1/projektor-0.13.1.zip",
-        "manifest": "https://github.com/appflare/catalog/releases/download/projektor@0.13.1/manifest.json",
-        "sig": "https://github.com/appflare/catalog/releases/download/projektor@0.13.1/manifest.sig",
-        "digest": "e2687e2c2255746ea0645ef1fbfd41fdc27f97322afb8d9ab9c6ac0a47696f7a"
+        "zip": "https://github.com/appflare/catalog/releases/download/projektor@0.14.0/projektor-0.14.0.zip",
+        "manifest": "https://github.com/appflare/catalog/releases/download/projektor@0.14.0/manifest.json",
+        "sig": "https://github.com/appflare/catalog/releases/download/projektor@0.14.0/manifest.sig",
+        "digest": "e44e986a5f9f62a0062c4d40aa0098c48d8b11076d4dcb29a9f56a092435c6df"
       },
       "tier": "artifact",
       "plan": "free",
@@ -6608,7 +6608,7 @@
         "r2",
         "access"
       ],
-      "lastVerified": "2026-12-19T09:52:33.000Z",
+      "lastVerified": null,
       "authors": [
         {
           "name": "Thomas Dickson",
