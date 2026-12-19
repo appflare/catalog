@@ -23,7 +23,7 @@
   "authors": [{ "name": "Jina AI", "url": "https://jina.ai", "github": "jina-ai", "x": "JinaAI_" }],
   "maintainers": ["MendyLanda"],
   // Upstream has no release tags; the pin is the head of main.
-  "source": { "ref": "main", "sha": "ea60be52a30e3e34ddb1b8b2f7ddd185f5af4a9b" },
+  "source": { "ref": "main", "sha": "2ca865414bc1a2c5c037de261ff428ef4ecd2166" },
   "install": {
     "packageManager": "npm",
     // The config also routes upstream's own mcp.jina.ai custom domain; the
