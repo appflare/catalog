@@ -25,7 +25,7 @@
   // The newest release tag. The commits after it on master bump
   // dependencies and CI tooling; the one the Worker bundles, hono 4.12.25 to
   // 4.12.32, fixes nothing this Worker uses.
-  "source": { "ref": "v1.5.3", "sha": "5e01ee4d961cc77be511002cbdf9364fa8494da9" },
+  "source": { "ref": "v1.5.4", "sha": "d9c0c39986232a40c6cd61dd7e91c5c4de2687d5" },
   "install": {
     "packageManager": "pnpm",
     // The wrangler config points at dist/app.mjs, which tsup writes. This is
