@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T10:08:36.580Z",
+  "generatedAt": "2026-12-20T10:15:27.341Z",
   "apps": [
     {
       "slug": "2fa",
@@ -3494,19 +3494,19 @@
         "Giscus"
       ],
       "addedAt": "2026-09-27T05:55:55+03:00",
-      "version": "2.52.0",
+      "version": "2.53.0",
       "artifacts": {
-        "zip": "https://github.com/appflare/catalog/releases/download/garrul@2.52.0/garrul-2.52.0.zip",
-        "manifest": "https://github.com/appflare/catalog/releases/download/garrul@2.52.0/manifest.json",
-        "sig": "https://github.com/appflare/catalog/releases/download/garrul@2.52.0/manifest.sig",
-        "digest": "25fb812cf293ea422561b9efa5e2509da04dfca70d63791ee4cc258ef57e8939"
+        "zip": "https://github.com/appflare/catalog/releases/download/garrul@2.53.0/garrul-2.53.0.zip",
+        "manifest": "https://github.com/appflare/catalog/releases/download/garrul@2.53.0/manifest.json",
+        "sig": "https://github.com/appflare/catalog/releases/download/garrul@2.53.0/manifest.sig",
+        "digest": "b231f1ecae2f11410c09ff72b2789d554dbdb21f1eda6c6e794ae3e986f3b077"
       },
       "tier": "artifact",
       "plan": "free",
       "requires": [
         "analytics-engine"
       ],
-      "lastVerified": "2026-12-20T09:52:54.000Z",
+      "lastVerified": null,
       "authors": [
         {
           "name": "KingPin",
@@ -7404,17 +7404,17 @@
         "Restrict feed requests with an optional access key"
       ],
       "addedAt": "2026-09-27T12:13:25+03:00",
-      "version": "1.5.3",
+      "version": "1.5.4",
       "artifacts": {
-        "zip": "https://github.com/appflare/catalog/releases/download/rsshub-never-die@1.5.3/rsshub-never-die-1.5.3.zip",
-        "manifest": "https://github.com/appflare/catalog/releases/download/rsshub-never-die@1.5.3/manifest.json",
-        "sig": "https://github.com/appflare/catalog/releases/download/rsshub-never-die@1.5.3/manifest.sig",
-        "digest": "23d8bc81d0f1b09bb6b774c25694e9fa4dc4ce73c918f53cb1f4475e3218bb0d"
+        "zip": "https://github.com/appflare/catalog/releases/download/rsshub-never-die@1.5.4/rsshub-never-die-1.5.4.zip",
+        "manifest": "https://github.com/appflare/catalog/releases/download/rsshub-never-die@1.5.4/manifest.json",
+        "sig": "https://github.com/appflare/catalog/releases/download/rsshub-never-die@1.5.4/manifest.sig",
+        "digest": "2785803faa1d2c7b10801a37c845d9509f45a2f3c3ee993a24a62f1b11c502e5"
       },
       "tier": "artifact",
       "plan": "free",
       "requires": [],
-      "lastVerified": "2026-12-20T10:00:15.000Z",
+      "lastVerified": null,
       "authors": [
         {
           "name": "CaoMeiYouRen",
