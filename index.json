@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T11:35:46.555Z",
+  "generatedAt": "2026-12-21T11:56:08.042Z",
   "apps": [
     {
       "slug": "2fa",
@@ -19,17 +19,17 @@
         "Authy"
       ],
       "addedAt": "2026-09-26T23:19:31+03:00",
-      "version": "2.0.1",
+      "version": "2.1.0",
       "artifacts": {
-        "zip": "https://github.com/appflare/catalog/releases/download/2fa@2.0.1/2fa-2.0.1.zip",
-        "manifest": "https://github.com/appflare/catalog/releases/download/2fa@2.0.1/manifest.json",
-        "sig": "https://github.com/appflare/catalog/releases/download/2fa@2.0.1/manifest.sig",
-        "digest": "c55160da70c2dc27522b72023cf10bfde1eed48f7a4c0e9f2d7cd94a1351d41d"
+        "zip": "https://github.com/appflare/catalog/releases/download/2fa@2.1.0/2fa-2.1.0.zip",
+        "manifest": "https://github.com/appflare/catalog/releases/download/2fa@2.1.0/manifest.json",
+        "sig": "https://github.com/appflare/catalog/releases/download/2fa@2.1.0/manifest.sig",
+        "digest": "96588468d3c273c2c47637705db59a0e7fad0dab91553dfa046ab2b4219b01fc"
       },
       "tier": "artifact",
       "plan": "free",
       "requires": [],
-      "lastVerified": "2026-12-21T11:13:32.000Z",
+      "lastVerified": null,
       "authors": [
         {
           "name": "wuzf",
@@ -358,17 +358,17 @@
         "UptimeRobot"
       ],
       "addedAt": "2026-09-27T04:47:37+03:00",
-      "version": "0.0.0-20261214.2282384",
+      "version": "0.0.0-20261219.2b6363d",
       "artifacts": {
-        "zip": "https://github.com/appflare/catalog/releases/download/atalaya@0.0.0-20261214.2282384/atalaya-0.0.0-20261214.2282384.zip",
-        "manifest": "https://github.com/appflare/catalog/releases/download/atalaya@0.0.0-20261214.2282384/manifest.json",
-        "sig": "https://github.com/appflare/catalog/releases/download/atalaya@0.0.0-20261214.2282384/manifest.sig",
-        "digest": "f088779c333e5b90cd489374721ef31a8853932b55f2816bab5db5673f9992fb"
+        "zip": "https://github.com/appflare/catalog/releases/download/atalaya@0.0.0-20261219.2b6363d/atalaya-0.0.0-20261219.2b6363d.zip",
+        "manifest": "https://github.com/appflare/catalog/releases/download/atalaya@0.0.0-20261219.2b6363d/manifest.json",
+        "sig": "https://github.com/appflare/catalog/releases/download/atalaya@0.0.0-20261219.2b6363d/manifest.sig",
+        "digest": "97964ed73067aad9952f24eb0bffc82083f5b61130a707e832dbcc0435cf8289"
       },
       "tier": "artifact",
       "plan": "free",
       "requires": [],
-      "lastVerified": "2026-12-21T11:13:24.000Z",
+      "lastVerified": null,
       "authors": [
         {
           "name": "Daniel Carrillo",
@@ -4469,17 +4469,17 @@
         "Remove text with similar meanings using a Jina API key"
       ],
       "addedAt": "2026-09-27T10:43:20+03:00",
-      "version": "0.0.0-20261216.ea60be5",
+      "version": "0.0.0-20261219.f9ae9b0",
       "artifacts": {
-        "zip": "https://github.com/appflare/catalog/releases/download/jina-mcp@0.0.0-20261216.ea60be5/jina-mcp-0.0.0-20261216.ea60be5.zip",
-        "manifest": "https://github.com/appflare/catalog/releases/download/jina-mcp@0.0.0-20261216.ea60be5/manifest.json",
-        "sig": "https://github.com/appflare/catalog/releases/download/jina-mcp@0.0.0-20261216.ea60be5/manifest.sig",
-        "digest": "9c2013bae14ead3c66cef29789a78e918a7a376f825e0f441d4e56a657599065"
+        "zip": "https://github.com/appflare/catalog/releases/download/jina-mcp@0.0.0-20261219.f9ae9b0/jina-mcp-0.0.0-20261219.f9ae9b0.zip",
+        "manifest": "https://github.com/appflare/catalog/releases/download/jina-mcp@0.0.0-20261219.f9ae9b0/manifest.json",
+        "sig": "https://github.com/appflare/catalog/releases/download/jina-mcp@0.0.0-20261219.f9ae9b0/manifest.sig",
+        "digest": "49b0e41f4ae1b1dd73c3a1d122342481f9a820c022af340d9be2da4798d48623"
       },
       "tier": "artifact",
       "plan": "free",
       "requires": [],
-      "lastVerified": "2026-12-21T11:21:47.000Z",
+      "lastVerified": null,
       "authors": [
         {
           "name": "Jina AI",
