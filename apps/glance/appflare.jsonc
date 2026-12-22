@@ -22,7 +22,7 @@
   "revision": 4,
   "authors": [{ "name": "Plivo", "url": "https://www.plivo.com", "github": "plivo-labs" }],
   "maintainers": ["MendyLanda"],
-  "source": { "ref": "v0.14.2", "sha": "3bfc12f528fe3fbd7eec423e973d5fd9bfbc077b" },
+  "source": { "ref": "v0.15.0", "sha": "1d187ff1873b6a81600c145cbf4a73fd511dbd46" },
   "install": {
     "packageManager": "bun",
     // The app Worker serves the web app (built below) and the API; the content
