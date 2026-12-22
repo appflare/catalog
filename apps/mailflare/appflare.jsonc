@@ -25,7 +25,7 @@
   "authors": [{ "name": "Hieu Nguyen", "github": "hieunc229", "x": "hieuSSR" }],
   "maintainers": ["MendyLanda"],
   // Upstream has no release tags, so the entry follows the default branch by commit.
-  "source": { "ref": "v0.6.4", "sha": "62347b6a2137acd47c22cfc00448ae79df552642" },
+  "source": { "ref": "v0.6.5", "sha": "0b2c0d7048372d1e7df92218799eedd98db76c8c" },
   "install": {
     "packageManager": "npm",
     "wranglerConfig": "wrangler.jsonc",
