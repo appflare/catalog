@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T11:19:05.005Z",
+  "generatedAt": "2026-12-23T11:38:26.065Z",
   "apps": [
     {
       "slug": "2fa",
@@ -19,17 +19,17 @@
         "Authy"
       ],
       "addedAt": "2026-09-26T23:19:31+03:00",
-      "version": "2.1.0",
+      "version": "2.1.1",
       "artifacts": {
-        "zip": "https://github.com/appflare/catalog/releases/download/2fa@2.1.0/2fa-2.1.0.zip",
-        "manifest": "https://github.com/appflare/catalog/releases/download/2fa@2.1.0/manifest.json",
-        "sig": "https://github.com/appflare/catalog/releases/download/2fa@2.1.0/manifest.sig",
-        "digest": "96588468d3c273c2c47637705db59a0e7fad0dab91553dfa046ab2b4219b01fc"
+        "zip": "https://github.com/appflare/catalog/releases/download/2fa@2.1.1/2fa-2.1.1.zip",
+        "manifest": "https://github.com/appflare/catalog/releases/download/2fa@2.1.1/manifest.json",
+        "sig": "https://github.com/appflare/catalog/releases/download/2fa@2.1.1/manifest.sig",
+        "digest": "c4b673399d2318b8ccc81a8beabc85793273764b8264b6bece69354b52c2b4ea"
       },
       "tier": "artifact",
       "plan": "free",
       "requires": [],
-      "lastVerified": "2026-12-23T10:56:05.000Z",
+      "lastVerified": null,
       "authors": [
         {
           "name": "wuzf",
@@ -3740,12 +3740,12 @@
         "Claude Artifacts"
       ],
       "addedAt": "2026-09-27T01:13:10+03:00",
-      "version": "0.14.2",
+      "version": "0.15.0",
       "artifacts": {
-        "zip": "https://github.com/appflare/catalog/releases/download/glance@0.14.2/glance-0.14.2.zip",
-        "manifest": "https://github.com/appflare/catalog/releases/download/glance@0.14.2/manifest.json",
-        "sig": "https://github.com/appflare/catalog/releases/download/glance@0.14.2/manifest.sig",
-        "digest": "7e2a6c919f646fa82dbb09cbaf1ac7cf80ef7f545a5b828a09b76563c4dba058"
+        "zip": "https://github.com/appflare/catalog/releases/download/glance@0.15.0/glance-0.15.0.zip",
+        "manifest": "https://github.com/appflare/catalog/releases/download/glance@0.15.0/manifest.json",
+        "sig": "https://github.com/appflare/catalog/releases/download/glance@0.15.0/manifest.sig",
+        "digest": "c75e99186c42b1afb2356357b5da4af15e539f32ab9eef9fa422a94a450fe947"
       },
       "tier": "artifact",
       "plan": "free",
@@ -3753,7 +3753,7 @@
         "r2",
         "workers-ai"
       ],
-      "lastVerified": "2026-12-23T11:03:45.000Z",
+      "lastVerified": null,
       "authors": [
         {
           "name": "Plivo",
@@ -4469,17 +4469,17 @@
         "Remove text with similar meanings using a Jina API key"
       ],
       "addedAt": "2026-09-27T10:43:20+03:00",
-      "version": "0.0.0-20261219.f9ae9b0",
+      "version": "0.0.0-20261221.41ce311",
       "artifacts": {
-        "zip": "https://github.com/appflare/catalog/releases/download/jina-mcp@0.0.0-20261219.f9ae9b0/jina-mcp-0.0.0-20261219.f9ae9b0.zip",
-        "manifest": "https://github.com/appflare/catalog/releases/download/jina-mcp@0.0.0-20261219.f9ae9b0/manifest.json",
-        "sig": "https://github.com/appflare/catalog/releases/download/jina-mcp@0.0.0-20261219.f9ae9b0/manifest.sig",
-        "digest": "49b0e41f4ae1b1dd73c3a1d122342481f9a820c022af340d9be2da4798d48623"
+        "zip": "https://github.com/appflare/catalog/releases/download/jina-mcp@0.0.0-20261221.41ce311/jina-mcp-0.0.0-20261221.41ce311.zip",
+        "manifest": "https://github.com/appflare/catalog/releases/download/jina-mcp@0.0.0-20261221.41ce311/manifest.json",
+        "sig": "https://github.com/appflare/catalog/releases/download/jina-mcp@0.0.0-20261221.41ce311/manifest.sig",
+        "digest": "2cdc78f34e5520885c156d3bee431c5ee342f76729958d3f69645cfdc0b6b9cb"
       },
       "tier": "artifact",
       "plan": "free",
       "requires": [],
-      "lastVerified": "2026-12-23T11:05:05.000Z",
+      "lastVerified": null,
       "authors": [
         {
           "name": "Jina AI",
@@ -4550,6 +4550,64 @@
         "keyId": "catalog-2026-09",
         "signature": "bDWBeikIzdbnQq4LZ2YMWnxldR+d9SSkF3qiDjAk0QpZZ1sI3YGmh7raATUaVDCIiaI8AACzzrQx1BJEi7NvDA=="
       },
+      "accessOffer": "offered"
+    },
+    {
+      "slug": "kukuroo",
+      "repo": "saiday/kukuroo",
+      "name": "Kukuroo",
+      "summary": "Your own Web Push service for iPhone, iPad and Mac using Safari's Declarative Web Push: send notifications with one authenticated HTTP request, without installing a native app.",
+      "tagline": "Send notifications to your iPhone, iPad or Mac without a native app",
+      "features": [
+        "Receive alerts in Safari on iPhone, iPad and Mac",
+        "Send an alert to every enrolled device with one request",
+        "Require an invite code before a device can subscribe",
+        "Include a title, message and link in each notification"
+      ],
+      "alternativeTo": [
+        "ntfy",
+        "Pushover"
+      ],
+      "addedAt": "2026-09-27T05:20:16+03:00",
+      "version": "0.2.1",
+      "artifacts": {
+        "zip": "https://github.com/appflare/catalog/releases/download/kukuroo@0.2.1/kukuroo-0.2.1.zip",
+        "manifest": "https://github.com/appflare/catalog/releases/download/kukuroo@0.2.1/manifest.json",
+        "sig": "https://github.com/appflare/catalog/releases/download/kukuroo@0.2.1/manifest.sig",
+        "digest": "d14091e27cc72be169929632e6292abbf68514b6b4a680367869e6c3d9bee3f2"
+      },
+      "tier": "artifact",
+      "plan": "free",
+      "requires": [],
+      "lastVerified": null,
+      "authors": [
+        {
+          "name": "Saiday",
+          "github": "saiday"
+        }
+      ],
+      "maintainers": [
+        "MendyLanda"
+      ],
+      "media": {
+        "icon": {
+          "url": "https://appflare.github.io/catalog/apps/kukuroo/icon.svg",
+          "sha256": "543e22d65c8e0078b26a97b24c90f3846462ee9fd142512cfa492be6deec1b56"
+        },
+        "cover": {
+          "url": "https://appflare.github.io/catalog/apps/kukuroo/cover.png",
+          "sha256": "0b24816bdcd711f21ab9db937cd0eadbb227d03d47cb080c8dbbbf926931591e"
+        },
+        "screenshots": []
+      },
+      "services": [
+        "kv"
+      ],
+      "categories": [
+        "notifications"
+      ],
+      "license": "MIT",
+      "revision": 3,
       "accessOffer": "offered"
     },
     {
@@ -4879,12 +4937,12 @@
         "Gmail"
       ],
       "addedAt": "2026-09-24T07:29:19+03:00",
-      "version": "0.6.2",
+      "version": "0.6.5",
       "artifacts": {
-        "zip": "https://github.com/appflare/catalog/releases/download/mailflare@0.6.2/mailflare-0.6.2.zip",
-        "manifest": "https://github.com/appflare/catalog/releases/download/mailflare@0.6.2/manifest.json",
-        "sig": "https://github.com/appflare/catalog/releases/download/mailflare@0.6.2/manifest.sig",
-        "digest": "279a5f8ddf2003dc81755a1958eead13d1fa00cd35d055fe42cef7ff827817cf"
+        "zip": "https://github.com/appflare/catalog/releases/download/mailflare@0.6.5/mailflare-0.6.5.zip",
+        "manifest": "https://github.com/appflare/catalog/releases/download/mailflare@0.6.5/manifest.json",
+        "sig": "https://github.com/appflare/catalog/releases/download/mailflare@0.6.5/manifest.sig",
+        "digest": "c3ec8ef4725b121a2bdbea21feee6e0bcb0d09377b250d4b634a64a964a1e056"
       },
       "tier": "artifact",
       "plan": "paid",
@@ -6030,12 +6088,12 @@
         "Ahrefs"
       ],
       "addedAt": "2026-09-24T08:09:39+03:00",
-      "version": "0.1.36",
+      "version": "0.1.37",
       "artifacts": {
-        "zip": "https://github.com/appflare/catalog/releases/download/open-seo@0.1.36/open-seo-0.1.36.zip",
-        "manifest": "https://github.com/appflare/catalog/releases/download/open-seo@0.1.36/manifest.json",
-        "sig": "https://github.com/appflare/catalog/releases/download/open-seo@0.1.36/manifest.sig",
-        "digest": "8b81759361434279a42fcaf0b41b24213a2b034f4f1d4b8a862ede8da0b3f4e8"
+        "zip": "https://github.com/appflare/catalog/releases/download/open-seo@0.1.37/open-seo-0.1.37.zip",
+        "manifest": "https://github.com/appflare/catalog/releases/download/open-seo@0.1.37/manifest.json",
+        "sig": "https://github.com/appflare/catalog/releases/download/open-seo@0.1.37/manifest.sig",
+        "digest": "003cb4de47f58d639bf5e832fcfa1eeed6fae2949ae724de6a299ded567cc44a"
       },
       "tier": "artifact",
       "plan": "free",
@@ -6043,7 +6101,7 @@
         "r2",
         "access"
       ],
-      "lastVerified": "2026-12-23T11:09:21.000Z",
+      "lastVerified": null,
       "authors": [
         {
           "name": "Ben Senescu",
@@ -7193,19 +7251,19 @@
         "Bobby"
       ],
       "addedAt": "2026-09-27T12:02:55+03:00",
-      "version": "0.3.40",
+      "version": "0.3.41",
       "artifacts": {
-        "zip": "https://github.com/appflare/catalog/releases/download/renewlet@0.3.40/renewlet-0.3.40.zip",
-        "manifest": "https://github.com/appflare/catalog/releases/download/renewlet@0.3.40/manifest.json",
-        "sig": "https://github.com/appflare/catalog/releases/download/renewlet@0.3.40/manifest.sig",
-        "digest": "44d39f5e4e0e1a449c1e29de185e95b88cd0cc4ad7bc7bc45b0a1d67aa4bd572"
+        "zip": "https://github.com/appflare/catalog/releases/download/renewlet@0.3.41/renewlet-0.3.41.zip",
+        "manifest": "https://github.com/appflare/catalog/releases/download/renewlet@0.3.41/manifest.json",
+        "sig": "https://github.com/appflare/catalog/releases/download/renewlet@0.3.41/manifest.sig",
+        "digest": "ede76200e5e6ebd52a6473349e667cacad9d4b082777722d0927cce8e2ac5f15"
       },
       "tier": "artifact",
       "plan": "free",
       "requires": [
         "r2"
       ],
-      "lastVerified": "2026-12-23T11:11:43.000Z",
+      "lastVerified": null,
       "authors": [
         {
           "name": "zhiyingzhou",
@@ -8719,59 +8777,6 @@
       ],
       "license": "MIT",
       "revision": 1,
-      "accessOffer": "offered"
-    },
-    {
-      "slug": "unifi-ddns",
-      "repo": "willswire/unifi-ddns",
-      "name": "UniFi DDNS",
-      "summary": "Dynamic DNS for UniFi gateways: keeps Cloudflare A/AAAA records on your current IP.",
-      "tagline": "Keep your domain pointed at your current IP address",
-      "features": [
-        "Update several domain names from one UniFi gateway setting",
-        "Keep both IPv4 and IPv6 address records up to date",
-        "Preserve each DNS record's proxy setting when its address changes",
-        "Support UniFi gateways with older firmware"
-      ],
-      "alternativeTo": [
-        "No-IP"
-      ],
-      "addedAt": "2026-09-23T15:24:46+03:00",
-      "version": "3.3.1",
-      "artifacts": {
-        "zip": "https://github.com/appflare/catalog/releases/download/unifi-ddns@3.3.1/unifi-ddns-3.3.1.zip",
-        "manifest": "https://github.com/appflare/catalog/releases/download/unifi-ddns@3.3.1/manifest.json",
-        "sig": "https://github.com/appflare/catalog/releases/download/unifi-ddns@3.3.1/manifest.sig",
-        "digest": "04b0f3c2f4e57e749aec550e34c0180591ecddc7efb4e2d8286122ea4bed7998"
-      },
-      "tier": "artifact",
-      "plan": "free",
-      "requires": [],
-      "lastVerified": "2026-12-23T11:14:31.000Z",
-      "authors": [
-        {
-          "name": "Will Walker",
-          "url": "https://willswire.com",
-          "github": "willswire"
-        }
-      ],
-      "maintainers": [
-        "MendyLanda"
-      ],
-      "services": [
-        "zone"
-      ],
-      "categories": [
-        "networking"
-      ],
-      "license": "MIT",
-      "revision": 3,
-      "catalogManifest": {
-        "url": "https://appflare.github.io/catalog/apps/unifi-ddns/manifest.json",
-        "sha256": "50517e5455839f1327648aa82753b723cc71862d68f9e974ad29a38a7b5be4fe",
-        "keyId": "catalog-2026-09",
-        "signature": "92xHZLeDxkNvQ6mvS85QWKzeW50Pwyhg2mAvHEtLHEBhZD743GqvHT/eNIeMhccHTakZNgqGcp+XmZeSBC9lAA=="
-      },
       "accessOffer": "offered"
     },
     {
