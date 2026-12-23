@@ -24,7 +24,7 @@
   "authors": [{ "name": "TanXin", "url": "https://tanxin.me", "github": "newbietan" }],
   "maintainers": ["MendyLanda"],
   // Upstream has no release tags; the pin tracks main.
-  "source": { "ref": "main", "sha": "1b8aefeb8e51072577312d55f0ae8effc3a4b3c9" },
+  "source": { "ref": "main", "sha": "f29ebd8dc58f3a426afc4ef2812b661d08a41777" },
   "install": {
     "packageManager": "pnpm",
     // No build step: upstream commits the web client, built and inlined into
