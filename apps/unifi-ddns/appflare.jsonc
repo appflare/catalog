@@ -20,7 +20,7 @@
   "revision": 3,
   "authors": [{ "name": "Will Walker", "url": "https://willswire.com", "github": "willswire" }],
   "maintainers": ["MendyLanda"],
-  "source": { "ref": "v3.3.1", "sha": "c3f1f1bf59378582c977fbed8c97b19cc9143736" },
+  "source": { "ref": "v3.4.0", "sha": "0d89d742478d6623e60ad24c9b48fd23f3932dca" },
   "install": {
     "packageManager": "npm",
     "wranglerConfig": "wrangler.toml"
