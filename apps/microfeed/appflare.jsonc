@@ -30,7 +30,7 @@
     { "name": "Listen Notes", "url": "https://www.listennotes.com", "github": "ListenNotes" }
   ],
   "maintainers": ["MendyLanda"],
-  "source": { "ref": "v1.1.0", "sha": "3c0734241e8f8a47a205e480f6b15b2b969e5b49" },
+  "source": { "ref": "v1.2.0", "sha": "7d9da1b8809bc2ea8c36d14cd1468642613eec3d" },
   "install": {
     // Yarn 4, pinned in package.json's packageManager.
     "packageManager": "yarn",
