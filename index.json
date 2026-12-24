@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T11:18:33.920Z",
+  "generatedAt": "2026-12-24T11:38:52.611Z",
   "apps": [
     {
       "slug": "2fa",
@@ -3091,12 +3091,12 @@
         "flomo"
       ],
       "addedAt": "2026-09-23T20:44:39+03:00",
-      "version": "0.33.0",
+      "version": "0.33.1",
       "artifacts": {
-        "zip": "https://github.com/appflare/catalog/releases/download/flaremo@0.33.0/flaremo-0.33.0.zip",
-        "manifest": "https://github.com/appflare/catalog/releases/download/flaremo@0.33.0/manifest.json",
-        "sig": "https://github.com/appflare/catalog/releases/download/flaremo@0.33.0/manifest.sig",
-        "digest": "c4a5e493e4c23d2343becadf63ee4888ca26f485c4d6e58968bc93cc540fa652"
+        "zip": "https://github.com/appflare/catalog/releases/download/flaremo@0.33.1/flaremo-0.33.1.zip",
+        "manifest": "https://github.com/appflare/catalog/releases/download/flaremo@0.33.1/manifest.json",
+        "sig": "https://github.com/appflare/catalog/releases/download/flaremo@0.33.1/manifest.sig",
+        "digest": "bcc9276e62937a4a44fe7980c21e60b595e2fed8c4f773024f07581f36ce7a5a"
       },
       "tier": "artifact",
       "plan": "free",
@@ -3104,7 +3104,7 @@
         "r2",
         "workers-ai"
       ],
-      "lastVerified": "2026-12-24T11:03:17.000Z",
+      "lastVerified": null,
       "authors": [
         {
           "name": "realchendahuang",
@@ -3597,12 +3597,12 @@
         "Let AI assistants such as Claude search and answer mail, asking before they send"
       ],
       "addedAt": "2026-11-27T08:07:20+02:00",
-      "version": "0.13.0",
+      "version": "0.14.0",
       "artifacts": {
-        "zip": "https://github.com/appflare/catalog/releases/download/gentlemail@0.13.0/gentlemail-0.13.0.zip",
-        "manifest": "https://github.com/appflare/catalog/releases/download/gentlemail@0.13.0/manifest.json",
-        "sig": "https://github.com/appflare/catalog/releases/download/gentlemail@0.13.0/manifest.sig",
-        "digest": "2939e4d39d6f9d6db9b86253dd8b20ef57ba3ea772f54392192b39fb71d51476"
+        "zip": "https://github.com/appflare/catalog/releases/download/gentlemail@0.14.0/gentlemail-0.14.0.zip",
+        "manifest": "https://github.com/appflare/catalog/releases/download/gentlemail@0.14.0/manifest.json",
+        "sig": "https://github.com/appflare/catalog/releases/download/gentlemail@0.14.0/manifest.sig",
+        "digest": "c3bea63b890bdcb20abf9665cee8fd37ecbf74bbc96fcfafb676cd6047e22a48"
       },
       "tier": "artifact",
       "plan": "paid",
@@ -4004,19 +4004,19 @@
         "Postimages"
       ],
       "addedAt": "2026-09-27T06:13:42+03:00",
-      "version": "2.7.9",
+      "version": "2.7.10",
       "artifacts": {
-        "zip": "https://github.com/appflare/catalog/releases/download/imgbed@2.7.9/imgbed-2.7.9.zip",
-        "manifest": "https://github.com/appflare/catalog/releases/download/imgbed@2.7.9/manifest.json",
-        "sig": "https://github.com/appflare/catalog/releases/download/imgbed@2.7.9/manifest.sig",
-        "digest": "1eb14aab41548d9e25a6e91becf1eb828c5e5cc93838a5ec637adaa6528ed99d"
+        "zip": "https://github.com/appflare/catalog/releases/download/imgbed@2.7.10/imgbed-2.7.10.zip",
+        "manifest": "https://github.com/appflare/catalog/releases/download/imgbed@2.7.10/manifest.json",
+        "sig": "https://github.com/appflare/catalog/releases/download/imgbed@2.7.10/manifest.sig",
+        "digest": "c49c0f57ccc086b061a26a76082239f1e03c90182e79ac3795acd71c307f466e"
       },
       "tier": "artifact",
       "plan": "free",
       "requires": [
         "r2"
       ],
-      "lastVerified": "2026-12-24T11:04:35.000Z",
+      "lastVerified": null,
       "authors": [
         {
           "name": "MarSeventh",
@@ -4401,19 +4401,19 @@
         "Tumblr"
       ],
       "addedAt": "2026-09-27T12:14:18+03:00",
-      "version": "0.0.0-20261208.549bea9",
+      "version": "0.0.0-20261223.c46990e",
       "artifacts": {
-        "zip": "https://github.com/appflare/catalog/releases/download/jant@0.0.0-20261208.549bea9/jant-0.0.0-20261208.549bea9.zip",
-        "manifest": "https://github.com/appflare/catalog/releases/download/jant@0.0.0-20261208.549bea9/manifest.json",
-        "sig": "https://github.com/appflare/catalog/releases/download/jant@0.0.0-20261208.549bea9/manifest.sig",
-        "digest": "3e58b7fd81f2dafce2f386dbabaf139717839a9b684470f7a000feedb9727a1e"
+        "zip": "https://github.com/appflare/catalog/releases/download/jant@0.0.0-20261223.c46990e/jant-0.0.0-20261223.c46990e.zip",
+        "manifest": "https://github.com/appflare/catalog/releases/download/jant@0.0.0-20261223.c46990e/manifest.json",
+        "sig": "https://github.com/appflare/catalog/releases/download/jant@0.0.0-20261223.c46990e/manifest.sig",
+        "digest": "326694f6c355db26ca6971d0732df14d7b03a0107c9607da1fff3e35cd18f15b"
       },
       "tier": "artifact",
       "plan": "free",
       "requires": [
         "r2"
       ],
-      "lastVerified": "2026-12-24T11:05:58.000Z",
+      "lastVerified": null,
       "authors": [
         {
           "name": "Jant",
@@ -5212,19 +5212,19 @@
         "WordPress"
       ],
       "addedAt": "2026-09-27T06:14:13+03:00",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "artifacts": {
-        "zip": "https://github.com/appflare/catalog/releases/download/microfeed@1.1.0/microfeed-1.1.0.zip",
-        "manifest": "https://github.com/appflare/catalog/releases/download/microfeed@1.1.0/manifest.json",
-        "sig": "https://github.com/appflare/catalog/releases/download/microfeed@1.1.0/manifest.sig",
-        "digest": "4f65256ff647b9d16c2a6ed3bdf830bd119d1a81a39035c45eeac88bfd088495"
+        "zip": "https://github.com/appflare/catalog/releases/download/microfeed@1.2.0/microfeed-1.2.0.zip",
+        "manifest": "https://github.com/appflare/catalog/releases/download/microfeed@1.2.0/manifest.json",
+        "sig": "https://github.com/appflare/catalog/releases/download/microfeed@1.2.0/manifest.sig",
+        "digest": "53b0073d377a0b1633493939bde5396db420c97e4675af838f2204552f1e43c3"
       },
       "tier": "artifact",
       "plan": "free",
       "requires": [
         "r2"
       ],
-      "lastVerified": "2026-12-24T11:07:20.000Z",
+      "lastVerified": null,
       "authors": [
         {
           "name": "Listen Notes",
@@ -8777,6 +8777,53 @@
       ],
       "license": "MIT",
       "revision": 1,
+      "accessOffer": "offered"
+    },
+    {
+      "slug": "unifi-ddns",
+      "repo": "willswire/unifi-ddns",
+      "name": "UniFi DDNS",
+      "summary": "Dynamic DNS for UniFi gateways: keeps Cloudflare A/AAAA records on your current IP.",
+      "tagline": "Keep your domain pointed at your current IP address",
+      "features": [
+        "Update several domain names from one UniFi gateway setting",
+        "Keep both IPv4 and IPv6 address records up to date",
+        "Preserve each DNS record's proxy setting when its address changes",
+        "Support UniFi gateways with older firmware"
+      ],
+      "alternativeTo": [
+        "No-IP"
+      ],
+      "addedAt": "2026-09-23T15:24:46+03:00",
+      "version": "3.4.0",
+      "artifacts": {
+        "zip": "https://github.com/appflare/catalog/releases/download/unifi-ddns@3.4.0/unifi-ddns-3.4.0.zip",
+        "manifest": "https://github.com/appflare/catalog/releases/download/unifi-ddns@3.4.0/manifest.json",
+        "sig": "https://github.com/appflare/catalog/releases/download/unifi-ddns@3.4.0/manifest.sig",
+        "digest": "be3572f9795d460033c9969e50322739e15cd9352bc2922671a5a274c34294dd"
+      },
+      "tier": "artifact",
+      "plan": "free",
+      "requires": [],
+      "lastVerified": null,
+      "authors": [
+        {
+          "name": "Will Walker",
+          "url": "https://willswire.com",
+          "github": "willswire"
+        }
+      ],
+      "maintainers": [
+        "MendyLanda"
+      ],
+      "services": [
+        "zone"
+      ],
+      "categories": [
+        "networking"
+      ],
+      "license": "MIT",
+      "revision": 3,
       "accessOffer": "offered"
     },
     {
