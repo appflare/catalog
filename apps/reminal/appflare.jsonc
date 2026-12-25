@@ -26,7 +26,7 @@
   "revision": 3,
   "authors": [{ "name": "Harshal Gajjar", "github": "harshalgajjar" }],
   "maintainers": ["MendyLanda"],
-  "source": { "ref": "v3.22.102", "sha": "5b00bd739b586c516c76e22bd174ab2568bcb927" },
+  "source": { "ref": "v3.22.104", "sha": "7280233459f9dfff65d75eb5ac67922343654ce2" },
   "install": {
     "packageManager": "npm",
     "wranglerConfig": "cloudflare/wrangler.toml",
