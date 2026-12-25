@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T11:28:41.225Z",
+  "generatedAt": "2026-12-25T11:39:07.905Z",
   "apps": [
     {
       "slug": "2fa",
@@ -1680,17 +1680,17 @@
         "Termius"
       ],
       "addedAt": "2026-09-26T23:19:31+03:00",
-      "version": "0.0.0-20261217.3341fd7",
+      "version": "0.0.0-20261224.c1f4235",
       "artifacts": {
-        "zip": "https://github.com/appflare/catalog/releases/download/cloudssh@0.0.0-20261217.3341fd7/cloudssh-0.0.0-20261217.3341fd7.zip",
-        "manifest": "https://github.com/appflare/catalog/releases/download/cloudssh@0.0.0-20261217.3341fd7/manifest.json",
-        "sig": "https://github.com/appflare/catalog/releases/download/cloudssh@0.0.0-20261217.3341fd7/manifest.sig",
-        "digest": "72cf5f53ea51db8236194d7713161c3e0247e75848140f5c12138cc4f1a3a1b2"
+        "zip": "https://github.com/appflare/catalog/releases/download/cloudssh@0.0.0-20261224.c1f4235/cloudssh-0.0.0-20261224.c1f4235.zip",
+        "manifest": "https://github.com/appflare/catalog/releases/download/cloudssh@0.0.0-20261224.c1f4235/manifest.json",
+        "sig": "https://github.com/appflare/catalog/releases/download/cloudssh@0.0.0-20261224.c1f4235/manifest.sig",
+        "digest": "854708d43a813cd07b468053f21d044ec1d4e3db84f47790422200fdfbc28077"
       },
       "tier": "artifact",
       "plan": "free",
       "requires": [],
-      "lastVerified": "2026-12-25T11:09:59.000Z",
+      "lastVerified": null,
       "authors": [
         {
           "name": "TanXin",
