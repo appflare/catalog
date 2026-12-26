@@ -23,7 +23,7 @@
   "authors": [{ "name": "XiaoGe", "url": "https://www.xiaoge.org/", "github": "verkyer" }],
   "maintainers": ["MendyLanda"],
   // Upstream publishes no release tags; the pin tracks main.
-  "source": { "ref": "main", "sha": "c9739a42571498aa8f384ccbe9a215571eae3974" },
+  "source": { "ref": "main", "sha": "5cfc4846f430216b392bb519a3abc4feb2596e82" },
   "install": {
     "packageManager": "npm",
     "wranglerConfig": "wrangler.toml",
