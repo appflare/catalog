@@ -23,7 +23,7 @@
   "revision": 4,
   "authors": [{ "name": "tianma-if", "github": "tianma-if", "x": "tianma_if" }],
   "maintainers": ["MendyLanda"],
-  "source": { "ref": "v2.75.0", "sha": "3ad59749983b86c1f69c89adfaf439a955a4b0a0" },
+  "source": { "ref": "v2.75.2", "sha": "ad0831a1b5d19a6ddf9019aa0780fc7d626e845f" },
   "install": {
     "packageManager": "bun",
     "wranglerConfig": "wrangler.toml",
