@@ -20,8 +20,8 @@
   // not read as a version: move source to the newest create-talorys@ tag and
   // source.version with it by hand.
   "source": {
-    "ref": "create-talorys@0.1.8",
-    "sha": "420005a3ce1b432eb1c46112289fa84d2a2271e4",
+    "ref": "create-talorys@0.6.0",
+    "sha": "ff10be31016c326385c6e5cfcd722fb0f7fdc055",
     "version": "0.1.8"
   },
   "install": {
