@@ -27,7 +27,7 @@
   "authors": [{ "name": "DAVID888", "github": "tbdavid2019" }],
   "maintainers": ["MendyLanda"],
   // 888wiki publishes no release tags; the pin tracks main.
-  "source": { "ref": "main", "sha": "b45de075c3796d33bbf3da500f40151966b89258" },
+  "source": { "ref": "main", "sha": "bd2594ee7315908d81add17d2e1291119b05564a" },
   "install": {
     "packageManager": "npm",
     "wranglerConfig": "wrangler.toml",
