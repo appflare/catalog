@@ -24,7 +24,7 @@
   "maintainers": ["MendyLanda"],
   // Upstream has no release tags; the pin is the head of its default branch,
   // hono-rewrite.
-  "source": { "ref": "hono-rewrite", "sha": "956ffdf09ecee197d35758f3ebd2d11024d38c61" },
+  "source": { "ref": "hono-rewrite", "sha": "3ca589bf2d7ec318744aa3d1a258494be5ca7370" },
   "install": {
     // package.json pins pnpm, but upstream commits no lockfile, so the packer
     // resolves package.json's ranges at pack time; the pack log records the
