@@ -30,7 +30,7 @@
   ],
   "maintainers": ["MendyLanda"],
   // Upstream has no release tags, so the entry follows the default branch by commit.
-  "source": { "ref": "main", "sha": "2afe8d7413713e09925c450a5d5c157c0fae61ec" },
+  "source": { "ref": "main", "sha": "e4adb009f5852ff09ba28f2a8af113808600efcb" },
   "install": {
     // A pnpm workspace: the Worker at the root, the Astro status page in
     // status-page/.
