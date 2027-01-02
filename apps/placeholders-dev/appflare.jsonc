@@ -23,7 +23,7 @@
   "maintainers": ["MendyLanda"],
   // Upstream has no release tags; the pin is the head of main, the commit that
   // added the MIT LICENSE file.
-  "source": { "ref": "main", "sha": "31976442d30800f768cb991c285c9af0d0dcac38" },
+  "source": { "ref": "main", "sha": "298f166d1cf815099599bd773c1cd65320214f7b" },
   "install": {
     "packageManager": "npm",
     // The top-level Worker, as upstream's `npm run publish` deploys it. The
